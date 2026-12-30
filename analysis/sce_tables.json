@@ -1,0 +1,1282 @@
+{
+  "meta": {
+    "source": "eboot.elf",
+    "sha256": "0AF97B449D52F1DCBCC419E766A4C962BC86F06D27471AB52913573250966414",
+    "entry": "0x2850",
+    "note": "SCE-specific dynamic layout: strtab/symtab/jmprel/rela values are offsets within PT_SCE_DYNLIBDATA. Symbol names are '<NID>#<base64 import-lib index>#<link token>'; the first suffix token maps each symbol to its import library without needing a NID-name database. Human names are resolved separately by tools/resolve_nids.py."
+  },
+  "needed_modules": [
+    {
+      "module_id": 1,
+      "version": 257,
+      "name": "libSceUserService",
+      "name_offset": 1137,
+      "raw": "0x1010100000471"
+    },
+    {
+      "module_id": 2,
+      "version": 257,
+      "name": "libSceNet",
+      "name_offset": 1155,
+      "raw": "0x2010100000483"
+    },
+    {
+      "module_id": 3,
+      "version": 257,
+      "name": "libSceNetCtl",
+      "name_offset": 1165,
+      "raw": "0x301010000048d"
+    },
+    {
+      "module_id": 4,
+      "version": 257,
+      "name": "libSceGnmDriver",
+      "name_offset": 1178,
+      "raw": "0x401010000049a"
+    },
+    {
+      "module_id": 5,
+      "version": 257,
+      "name": "libSceJpegDec",
+      "name_offset": 1194,
+      "raw": "0x50101000004aa"
+    },
+    {
+      "module_id": 6,
+      "version": 257,
+      "name": "libSceJpegEnc",
+      "name_offset": 1208,
+      "raw": "0x60101000004b8"
+    },
+    {
+      "module_id": 7,
+      "version": 257,
+      "name": "libScePngDec",
+      "name_offset": 1222,
+      "raw": "0x70101000004c6"
+    },
+    {
+      "module_id": 8,
+      "version": 257,
+      "name": "libScePngEnc",
+      "name_offset": 1235,
+      "raw": "0x80101000004d3"
+    },
+    {
+      "module_id": 9,
+      "version": 257,
+      "name": "libScePad",
+      "name_offset": 1248,
+      "raw": "0x90101000004e0"
+    },
+    {
+      "module_id": 10,
+      "version": 0,
+      "name": "libSceVideoOut",
+      "name_offset": 1258,
+      "raw": "0xa0000000004ea"
+    },
+    {
+      "module_id": 11,
+      "version": 257,
+      "name": "libkernel",
+      "name_offset": 1273,
+      "raw": "0xb0101000004f9"
+    },
+    {
+      "module_id": 12,
+      "version": 257,
+      "name": "libSceSysmodule",
+      "name_offset": 1283,
+      "raw": "0xc010100000503"
+    },
+    {
+      "module_id": 13,
+      "version": 257,
+      "name": "libSceFios2",
+      "name_offset": 1299,
+      "raw": "0xd010100000513"
+    },
+    {
+      "module_id": 14,
+      "version": 257,
+      "name": "libSceAjm",
+      "name_offset": 1311,
+      "raw": "0xe01010000051f"
+    },
+    {
+      "module_id": 15,
+      "version": 257,
+      "name": "libSceUlt",
+      "name_offset": 1321,
+      "raw": "0xf010100000529"
+    },
+    {
+      "module_id": 16,
+      "version": 257,
+      "name": "libSceSsl",
+      "name_offset": 1331,
+      "raw": "0x10010100000533"
+    },
+    {
+      "module_id": 17,
+      "version": 257,
+      "name": "libSceHttp",
+      "name_offset": 1341,
+      "raw": "0x1101010000053d"
+    },
+    {
+      "module_id": 18,
+      "version": 257,
+      "name": "libSceNpAuth",
+      "name_offset": 1352,
+      "raw": "0x12010100000548"
+    },
+    {
+      "module_id": 19,
+      "version": 0,
+      "name": "libSceNpToolkit",
+      "name_offset": 1365,
+      "raw": "0x13000000000555"
+    },
+    {
+      "module_id": 20,
+      "version": 257,
+      "name": "libSceShareUtility",
+      "name_offset": 1381,
+      "raw": "0x14010100000565"
+    },
+    {
+      "module_id": 21,
+      "version": 257,
+      "name": "libSceNpManager",
+      "name_offset": 1400,
+      "raw": "0x15010100000578"
+    },
+    {
+      "module_id": 22,
+      "version": 0,
+      "name": "libSceNpMatching2",
+      "name_offset": 1416,
+      "raw": "0x16000000000588"
+    },
+    {
+      "module_id": 23,
+      "version": 257,
+      "name": "libSceRtc",
+      "name_offset": 1434,
+      "raw": "0x1701010000059a"
+    },
+    {
+      "module_id": 24,
+      "version": 257,
+      "name": "libSceNpCommon",
+      "name_offset": 1444,
+      "raw": "0x180101000005a4"
+    },
+    {
+      "module_id": 25,
+      "version": 257,
+      "name": "libSceNpScore",
+      "name_offset": 1459,
+      "raw": "0x190101000005b3"
+    },
+    {
+      "module_id": 26,
+      "version": 257,
+      "name": "libSceNpTrophy",
+      "name_offset": 1473,
+      "raw": "0x1a0101000005c1"
+    },
+    {
+      "module_id": 27,
+      "version": 257,
+      "name": "libSceNpUtility",
+      "name_offset": 1488,
+      "raw": "0x1b0101000005d0"
+    },
+    {
+      "module_id": 28,
+      "version": 257,
+      "name": "libSceNpWebApi",
+      "name_offset": 1504,
+      "raw": "0x1c0101000005e0"
+    },
+    {
+      "module_id": 29,
+      "version": 257,
+      "name": "libSceNpTus",
+      "name_offset": 1519,
+      "raw": "0x1d0101000005ef"
+    },
+    {
+      "module_id": 30,
+      "version": 257,
+      "name": "libSceNpCommerce",
+      "name_offset": 1531,
+      "raw": "0x1e0101000005fb"
+    },
+    {
+      "module_id": 31,
+      "version": 257,
+      "name": "libSceInvitationDialog",
+      "name_offset": 1548,
+      "raw": "0x1f01010000060c"
+    },
+    {
+      "module_id": 32,
+      "version": 257,
+      "name": "libGameCustomDataDialog",
+      "name_offset": 1571,
+      "raw": "0x20010100000623"
+    },
+    {
+      "module_id": 33,
+      "version": 257,
+      "name": "libSceNpSnsFacebookDialog",
+      "name_offset": 1595,
+      "raw": "0x2101010000063b"
+    },
+    {
+      "module_id": 34,
+      "version": 257,
+      "name": "libSceFiber",
+      "name_offset": 1621,
+      "raw": "0x22010100000655"
+    },
+    {
+      "module_id": 35,
+      "version": 257,
+      "name": "libSceAudioIn",
+      "name_offset": 1633,
+      "raw": "0x23010100000661"
+    },
+    {
+      "module_id": 36,
+      "version": 257,
+      "name": "libSceAudioOut",
+      "name_offset": 1647,
+      "raw": "0x2401010000066f"
+    },
+    {
+      "module_id": 37,
+      "version": 257,
+      "name": "libSceSaveData",
+      "name_offset": 1662,
+      "raw": "0x2501010000067e"
+    },
+    {
+      "module_id": 38,
+      "version": 257,
+      "name": "libSceIme",
+      "name_offset": 1677,
+      "raw": "0x2601010000068d"
+    },
+    {
+      "module_id": 39,
+      "version": 257,
+      "name": "libSceImeDialog",
+      "name_offset": 1687,
+      "raw": "0x27010100000697"
+    },
+    {
+      "module_id": 40,
+      "version": 257,
+      "name": "libSceSystemService",
+      "name_offset": 1703,
+      "raw": "0x280101000006a7"
+    },
+    {
+      "module_id": 41,
+      "version": 257,
+      "name": "libSceSaveDataDialog",
+      "name_offset": 1723,
+      "raw": "0x290101000006bb"
+    },
+    {
+      "module_id": 42,
+      "version": 257,
+      "name": "libSceMsgDialog",
+      "name_offset": 1744,
+      "raw": "0x2a0101000006d0"
+    },
+    {
+      "module_id": 43,
+      "version": 257,
+      "name": "libSceNpFriendListDialog",
+      "name_offset": 1760,
+      "raw": "0x2b0101000006e0"
+    },
+    {
+      "module_id": 44,
+      "version": 257,
+      "name": "libSceErrorDialog",
+      "name_offset": 1785,
+      "raw": "0x2c0101000006f9"
+    },
+    {
+      "module_id": 45,
+      "version": 256,
+      "name": "libScePlayGo",
+      "name_offset": 1803,
+      "raw": "0x2d01000000070b"
+    },
+    {
+      "module_id": 46,
+      "version": 257,
+      "name": "libSceNpParty",
+      "name_offset": 1816,
+      "raw": "0x2e010100000718"
+    },
+    {
+      "module_id": 47,
+      "version": 257,
+      "name": "libSceNpProfileDialog",
+      "name_offset": 1830,
+      "raw": "0x2f010100000726"
+    },
+    {
+      "module_id": 48,
+      "version": 257,
+      "name": "libSceWebBrowserDialog",
+      "name_offset": 1852,
+      "raw": "0x3001010000073c"
+    },
+    {
+      "module_id": 49,
+      "version": 257,
+      "name": "libSceAppContentUtil",
+      "name_offset": 1875,
+      "raw": "0x31010100000753"
+    },
+    {
+      "module_id": 50,
+      "version": 0,
+      "name": "libSceRemoteplay",
+      "name_offset": 1896,
+      "raw": "0x32000000000768"
+    },
+    {
+      "module_id": 51,
+      "version": 257,
+      "name": "libSceNpSignaling",
+      "name_offset": 1913,
+      "raw": "0x33010100000779"
+    },
+    {
+      "module_id": 52,
+      "version": 257,
+      "name": "libSceGameLiveStreaming",
+      "name_offset": 1931,
+      "raw": "0x3401010000078b"
+    },
+    {
+      "module_id": 53,
+      "version": 257,
+      "name": "libSceCommonDialog",
+      "name_offset": 1955,
+      "raw": "0x350101000007a3"
+    },
+    {
+      "module_id": 54,
+      "version": 257,
+      "name": "libSceRandom",
+      "name_offset": 1974,
+      "raw": "0x360101000007b6"
+    },
+    {
+      "module_id": 55,
+      "version": 257,
+      "name": "libSceJson",
+      "name_offset": 1987,
+      "raw": "0x370101000007c3"
+    },
+    {
+      "module_id": 56,
+      "version": 257,
+      "name": "libSceSigninDialog",
+      "name_offset": 1998,
+      "raw": "0x380101000007ce"
+    },
+    {
+      "module_id": 57,
+      "version": 257,
+      "name": "libc",
+      "name_offset": 2017,
+      "raw": "0x390101000007e1"
+    }
+  ],
+  "import_libs": [
+    {
+      "module_id": 31,
+      "version": 1,
+      "name": "libSceGameCustomDataDialog",
+      "name_offset": 2022,
+      "raw": "0x1f0001000007e6",
+      "category": "ui_dialog"
+    },
+    {
+      "module_id": 13,
+      "version": 1,
+      "name": "libSceAjm",
+      "name_offset": 1311,
+      "raw": "0xd00010000051f",
+      "category": "audio"
+    },
+    {
+      "module_id": 49,
+      "version": 1,
+      "name": "libSceAppContent",
+      "name_offset": 2049,
+      "raw": "0x31000100000801",
+      "category": "content"
+    },
+    {
+      "module_id": 35,
+      "version": 1,
+      "name": "libSceAudioIn",
+      "name_offset": 1633,
+      "raw": "0x23000100000661",
+      "category": "audio"
+    },
+    {
+      "module_id": 36,
+      "version": 1,
+      "name": "libSceAudioOut",
+      "name_offset": 1647,
+      "raw": "0x2400010000066f",
+      "category": "audio"
+    },
+    {
+      "module_id": 53,
+      "version": 1,
+      "name": "libSceCommonDialog",
+      "name_offset": 1955,
+      "raw": "0x350001000007a3",
+      "category": "ui_dialog"
+    },
+    {
+      "module_id": 44,
+      "version": 1,
+      "name": "libSceErrorDialog",
+      "name_offset": 1785,
+      "raw": "0x2c0001000006f9",
+      "category": "ui_dialog"
+    },
+    {
+      "module_id": 34,
+      "version": 1,
+      "name": "libSceFiber",
+      "name_offset": 1621,
+      "raw": "0x22000100000655",
+      "category": "misc"
+    },
+    {
+      "module_id": 12,
+      "version": 1,
+      "name": "libSceFios2",
+      "name_offset": 1299,
+      "raw": "0xc000100000513",
+      "category": "filesystem"
+    },
+    {
+      "module_id": 52,
+      "version": 1,
+      "name": "libSceGameLiveStreaming",
+      "name_offset": 1931,
+      "raw": "0x3400010000078b",
+      "category": "misc"
+    },
+    {
+      "module_id": 3,
+      "version": 1,
+      "name": "libSceGnmDriver",
+      "name_offset": 1178,
+      "raw": "0x300010000049a",
+      "category": "graphics"
+    },
+    {
+      "module_id": 16,
+      "version": 1,
+      "name": "libSceHttp",
+      "name_offset": 1341,
+      "raw": "0x1000010000053d",
+      "category": "network_np"
+    },
+    {
+      "module_id": 38,
+      "version": 1,
+      "name": "libSceIme",
+      "name_offset": 1677,
+      "raw": "0x2600010000068d",
+      "category": "ui_dialog"
+    },
+    {
+      "module_id": 39,
+      "version": 1,
+      "name": "libSceImeDialog",
+      "name_offset": 1687,
+      "raw": "0x27000100000697",
+      "category": "ui_dialog"
+    },
+    {
+      "module_id": 30,
+      "version": 1,
+      "name": "libSceInvitationDialog",
+      "name_offset": 1548,
+      "raw": "0x1e00010000060c",
+      "category": "ui_dialog"
+    },
+    {
+      "module_id": 4,
+      "version": 1,
+      "name": "libSceJpegDec",
+      "name_offset": 1194,
+      "raw": "0x40001000004aa",
+      "category": "misc"
+    },
+    {
+      "module_id": 5,
+      "version": 1,
+      "name": "libSceJpegEnc",
+      "name_offset": 1208,
+      "raw": "0x50001000004b8",
+      "category": "misc"
+    },
+    {
+      "module_id": 55,
+      "version": 1,
+      "name": "libSceJson2",
+      "name_offset": 2066,
+      "raw": "0x37000100000812",
+      "category": "misc"
+    },
+    {
+      "module_id": 42,
+      "version": 1,
+      "name": "libSceMsgDialog",
+      "name_offset": 1744,
+      "raw": "0x2a0001000006d0",
+      "category": "ui_dialog"
+    },
+    {
+      "module_id": 1,
+      "version": 1,
+      "name": "libSceNet",
+      "name_offset": 1155,
+      "raw": "0x1000100000483",
+      "category": "network_np"
+    },
+    {
+      "module_id": 2,
+      "version": 1,
+      "name": "libSceNetCtl",
+      "name_offset": 1165,
+      "raw": "0x200010000048d",
+      "category": "network_np"
+    },
+    {
+      "module_id": 17,
+      "version": 1,
+      "name": "libSceNpAuth",
+      "name_offset": 1352,
+      "raw": "0x11000100000548",
+      "category": "network_np"
+    },
+    {
+      "module_id": 29,
+      "version": 1,
+      "name": "libSceNpCommerce",
+      "name_offset": 1531,
+      "raw": "0x1d0001000005fb",
+      "category": "network_np"
+    },
+    {
+      "module_id": 23,
+      "version": 1,
+      "name": "libSceNpCommon",
+      "name_offset": 1444,
+      "raw": "0x170001000005a4",
+      "category": "network_np"
+    },
+    {
+      "module_id": 43,
+      "version": 1,
+      "name": "libSceNpFriendListDialog",
+      "name_offset": 1760,
+      "raw": "0x2b0001000006e0",
+      "category": "network_np"
+    },
+    {
+      "module_id": 20,
+      "version": 1,
+      "name": "libSceNpManager",
+      "name_offset": 1400,
+      "raw": "0x14000100000578",
+      "category": "network_np"
+    },
+    {
+      "module_id": 32,
+      "version": 1,
+      "name": "libSceNpSns",
+      "name_offset": 2078,
+      "raw": "0x2000010000081e",
+      "category": "network_np"
+    },
+    {
+      "module_id": 21,
+      "version": 1,
+      "name": "libSceNpMatching2",
+      "name_offset": 1416,
+      "raw": "0x15000100000588",
+      "category": "network_np"
+    },
+    {
+      "module_id": 46,
+      "version": 1,
+      "name": "libSceNpParty",
+      "name_offset": 1816,
+      "raw": "0x2e000100000718",
+      "category": "network_np"
+    },
+    {
+      "module_id": 47,
+      "version": 1,
+      "name": "libSceNpProfileDialog",
+      "name_offset": 1830,
+      "raw": "0x2f000100000726",
+      "category": "network_np"
+    },
+    {
+      "module_id": 24,
+      "version": 1,
+      "name": "libSceNpScore",
+      "name_offset": 1459,
+      "raw": "0x180001000005b3",
+      "category": "network_np"
+    },
+    {
+      "module_id": 51,
+      "version": 1,
+      "name": "libSceNpSignaling",
+      "name_offset": 1913,
+      "raw": "0x33000100000779",
+      "category": "network_np"
+    },
+    {
+      "module_id": 33,
+      "version": 1,
+      "name": "libSceNpSnsFacebookDialog",
+      "name_offset": 1595,
+      "raw": "0x2100010000063b",
+      "category": "network_np"
+    },
+    {
+      "module_id": 18,
+      "version": 1,
+      "name": "libSceNpToolkit",
+      "name_offset": 1365,
+      "raw": "0x12000100000555",
+      "category": "network_np"
+    },
+    {
+      "module_id": 25,
+      "version": 1,
+      "name": "libSceNpTrophy",
+      "name_offset": 1473,
+      "raw": "0x190001000005c1",
+      "category": "network_np"
+    },
+    {
+      "module_id": 28,
+      "version": 1,
+      "name": "libSceNpTus",
+      "name_offset": 1519,
+      "raw": "0x1c0001000005ef",
+      "category": "network_np"
+    },
+    {
+      "module_id": 26,
+      "version": 1,
+      "name": "libSceNpUtility",
+      "name_offset": 1488,
+      "raw": "0x1a0001000005d0",
+      "category": "network_np"
+    },
+    {
+      "module_id": 27,
+      "version": 1,
+      "name": "libSceNpWebApi",
+      "name_offset": 1504,
+      "raw": "0x1b0001000005e0",
+      "category": "network_np"
+    },
+    {
+      "module_id": 8,
+      "version": 1,
+      "name": "libScePad",
+      "name_offset": 1248,
+      "raw": "0x80001000004e0",
+      "category": "input"
+    },
+    {
+      "module_id": 45,
+      "version": 1,
+      "name": "libScePlayGo",
+      "name_offset": 1803,
+      "raw": "0x2d00010000070b",
+      "category": "content"
+    },
+    {
+      "module_id": 6,
+      "version": 1,
+      "name": "libScePngDec",
+      "name_offset": 1222,
+      "raw": "0x60001000004c6",
+      "category": "misc"
+    },
+    {
+      "module_id": 7,
+      "version": 1,
+      "name": "libScePngEnc",
+      "name_offset": 1235,
+      "raw": "0x70001000004d3",
+      "category": "misc"
+    },
+    {
+      "module_id": 54,
+      "version": 1,
+      "name": "libSceRandom",
+      "name_offset": 1974,
+      "raw": "0x360001000007b6",
+      "category": "misc"
+    },
+    {
+      "module_id": 50,
+      "version": 1,
+      "name": "libSceRemoteplay",
+      "name_offset": 1896,
+      "raw": "0x32000100000768",
+      "category": "misc"
+    },
+    {
+      "module_id": 22,
+      "version": 1,
+      "name": "libSceRtc",
+      "name_offset": 1434,
+      "raw": "0x1600010000059a",
+      "category": "time"
+    },
+    {
+      "module_id": 37,
+      "version": 1,
+      "name": "libSceSaveData",
+      "name_offset": 1662,
+      "raw": "0x2500010000067e",
+      "category": "save"
+    },
+    {
+      "module_id": 41,
+      "version": 1,
+      "name": "libSceSaveDataDialog",
+      "name_offset": 1723,
+      "raw": "0x290001000006bb",
+      "category": "save"
+    },
+    {
+      "module_id": 19,
+      "version": 1,
+      "name": "libSceShareUtility",
+      "name_offset": 1381,
+      "raw": "0x13000100000565",
+      "category": "misc"
+    },
+    {
+      "module_id": 56,
+      "version": 1,
+      "name": "libSceSigninDialog",
+      "name_offset": 1998,
+      "raw": "0x380001000007ce",
+      "category": "ui_dialog"
+    },
+    {
+      "module_id": 15,
+      "version": 1,
+      "name": "libSceSsl",
+      "name_offset": 1331,
+      "raw": "0xf000100000533",
+      "category": "network_np"
+    },
+    {
+      "module_id": 11,
+      "version": 1,
+      "name": "libSceSysmodule",
+      "name_offset": 1283,
+      "raw": "0xb000100000503",
+      "category": "misc"
+    },
+    {
+      "module_id": 40,
+      "version": 1,
+      "name": "libSceSystemService",
+      "name_offset": 1703,
+      "raw": "0x280001000006a7",
+      "category": "system"
+    },
+    {
+      "module_id": 14,
+      "version": 1,
+      "name": "libSceUlt",
+      "name_offset": 1321,
+      "raw": "0xe000100000529",
+      "category": "misc"
+    },
+    {
+      "module_id": 0,
+      "version": 1,
+      "name": "libSceUserService",
+      "name_offset": 1137,
+      "raw": "0x100000471",
+      "category": "system"
+    },
+    {
+      "module_id": 9,
+      "version": 1,
+      "name": "libSceVideoOut",
+      "name_offset": 1258,
+      "raw": "0x90001000004ea",
+      "category": "graphics"
+    },
+    {
+      "module_id": 48,
+      "version": 1,
+      "name": "libSceWebBrowserDialog",
+      "name_offset": 1852,
+      "raw": "0x3000010000073c",
+      "category": "ui_dialog"
+    },
+    {
+      "module_id": 58,
+      "version": 1,
+      "name": "libc",
+      "name_offset": 2017,
+      "raw": "0x3a0001000007e1",
+      "category": "libc"
+    },
+    {
+      "module_id": 10,
+      "version": 1,
+      "name": "libScePosix",
+      "name_offset": 2090,
+      "raw": "0xa00010000082a",
+      "category": "libc"
+    },
+    {
+      "module_id": 57,
+      "version": 1,
+      "name": "libkernel",
+      "name_offset": 1273,
+      "raw": "0x390001000004f9",
+      "category": "kernel"
+    }
+  ],
+  "export_libs": [],
+  "counts": {
+    "needed_modules": 57,
+    "import_libs": 59,
+    "export_libs": 0,
+    "symbols": 813,
+    "symbols_with_import_lib": 811,
+    "jmprel": 790,
+    "rela": 525379,
+    "rela_relative": 518658,
+    "rela_symbolic": 6721
+  },
+  "rela_types": {
+    "6": 22,
+    "8": 518658,
+    "1": 6699
+  },
+  "jmprel_types": {
+    "7": 790
+  },
+  "symbols_by_import_lib": {
+    "libc": 200,
+    "libkernel": 105,
+    "libSceGnmDriver": 81,
+    "libSceNpToolkit": 68,
+    "libScePosix": 41,
+    "libSceNet": 37,
+    "libSceHttp": 28,
+    "libSceFios2": 24,
+    "libSceNpManager": 16,
+    "libSceNpUtility": 12,
+    "libSceAjm": 10,
+    "libScePlayGo": 10,
+    "libSceSsl": 10,
+    "libSceUlt": 10,
+    "libSceNpWebApi": 9,
+    "libSceNpParty": 8,
+    "libSceAudioOut": 7,
+    "libSceFiber": 7,
+    "libSceNpCommerce": 7,
+    "libScePad": 7,
+    "libSceVideoOut": 7,
+    "libSceAppContent": 6,
+    "libSceInvitationDialog": 6,
+    "libSceMsgDialog": 6,
+    "libSceNetCtl": 6,
+    "libSceNpProfileDialog": 6,
+    "libSceSaveData": 6,
+    "libSceSaveDataDialog": 6,
+    "libSceSystemService": 6,
+    "libSceUserService": 6,
+    "libSceWebBrowserDialog": 6,
+    "libSceErrorDialog": 5,
+    "libSceJpegDec": 5,
+    "libSceNpAuth": 5,
+    "libSceNpSignaling": 5,
+    "libScePngDec": 5,
+    "libSceAudioIn": 4,
+    "libSceJpegEnc": 4,
+    "libScePngEnc": 4,
+    "libSceShareUtility": 3,
+    "(unmapped)": 2,
+    "libSceRemoteplay": 2,
+    "libSceSysmodule": 2,
+    "libSceCommonDialog": 1,
+    "libSceNpCommon": 1,
+    "libSceRandom": 1
+  },
+  "jmprel_slots_by_import_lib": {
+    "libc": 180,
+    "libkernel": 104,
+    "libSceGnmDriver": 81,
+    "libSceNpToolkit": 68,
+    "libScePosix": 41,
+    "libSceNet": 37,
+    "libSceHttp": 28,
+    "libSceFios2": 24,
+    "libSceNpManager": 16,
+    "libSceNpUtility": 12,
+    "libSceAjm": 10,
+    "libSceUlt": 10,
+    "libSceSsl": 10,
+    "libScePlayGo": 10,
+    "libSceNpWebApi": 9,
+    "libSceNpParty": 8,
+    "libScePad": 7,
+    "libSceVideoOut": 7,
+    "libSceNpCommerce": 7,
+    "libSceFiber": 7,
+    "libSceAudioOut": 7,
+    "libSceSystemService": 6,
+    "libSceUserService": 6,
+    "libSceNetCtl": 6,
+    "libSceInvitationDialog": 6,
+    "libSceSaveData": 6,
+    "libSceSaveDataDialog": 6,
+    "libSceMsgDialog": 6,
+    "libSceNpProfileDialog": 6,
+    "libSceWebBrowserDialog": 6,
+    "libSceAppContent": 6,
+    "libSceJpegDec": 5,
+    "libScePngDec": 5,
+    "libSceNpAuth": 5,
+    "libSceErrorDialog": 5,
+    "libSceNpSignaling": 5,
+    "libSceJpegEnc": 4,
+    "libScePngEnc": 4,
+    "libSceAudioIn": 4,
+    "libSceShareUtility": 3,
+    "libSceSysmodule": 2,
+    "libSceRemoteplay": 2,
+    "libSceNpCommon": 1,
+    "libSceCommonDialog": 1,
+    "libSceRandom": 1
+  },
+  "suffix_groups": {
+    "6#5": 180,
+    "5#L": 104,
+    "o#o": 6,
+    "A#B": 6,
+    "B#C": 37,
+    "C#D": 6,
+    "D#E": 81,
+    "E#F": 5,
+    "F#G": 4,
+    "G#H": 5,
+    "H#I": 4,
+    "I#J": 7,
+    "J#K": 7,
+    "K#L": 41,
+    "L#M": 2,
+    "M#N": 24,
+    "N#O": 10,
+    "O#P": 10,
+    "P#Q": 10,
+    "Q#R": 28,
+    "R#S": 5,
+    "S#T": 68,
+    "T#U": 3,
+    "U#V": 16,
+    "X#Y": 1,
+    "a#b": 12,
+    "b#c": 9,
+    "d#e": 7,
+    "e#f": 6,
+    "i#i": 7,
+    "j#j": 4,
+    "k#k": 7,
+    "l#l": 6,
+    "p#p": 6,
+    "q#q": 6,
+    "s#s": 5,
+    "t#t": 10,
+    "u#u": 8,
+    "v#v": 6,
+    "w#w": 6,
+    "x#x": 6,
+    "y#y": 2,
+    "z#z": 5,
+    "1#1": 1,
+    "2#2": 1
+  },
+  "dynamic_tags": {
+    "0x61000025": [
+      "0xc137d8"
+    ],
+    "0x61000035": [
+      "0x18"
+    ],
+    "0x61000037": [
+      "0x3b2c"
+    ],
+    "0x61000039": [
+      "0x3b48"
+    ],
+    "0x6100003d": [
+      "0xfe8"
+    ],
+    "0x6100003f": [
+      "0x4c38"
+    ],
+    "0x61000027": [
+      "0x6426640"
+    ],
+    "0x61000029": [
+      "0x8780"
+    ],
+    "0x6100002d": [
+      "0x4a10"
+    ],
+    "0x6100002b": [
+      "0x7"
+    ],
+    "0x6100002f": [
+      "0xd190"
+    ],
+    "0x61000031": [
+      "0xc06648"
+    ],
+    "0x61000033": [
+      "0x18"
+    ],
+    "0x6100003b": [
+      "0x18"
+    ],
+    "0x6100000f": [
+      "0x1010100000471",
+      "0x2010100000483",
+      "0x301010000048d",
+      "0x401010000049a",
+      "0x50101000004aa",
+      "0x60101000004b8",
+      "0x70101000004c6",
+      "0x80101000004d3",
+      "0x90101000004e0",
+      "0xa0000000004ea",
+      "0xb0101000004f9",
+      "0xc010100000503",
+      "0xd010100000513",
+      "0xe01010000051f",
+      "0xf010100000529",
+      "0x10010100000533",
+      "0x1101010000053d",
+      "0x12010100000548",
+      "0x13000000000555",
+      "0x14010100000565",
+      "0x15010100000578",
+      "0x16000000000588",
+      "0x1701010000059a",
+      "0x180101000005a4",
+      "0x190101000005b3",
+      "0x1a0101000005c1",
+      "0x1b0101000005d0",
+      "0x1c0101000005e0",
+      "0x1d0101000005ef",
+      "0x1e0101000005fb",
+      "0x1f01010000060c",
+      "0x20010100000623",
+      "0x2101010000063b",
+      "0x22010100000655",
+      "0x23010100000661",
+      "0x2401010000066f",
+      "0x2501010000067e",
+      "0x2601010000068d",
+      "0x27010100000697",
+      "0x280101000006a7",
+      "0x290101000006bb",
+      "0x2a0101000006d0",
+      "0x2b0101000006e0",
+      "0x2c0101000006f9",
+      "0x2d01000000070b",
+      "0x2e010100000718",
+      "0x2f010100000726",
+      "0x3001010000073c",
+      "0x31010100000753",
+      "0x32000000000768",
+      "0x33010100000779",
+      "0x3401010000078b",
+      "0x350101000007a3",
+      "0x360101000007b6",
+      "0x370101000007c3",
+      "0x380101000007ce",
+      "0x390101000007e1"
+    ],
+    "0x61000015": [
+      "0x1f0001000007e6",
+      "0xd00010000051f",
+      "0x31000100000801",
+      "0x23000100000661",
+      "0x2400010000066f",
+      "0x350001000007a3",
+      "0x2c0001000006f9",
+      "0x22000100000655",
+      "0xc000100000513",
+      "0x3400010000078b",
+      "0x300010000049a",
+      "0x1000010000053d",
+      "0x2600010000068d",
+      "0x27000100000697",
+      "0x1e00010000060c",
+      "0x40001000004aa",
+      "0x50001000004b8",
+      "0x37000100000812",
+      "0x2a0001000006d0",
+      "0x1000100000483",
+      "0x200010000048d",
+      "0x11000100000548",
+      "0x1d0001000005fb",
+      "0x170001000005a4",
+      "0x2b0001000006e0",
+      "0x14000100000578",
+      "0x2000010000081e",
+      "0x15000100000588",
+      "0x2e000100000718",
+      "0x2f000100000726",
+      "0x180001000005b3",
+      "0x33000100000779",
+      "0x2100010000063b",
+      "0x12000100000555",
+      "0x190001000005c1",
+      "0x1c0001000005ef",
+      "0x1a0001000005d0",
+      "0x1b0001000005e0",
+      "0x80001000004e0",
+      "0x2d00010000070b",
+      "0x60001000004c6",
+      "0x70001000004d3",
+      "0x360001000007b6",
+      "0x32000100000768",
+      "0x1600010000059a",
+      "0x2500010000067e",
+      "0x290001000006bb",
+      "0x13000100000565",
+      "0x380001000007ce",
+      "0xf000100000533",
+      "0xb000100000503",
+      "0x280001000006a7",
+      "0xe000100000529",
+      "0x100000471",
+      "0x90001000004ea",
+      "0x3000010000073c",
+      "0x3a0001000007e1",
+      "0xa00010000082a",
+      "0x390001000004f9"
+    ],
+    "0x61000019": [
+      "0x1f000000000009",
+      "0xd000000000009",
+      "0x31000000000009",
+      "0x23000000000009",
+      "0x24000000000009",
+      "0x35000000000009",
+      "0x2c000000000009",
+      "0x22000000000009",
+      "0xc000000000009",
+      "0x34000000000009",
+      "0x3000000000009",
+      "0x10000000000009",
+      "0x26000000000009",
+      "0x27000000000009",
+      "0x1e000000000009",
+      "0x4000000000009",
+      "0x5000000000009",
+      "0x37000000000009",
+      "0x2a000000000009",
+      "0x1000000000009",
+      "0x2000000000009",
+      "0x11000000000009",
+      "0x1d000000000009",
+      "0x17000000000009",
+      "0x2b000000000009",
+      "0x14000000000009",
+      "0x20000000000009",
+      "0x15000000000009",
+      "0x2e000000000009",
+      "0x2f000000000009",
+      "0x18000000000009",
+      "0x33000000000009",
+      "0x21000000000009",
+      "0x12000000000009",
+      "0x19000000000009",
+      "0x1c000000000009",
+      "0x1a000000000009",
+      "0x1b000000000009",
+      "0x8000000000009",
+      "0x2d000000000009",
+      "0x6000000000009",
+      "0x7000000000009",
+      "0x36000000000009",
+      "0x32000000000009",
+      "0x16000000000009",
+      "0x25000000000009",
+      "0x29000000000009",
+      "0x13000000000009",
+      "0x38000000000009",
+      "0xf000000000009",
+      "0xb000000000009",
+      "0x28000000000009",
+      "0xe000000000009",
+      "0x9",
+      "0x9000000000009",
+      "0x30000000000009",
+      "0x3a000000000009",
+      "0xa000000000009",
+      "0x39000000000009"
+    ],
+    "0x61000007": [
+      "0x0"
+    ],
+    "0x61000009": [
+      "0x836"
+    ],
+    "0x6100000d": [
+      "0x1010000086c"
+    ],
+    "0x61000011": [
+      "0x0"
+    ]
+  }
+}

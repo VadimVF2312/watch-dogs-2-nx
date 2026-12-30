@@ -1,0 +1,35 @@
+# Do NOT commit game dumps, extracted assets, SDKs, or secrets.
+/analysis/raw/
+/build/
+/build_host/
+/build_switch/
+/out/
+/dist/
+/.cache/
+
+# Local game data (never commit)
+*.pkg
+*.elf
+*.bin
+*.prx
+*.sprx
+*.dat
+*.fat
+*.gnf
+*.dds
+*.png
+*.mp4
+*.bk2
+
+# Tooling noise
+/split_smoke_tmp/
+.vs/
+.vscode/
+*.user
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+/switch/build/
+/switch/out/

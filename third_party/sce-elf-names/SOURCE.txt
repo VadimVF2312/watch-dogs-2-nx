@@ -1,0 +1,11 @@
+Vendored NID candidate wordlists
+================================
+Repository : https://github.com/pedrocluis/sce-elf
+Commit     : 2b7c12d8d05ecd7d7ded8c7a6c613515eeef1b70
+License    : MIT OR Apache-2.0 (see LICENSE-MIT, LICENSE-APACHE)
+Files      : sce.txt, libc.txt, README.md (from sce-elf/names/)
+Runtime    : NOT linked into any binary. Used offline by tools/resolve_nids.py
+             to reverse one-way Orbis NIDs by hashing candidate names.
+
+No third-party NID database is reproduced here; see names/README.md in the
+upstream repository for how the names were produced and verified.

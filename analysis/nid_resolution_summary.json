@@ -1,0 +1,5206 @@
+{
+  "meta": {
+    "title": "Watch Dogs 2 (CUSA04295 v01.18)",
+    "hash_algorithm": "base64_sony(be64(le64(sha1(name + salt)[:8]))), no padding",
+    "wordlists": [
+      {
+        "file": "third_party\\sce-elf-names\\sce.txt",
+        "names": 4240,
+        "unique_new_hashes": 4240
+      },
+      {
+        "file": "third_party\\sce-elf-names\\libc.txt",
+        "names": 665,
+        "unique_new_hashes": 665
+      },
+      {
+        "file": "third_party\\sce-elf-names\\extra_verified.txt",
+        "names": 160,
+        "unique_new_hashes": 158
+      }
+    ],
+    "wordlist_hashes": 5063,
+    "collisions": 0,
+    "symbols": 813,
+    "unique_nids": 811,
+    "resolved_unique_nids": 709,
+    "jmprel_slots": 790,
+    "jmprel_unique_nids": 790,
+    "jmprel_slots_resolved": 706,
+    "jmprel_coverage": 0.8937
+  },
+  "by_import_lib": [
+    {
+      "import_lib": "libc",
+      "jmprel_slots": 180,
+      "resolved": 169,
+      "coverage": 0.9389
+    },
+    {
+      "import_lib": "libkernel",
+      "jmprel_slots": 104,
+      "resolved": 104,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceGnmDriver",
+      "jmprel_slots": 81,
+      "resolved": 81,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceNpToolkit",
+      "jmprel_slots": 68,
+      "resolved": 0,
+      "coverage": 0.0
+    },
+    {
+      "import_lib": "libScePosix",
+      "jmprel_slots": 41,
+      "resolved": 40,
+      "coverage": 0.9756
+    },
+    {
+      "import_lib": "libSceNet",
+      "jmprel_slots": 37,
+      "resolved": 37,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceHttp",
+      "jmprel_slots": 28,
+      "resolved": 28,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceFios2",
+      "jmprel_slots": 24,
+      "resolved": 24,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceNpManager",
+      "jmprel_slots": 16,
+      "resolved": 16,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceNpUtility",
+      "jmprel_slots": 12,
+      "resolved": 12,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceAjm",
+      "jmprel_slots": 10,
+      "resolved": 10,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceUlt",
+      "jmprel_slots": 10,
+      "resolved": 10,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceSsl",
+      "jmprel_slots": 10,
+      "resolved": 10,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libScePlayGo",
+      "jmprel_slots": 10,
+      "resolved": 10,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceNpWebApi",
+      "jmprel_slots": 9,
+      "resolved": 9,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceNpParty",
+      "jmprel_slots": 8,
+      "resolved": 8,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libScePad",
+      "jmprel_slots": 7,
+      "resolved": 7,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceVideoOut",
+      "jmprel_slots": 7,
+      "resolved": 7,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceNpCommerce",
+      "jmprel_slots": 7,
+      "resolved": 7,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceFiber",
+      "jmprel_slots": 7,
+      "resolved": 6,
+      "coverage": 0.8571
+    },
+    {
+      "import_lib": "libSceAudioOut",
+      "jmprel_slots": 7,
+      "resolved": 7,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceSystemService",
+      "jmprel_slots": 6,
+      "resolved": 6,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceUserService",
+      "jmprel_slots": 6,
+      "resolved": 6,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceNetCtl",
+      "jmprel_slots": 6,
+      "resolved": 6,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceInvitationDialog",
+      "jmprel_slots": 6,
+      "resolved": 6,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceSaveData",
+      "jmprel_slots": 6,
+      "resolved": 6,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceSaveDataDialog",
+      "jmprel_slots": 6,
+      "resolved": 6,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceMsgDialog",
+      "jmprel_slots": 6,
+      "resolved": 6,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceNpProfileDialog",
+      "jmprel_slots": 6,
+      "resolved": 6,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceWebBrowserDialog",
+      "jmprel_slots": 6,
+      "resolved": 6,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceAppContent",
+      "jmprel_slots": 6,
+      "resolved": 6,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceJpegDec",
+      "jmprel_slots": 5,
+      "resolved": 5,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libScePngDec",
+      "jmprel_slots": 5,
+      "resolved": 5,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceNpAuth",
+      "jmprel_slots": 5,
+      "resolved": 5,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceErrorDialog",
+      "jmprel_slots": 5,
+      "resolved": 5,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceNpSignaling",
+      "jmprel_slots": 5,
+      "resolved": 5,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceJpegEnc",
+      "jmprel_slots": 4,
+      "resolved": 4,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libScePngEnc",
+      "jmprel_slots": 4,
+      "resolved": 4,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceAudioIn",
+      "jmprel_slots": 4,
+      "resolved": 4,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceShareUtility",
+      "jmprel_slots": 3,
+      "resolved": 0,
+      "coverage": 0.0
+    },
+    {
+      "import_lib": "libSceSysmodule",
+      "jmprel_slots": 2,
+      "resolved": 2,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceRemoteplay",
+      "jmprel_slots": 2,
+      "resolved": 2,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceNpCommon",
+      "jmprel_slots": 1,
+      "resolved": 1,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceCommonDialog",
+      "jmprel_slots": 1,
+      "resolved": 1,
+      "coverage": 1.0
+    },
+    {
+      "import_lib": "libSceRandom",
+      "jmprel_slots": 1,
+      "resolved": 1,
+      "coverage": 1.0
+    }
+  ],
+  "by_category": [
+    {
+      "category": "libc",
+      "jmprel_slots": 221,
+      "resolved": 209,
+      "coverage": 0.9457
+    },
+    {
+      "category": "network_np",
+      "jmprel_slots": 218,
+      "resolved": 150,
+      "coverage": 0.6881
+    },
+    {
+      "category": "kernel",
+      "jmprel_slots": 104,
+      "resolved": 104,
+      "coverage": 1.0
+    },
+    {
+      "category": "graphics",
+      "jmprel_slots": 88,
+      "resolved": 88,
+      "coverage": 1.0
+    },
+    {
+      "category": "misc",
+      "jmprel_slots": 43,
+      "resolved": 39,
+      "coverage": 0.907
+    },
+    {
+      "category": "filesystem",
+      "jmprel_slots": 24,
+      "resolved": 24,
+      "coverage": 1.0
+    },
+    {
+      "category": "ui_dialog",
+      "jmprel_slots": 24,
+      "resolved": 24,
+      "coverage": 1.0
+    },
+    {
+      "category": "audio",
+      "jmprel_slots": 21,
+      "resolved": 21,
+      "coverage": 1.0
+    },
+    {
+      "category": "content",
+      "jmprel_slots": 16,
+      "resolved": 16,
+      "coverage": 1.0
+    },
+    {
+      "category": "system",
+      "jmprel_slots": 12,
+      "resolved": 12,
+      "coverage": 1.0
+    },
+    {
+      "category": "save",
+      "jmprel_slots": 12,
+      "resolved": 12,
+      "coverage": 1.0
+    },
+    {
+      "category": "input",
+      "jmprel_slots": 7,
+      "resolved": 7,
+      "coverage": 1.0
+    }
+  ],
+  "resolved_entries": [
+    {
+      "nid": "zlfEH8FmyUA",
+      "resolved_name": "_Stoul",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "MELi-cKqWq0",
+      "resolved_name": "_ZSt19_Xbad_function_callv",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "zr094EQ39Ww",
+      "resolved_name": "__cxa_pure_virtual",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "Ou3iL1abvng",
+      "resolved_name": "__stack_chk_fail",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "8zTFvBIAIN8",
+      "resolved_name": "memset",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "aI+OeCz8xrQ",
+      "resolved_name": "scePthreadSelf",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "bt3CTBKmGyI",
+      "resolved_name": "scePthreadSetaffinity",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "W0Hpm2X0uPE",
+      "resolved_name": "scePthreadSetprio",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "Vo5V8KAwCmk",
+      "resolved_name": "sceSystemServiceHideSplashScreen",
+      "import_lib_name": "libSceSystemService",
+      "category": "system"
+    },
+    {
+      "nid": "fZo48un7LK4",
+      "resolved_name": "sceSystemServiceParamGetInt",
+      "import_lib_name": "libSceSystemService",
+      "category": "system"
+    },
+    {
+      "nid": "j3YMu1MVNNo",
+      "resolved_name": "sceUserServiceInitialize",
+      "import_lib_name": "libSceUserService",
+      "category": "system"
+    },
+    {
+      "nid": "bwFjS+bX9mA",
+      "resolved_name": "sceUserServiceTerminate",
+      "import_lib_name": "libSceUserService",
+      "category": "system"
+    },
+    {
+      "nid": "bzQExy189ZI",
+      "resolved_name": "_init_env",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "8G2LB+A3rzg",
+      "resolved_name": "atexit",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "uMei1W9uyNo",
+      "resolved_name": "exit",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "fPhymKNvK-A",
+      "resolved_name": "sceUserServiceGetLoginUserIdList",
+      "import_lib_name": "libSceUserService",
+      "category": "system"
+    },
+    {
+      "nid": "CdWp0oHWGr0",
+      "resolved_name": "sceUserServiceGetInitialUser",
+      "import_lib_name": "libSceUserService",
+      "category": "system"
+    },
+    {
+      "nid": "yH17Q6NWtVg",
+      "resolved_name": "sceUserServiceGetEvent",
+      "import_lib_name": "libSceUserService",
+      "category": "system"
+    },
+    {
+      "nid": "1xxcMiGu2fo",
+      "resolved_name": "sceUserServiceGetUserName",
+      "import_lib_name": "libSceUserService",
+      "category": "system"
+    },
+    {
+      "nid": "PIWqhn9oSxc",
+      "resolved_name": "sceNetAccept",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "C4UgDHHPvdw",
+      "resolved_name": "sceNetResolverCreate",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "304ooNZxWDY",
+      "resolved_name": "sceNetRecvfrom",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "9wO9XrMsNhc",
+      "resolved_name": "sceNetRecv",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "K7RlrTkI-mw",
+      "resolved_name": "sceNetPoolDestroy",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "dgJBaeJnGpo",
+      "resolved_name": "sceNetPoolCreate",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "Rbvt+5Y2iEw",
+      "resolved_name": "sceNetNtohs",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "pQGpHYopAIY",
+      "resolved_name": "sceNetNtohl",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "kOj1HiAGE54",
+      "resolved_name": "sceNetListen",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "bErx49PgxyY",
+      "resolved_name": "sceNetBind",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "OXXX4mUk3uk",
+      "resolved_name": "sceNetConnect",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "Nlev7Lg8k3A",
+      "resolved_name": "sceNetInit",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "8Kcp5d-q1Uo",
+      "resolved_name": "sceNetInetPton",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "9vA2aW+CHuA",
+      "resolved_name": "sceNetInetNtop",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "iWQWrwiSt8A",
+      "resolved_name": "sceNetHtons",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "xphrZusl78E",
+      "resolved_name": "sceNetGetsockopt",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "hoOAofhhRvE",
+      "resolved_name": "sceNetGetsockname",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "9T2pDF2Ryqg",
+      "resolved_name": "sceNetHtonl",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "hLuXdjHnhiI",
+      "resolved_name": "sceNetGetSockInfo",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "6Oc0bLsIYe0",
+      "resolved_name": "sceNetGetMacAddress",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "ZVw46bsasAk",
+      "resolved_name": "sceNetEpollControl",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "SF47kB2MNTo",
+      "resolved_name": "sceNetEpollCreate",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "Inp1lfL+Jdw",
+      "resolved_name": "sceNetEpollDestroy",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "drjIbDbA7UQ",
+      "resolved_name": "sceNetEpollWait",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "HQOwnfMGipQ",
+      "resolved_name": "sceNetErrnoLoc",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "cTGkc6-TBlI",
+      "resolved_name": "sceNetTerm",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "45ggEzakPJQ",
+      "resolved_name": "sceNetSocketClose",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "zJGf8xjFnQE",
+      "resolved_name": "sceNetSocketAbort",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "Q4qBuN-c0ZM",
+      "resolved_name": "sceNetSocket",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "TSM6whtekok",
+      "resolved_name": "sceNetShutdown",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "2mKX2Spso7I",
+      "resolved_name": "sceNetSetsockopt",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "gvD1greCu0A",
+      "resolved_name": "sceNetSendto",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "beRjXBn-z+o",
+      "resolved_name": "sceNetSend",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "Nd91WaWmG2w",
+      "resolved_name": "sceNetResolverStartNtoa",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "Apb4YDxKsRI",
+      "resolved_name": "sceNetResolverStartAton",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "J5i3hiLJMPk",
+      "resolved_name": "sceNetResolverGetError",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "kJlYH5uMAWI",
+      "resolved_name": "sceNetResolverDestroy",
+      "import_lib_name": "libSceNet",
+      "category": "network_np"
+    },
+    {
+      "nid": "iQw3iQPhvUQ",
+      "resolved_name": "sceNetCtlCheckCallback",
+      "import_lib_name": "libSceNetCtl",
+      "category": "network_np"
+    },
+    {
+      "nid": "obuxdTiwkF8",
+      "resolved_name": "sceNetCtlGetInfo",
+      "import_lib_name": "libSceNetCtl",
+      "category": "network_np"
+    },
+    {
+      "nid": "0cBgduPRR+M",
+      "resolved_name": "sceNetCtlGetResult",
+      "import_lib_name": "libSceNetCtl",
+      "category": "network_np"
+    },
+    {
+      "nid": "uBPlr0lbuiI",
+      "resolved_name": "sceNetCtlGetState",
+      "import_lib_name": "libSceNetCtl",
+      "category": "network_np"
+    },
+    {
+      "nid": "UJ+Z7Q+4ck0",
+      "resolved_name": "sceNetCtlRegisterCallback",
+      "import_lib_name": "libSceNetCtl",
+      "category": "network_np"
+    },
+    {
+      "nid": "Rqm2OnZMCz0",
+      "resolved_name": "sceNetCtlUnregisterCallback",
+      "import_lib_name": "libSceNetCtl",
+      "category": "network_np"
+    },
+    {
+      "nid": "3GPpjQdAMTw",
+      "resolved_name": "__cxa_guard_acquire",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "9rAeANT2tyE",
+      "resolved_name": "__cxa_guard_release",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "b0xyllnVY-I",
+      "resolved_name": "sceGnmAddEqEvent",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "b08AgtPlHPg",
+      "resolved_name": "sceGnmAreSubmitsAllowed",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "ihxrbsoSKWc",
+      "resolved_name": "sceGnmBeginWorkload",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "5udAm+6boVg",
+      "resolved_name": "sceGnmCreateWorkloadStream",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "qpGITzPE+Zc",
+      "resolved_name": "sceGnmDebugHardwareStatus",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "PVT+fuoS9gU",
+      "resolved_name": "sceGnmDeleteEqEvent",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "UtObDRQiGbs",
+      "resolved_name": "sceGnmDestroyWorkloadStream",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "bX5IbRvECXk",
+      "resolved_name": "sceGnmDingDong",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "byXlqupd8cE",
+      "resolved_name": "sceGnmDingDongForWorkload",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "HHo1BAljZO8",
+      "resolved_name": "sceGnmDisableMipStatsReport",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "TLV4mswiZ4A",
+      "resolved_name": "sceGnmDriverCaptureInProgress",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "R6z1xM3pW-w",
+      "resolved_name": "sceGnmDriverTraceInProgress",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "d88anrgNoKY",
+      "resolved_name": "sceGnmDriverTriggerCapture",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "Fa3x75OOLRA",
+      "resolved_name": "sceGnmEndWorkload",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "iBt3Oe00Kvc",
+      "resolved_name": "sceGnmFlushGarlic",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "UoYY0DWMC0U",
+      "resolved_name": "sceGnmGetEqEventType",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "H7-fgvEutM0",
+      "resolved_name": "sceGnmGetEqTimeStamp",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "oL4hGI1PMpw",
+      "resolved_name": "sceGnmGetGpuBlockStatus",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "tZCSL5ulnB4",
+      "resolved_name": "sceGnmGetGpuInfoStatus",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "iFirFzgYsvw",
+      "resolved_name": "sceGnmGetLastWaitedAddress",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "KnldROUkWJY",
+      "resolved_name": "sceGnmGetNumTcaUnits",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "fzJdEihTFV4",
+      "resolved_name": "sceGnmGetProtectionFaultTimeStamp",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "nEyFbYUloIM",
+      "resolved_name": "sceGnmGetShaderProgramBaseAddress",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "k7iGTvDQPLQ",
+      "resolved_name": "sceGnmGetShaderStatus",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "ln33zjBrfjk",
+      "resolved_name": "sceGnmGetTheTessellationFactorRingBufferBaseAddress",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "jg33rEKLfVs",
+      "resolved_name": "sceGnmIsUserPaEnabled",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "26PM5Mzl8zc",
+      "resolved_name": "sceGnmLogicalCuIndexToPhysicalCuIndex",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "RU74kek-N0c",
+      "resolved_name": "sceGnmLogicalCuMaskToPhysicalCuMask",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "29oKvKXzEZo",
+      "resolved_name": "sceGnmMapComputeQueue",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "A+uGq+3KFtQ",
+      "resolved_name": "sceGnmMapComputeQueueWithPriority",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "gObODli-OH8",
+      "resolved_name": "sceGnmRequestFlipAndSubmitDone",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "6YRHhh5mHCs",
+      "resolved_name": "sceGnmRequestFlipAndSubmitDoneForWorkload",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "f85orjx7qts",
+      "resolved_name": "sceGnmRequestMipStatsReportAndReset",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "jtkqXpAOY6w",
+      "resolved_name": "sceGnmSetGsRingSizes",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "XiyzNZ9J4nQ",
+      "resolved_name": "sceGnmSetWaveLimitMultipliers",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "+xuDhxlWRPg",
+      "resolved_name": "sceGnmSetupMipStatsReport",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "xbxNatawohc",
+      "resolved_name": "sceGnmSubmitAndFlipCommandBuffers",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "Ga6r7H6Y0RI",
+      "resolved_name": "sceGnmSubmitAndFlipCommandBuffersForWorkload",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "zwY0YV91TTI",
+      "resolved_name": "sceGnmSubmitCommandBuffers",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "jRcI8VcgTz4",
+      "resolved_name": "sceGnmSubmitCommandBuffersForWorkload",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "yvZ73uQUqrk",
+      "resolved_name": "sceGnmSubmitDone",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "ArSg-TGinhk",
+      "resolved_name": "sceGnmUnmapComputeQueue",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "WslcK1FQcGI",
+      "resolved_name": "sceKernelIsNeoMode",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "u9YKpRRHe-M",
+      "resolved_name": "sceRazorCaptureImmediate",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "f33OrruQYbM",
+      "resolved_name": "sceRazorIsLoaded",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "FUHG8sQ3R58",
+      "resolved_name": "sceGnmSetEsShader",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "UJwNuMBcUAk",
+      "resolved_name": "sceGnmSetGsShader",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "VJNjFtqiF5w",
+      "resolved_name": "sceGnmSetHsShader",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "vckdzbQ46SI",
+      "resolved_name": "sceGnmSetLsShader",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "5uFKckiJYRM",
+      "resolved_name": "sceGnmSetPsShader350",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "cFCp0NX8wf0",
+      "resolved_name": "sceGnmSetVgtControl",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "gAhCn6UiU4Y",
+      "resolved_name": "sceGnmSetVsShader",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "0BzLGljcwBo",
+      "resolved_name": "sceGnmDispatchDirect",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "Z43vKp5k7r0",
+      "resolved_name": "sceGnmDispatchIndirect",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "wED4ZXCFJT0",
+      "resolved_name": "sceGnmDispatchIndirectOnMec",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "nF6bFRUBRAU",
+      "resolved_name": "sceGnmDispatchInitDefaultHardwareState",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "HlTPoZ-oY7Y",
+      "resolved_name": "sceGnmDrawIndex",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "GGsn7jMTxw4",
+      "resolved_name": "sceGnmDrawIndexAuto",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "ED9-Fjr8Ta4",
+      "resolved_name": "sceGnmDrawIndexIndirect",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "5q95ravnueg",
+      "resolved_name": "sceGnmDrawIndexIndirectMulti",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "jHdPvIzlpKc",
+      "resolved_name": "sceGnmDrawIndexMultiInstanced",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "oYM+YzfCm2Y",
+      "resolved_name": "sceGnmDrawIndexOffset",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "4v+otIIdjqg",
+      "resolved_name": "sceGnmDrawIndirect",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "f5QQLp9rzGk",
+      "resolved_name": "sceGnmDrawIndirectMulti",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "yb2cRhagD1I",
+      "resolved_name": "sceGnmDrawInitDefaultHardwareState350",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "8lH54sfjfmU",
+      "resolved_name": "sceGnmDrawInitToDefaultContextState",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "stDSYW2SBVM",
+      "resolved_name": "sceGnmDrawOpaqueAuto",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "nLM2i2+65hA",
+      "resolved_name": "sceGnmUpdateGsShader",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "GNlx+y7xPdE",
+      "resolved_name": "sceGnmUpdateHsShader",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "mLVL7N7BVBg",
+      "resolved_name": "sceGnmUpdatePsShader350",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "V31V01UiScY",
+      "resolved_name": "sceGnmUpdateVsShader",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "7qZVNgEu+SY",
+      "resolved_name": "sceGnmInsertPopMarker",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "aPIZJTXC+cU",
+      "resolved_name": "sceGnmInsertPushColorMarker",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "W1Etj-jlW7Y",
+      "resolved_name": "sceGnmInsertPushMarker",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "aj3L-iaFmyk",
+      "resolved_name": "sceGnmInsertSetColorMarker",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "jiItzS6+22g",
+      "resolved_name": "sceGnmInsertSetMarker",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "URDgJcXhQOs",
+      "resolved_name": "sceGnmInsertThreadTraceMarker",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "1qXLHIpROPE",
+      "resolved_name": "sceGnmInsertWaitFlipDone",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "MYRtYhojKdA",
+      "resolved_name": "sceGnmResetVgtControl",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "Kx-h-nWQJ8A",
+      "resolved_name": "sceGnmSetCsShaderWithModifier",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "X9Omw9dwv5M",
+      "resolved_name": "sceGnmSetEmbeddedPsShader",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "+AFvOEXrKJk",
+      "resolved_name": "sceGnmSetEmbeddedVsShader",
+      "import_lib_name": "libSceGnmDriver",
+      "category": "graphics"
+    },
+    {
+      "nid": "JPh3Zgg0Zwc",
+      "resolved_name": "sceJpegDecCreate",
+      "import_lib_name": "libSceJpegDec",
+      "category": "misc"
+    },
+    {
+      "nid": "1kzQRoWEgSA",
+      "resolved_name": "sceJpegDecDecode",
+      "import_lib_name": "libSceJpegDec",
+      "category": "misc"
+    },
+    {
+      "nid": "Hwh11+m5KoI",
+      "resolved_name": "sceJpegDecDelete",
+      "import_lib_name": "libSceJpegDec",
+      "category": "misc"
+    },
+    {
+      "nid": "LSinoSQH790",
+      "resolved_name": "sceJpegDecParseHeader",
+      "import_lib_name": "libSceJpegDec",
+      "category": "misc"
+    },
+    {
+      "nid": "uNAUmANZMEw",
+      "resolved_name": "sceJpegDecQueryMemorySize",
+      "import_lib_name": "libSceJpegDec",
+      "category": "misc"
+    },
+    {
+      "nid": "K+rocojkr-I",
+      "resolved_name": "sceJpegEncCreate",
+      "import_lib_name": "libSceJpegEnc",
+      "category": "misc"
+    },
+    {
+      "nid": "j1LyMdaM+C0",
+      "resolved_name": "sceJpegEncDelete",
+      "import_lib_name": "libSceJpegEnc",
+      "category": "misc"
+    },
+    {
+      "nid": "QbrU0cUghEM",
+      "resolved_name": "sceJpegEncEncode",
+      "import_lib_name": "libSceJpegEnc",
+      "category": "misc"
+    },
+    {
+      "nid": "o6ZgXfFdWXQ",
+      "resolved_name": "sceJpegEncQueryMemorySize",
+      "import_lib_name": "libSceJpegEnc",
+      "category": "misc"
+    },
+    {
+      "nid": "m0uW+8pFyaw",
+      "resolved_name": "scePngDecCreate",
+      "import_lib_name": "libScePngDec",
+      "category": "misc"
+    },
+    {
+      "nid": "WC216DD3El4",
+      "resolved_name": "scePngDecDecode",
+      "import_lib_name": "libScePngDec",
+      "category": "misc"
+    },
+    {
+      "nid": "QbD+eENEwo8",
+      "resolved_name": "scePngDecDelete",
+      "import_lib_name": "libScePngDec",
+      "category": "misc"
+    },
+    {
+      "nid": "U6h4e5JRPaQ",
+      "resolved_name": "scePngDecParseHeader",
+      "import_lib_name": "libScePngDec",
+      "category": "misc"
+    },
+    {
+      "nid": "-6srIGbLTIU",
+      "resolved_name": "scePngDecQueryMemorySize",
+      "import_lib_name": "libScePngDec",
+      "category": "misc"
+    },
+    {
+      "nid": "7aGTPfrqT9s",
+      "resolved_name": "scePngEncCreate",
+      "import_lib_name": "libScePngEnc",
+      "category": "misc"
+    },
+    {
+      "nid": "RUrWdwTWZy8",
+      "resolved_name": "scePngEncDelete",
+      "import_lib_name": "libScePngEnc",
+      "category": "misc"
+    },
+    {
+      "nid": "xgDjJKpcyHo",
+      "resolved_name": "scePngEncEncode",
+      "import_lib_name": "libScePngEnc",
+      "category": "misc"
+    },
+    {
+      "nid": "9030RnBDoh4",
+      "resolved_name": "scePngEncQueryMemorySize",
+      "import_lib_name": "libScePngEnc",
+      "category": "misc"
+    },
+    {
+      "nid": "6ncge5+l5Qs",
+      "resolved_name": "scePadClose",
+      "import_lib_name": "libScePad",
+      "category": "input"
+    },
+    {
+      "nid": "xk0AcarP3V4",
+      "resolved_name": "scePadOpen",
+      "import_lib_name": "libScePad",
+      "category": "input"
+    },
+    {
+      "nid": "gjP9-KQzoUk",
+      "resolved_name": "scePadGetControllerInformation",
+      "import_lib_name": "libScePad",
+      "category": "input"
+    },
+    {
+      "nid": "hv1luiJrqQM",
+      "resolved_name": "scePadInit",
+      "import_lib_name": "libScePad",
+      "category": "input"
+    },
+    {
+      "nid": "YndgXqQVV7c",
+      "resolved_name": "scePadReadState",
+      "import_lib_name": "libScePad",
+      "category": "input"
+    },
+    {
+      "nid": "yFVnOdGxvZY",
+      "resolved_name": "scePadSetVibration",
+      "import_lib_name": "libScePad",
+      "category": "input"
+    },
+    {
+      "nid": "clVvL4ZDntw",
+      "resolved_name": "scePadSetMotionSensorState",
+      "import_lib_name": "libScePad",
+      "category": "input"
+    },
+    {
+      "nid": "w3BY+tAEiQY",
+      "resolved_name": "sceVideoOutRegisterBuffers",
+      "import_lib_name": "libSceVideoOut",
+      "category": "graphics"
+    },
+    {
+      "nid": "Up36PTk687E",
+      "resolved_name": "sceVideoOutOpen",
+      "import_lib_name": "libSceVideoOut",
+      "category": "graphics"
+    },
+    {
+      "nid": "pv9CI5VC+R0",
+      "resolved_name": "sceVideoOutAdjustColor_",
+      "import_lib_name": "libSceVideoOut",
+      "category": "graphics"
+    },
+    {
+      "nid": "DYhhWbJSeRg",
+      "resolved_name": "sceVideoOutColorSettingsSetGamma_",
+      "import_lib_name": "libSceVideoOut",
+      "category": "graphics"
+    },
+    {
+      "nid": "MTxxrOCeSig",
+      "resolved_name": "sceVideoOutSetWindowModeMargins",
+      "import_lib_name": "libSceVideoOut",
+      "category": "graphics"
+    },
+    {
+      "nid": "CBiu4mCE1DA",
+      "resolved_name": "sceVideoOutSetFlipRate",
+      "import_lib_name": "libSceVideoOut",
+      "category": "graphics"
+    },
+    {
+      "nid": "i6-sR91Wt-4",
+      "resolved_name": "sceVideoOutSetBufferAttribute",
+      "import_lib_name": "libSceVideoOut",
+      "category": "graphics"
+    },
+    {
+      "nid": "3e+4Iv7IJ8U",
+      "resolved_name": "accept",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "KuOmgKoqCdY",
+      "resolved_name": "bind",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "lLMT9vJAck0",
+      "resolved_name": "clock_gettime",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "bY-PO6JhzhQ",
+      "resolved_name": "close",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "HoLVWNanBBc",
+      "resolved_name": "getpid",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "6O8EwYOgH9Y",
+      "resolved_name": "getsockopt",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "n88vx3C5nW8",
+      "resolved_name": "gettimeofday",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "pxnCmagrtao",
+      "resolved_name": "listen",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "zHchY8ft5pk",
+      "resolved_name": "pthread_attr_destroy",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "wtkt-teR1so",
+      "resolved_name": "pthread_attr_init",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "E+tyo3lp5Lw",
+      "resolved_name": "pthread_attr_setdetachstate",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "2Q0z6rnBrTE",
+      "resolved_name": "pthread_attr_setstacksize",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "h9CcP3J0oVM",
+      "resolved_name": "pthread_join",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "ltCfaGr2JGE",
+      "resolved_name": "pthread_mutex_destroy",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "ttHNfU+qDBU",
+      "resolved_name": "pthread_mutex_init",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "7H0iTOciTLo",
+      "resolved_name": "pthread_mutex_lock",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "K-jXhbt2gn4",
+      "resolved_name": "pthread_mutex_trylock",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "2Z+PpY6CaJg",
+      "resolved_name": "pthread_mutex_unlock",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "HF7lK46xzjY",
+      "resolved_name": "pthread_mutexattr_destroy",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "dQHWEsJtoE4",
+      "resolved_name": "pthread_mutexattr_init",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "mDmgMOGVUqg",
+      "resolved_name": "pthread_mutexattr_settype",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "EotR8a3ASf4",
+      "resolved_name": "pthread_self",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "Xs9hdiD7sAA",
+      "resolved_name": "pthread_setschedparam",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "AqBioC2vF3I",
+      "resolved_name": "read",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "Ez8xjo9UF4E",
+      "resolved_name": "recv",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "lUk6wrGXyMw",
+      "resolved_name": "recvfrom",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "NN01qLRhiqU",
+      "resolved_name": "rename",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "T8fER+tIGgk",
+      "resolved_name": "select",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "cDW233RAwWo",
+      "resolved_name": "sem_destroy",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "pDuPEf3m4fI",
+      "resolved_name": "sem_init",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "IKP8typ0QUk",
+      "resolved_name": "sem_post",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "w5IHyvahg-o",
+      "resolved_name": "sem_timedwait",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "YCV5dGGBcCo",
+      "resolved_name": "sem_wait",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "fZOeZIOEmLw",
+      "resolved_name": "send",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "oBr313PppNE",
+      "resolved_name": "sendto",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "fFxGkxF2bVo",
+      "resolved_name": "setsockopt",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "TUuiYS2kE8s",
+      "resolved_name": "shutdown",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "TU-d9PfIHPM",
+      "resolved_name": "socket",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "E6ao34wPw+U",
+      "resolved_name": "stat",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "QcteRwbsnV0",
+      "resolved_name": "usleep",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "nid": "g8cM39EUZ6o",
+      "resolved_name": "sceSysmoduleLoadModule",
+      "import_lib_name": "libSceSysmodule",
+      "category": "misc"
+    },
+    {
+      "nid": "eR2bZFAAU0Q",
+      "resolved_name": "sceSysmoduleUnloadModule",
+      "import_lib_name": "libSceSysmodule",
+      "category": "misc"
+    },
+    {
+      "nid": "0-p4O8FINmU",
+      "resolved_name": "sceFiosDHCloseSync",
+      "import_lib_name": "libSceFios2",
+      "category": "filesystem"
+    },
+    {
+      "nid": "uCkgJOrYUL4",
+      "resolved_name": "sceFiosDHOpen",
+      "import_lib_name": "libSceFios2",
+      "category": "filesystem"
+    },
+    {
+      "nid": "GGqucL9F+YI",
+      "resolved_name": "sceFiosDHOpenSync",
+      "import_lib_name": "libSceFios2",
+      "category": "filesystem"
+    },
+    {
+      "nid": "odjOGg8harg",
+      "resolved_name": "sceFiosDHReadSync",
+      "import_lib_name": "libSceFios2",
+      "category": "filesystem"
+    },
+    {
+      "nid": "-ULUBK21QgE",
+      "resolved_name": "sceFiosDirectoryCreate",
+      "import_lib_name": "libSceFios2",
+      "category": "filesystem"
+    },
+    {
+      "nid": "5sYNBNK+W3g",
+      "resolved_name": "sceFiosFHClose",
+      "import_lib_name": "libSceFios2",
+      "category": "filesystem"
+    },
+    {
+      "nid": "AOujSGqU+ms",
+      "resolved_name": "sceFiosFHCloseSync",
+      "import_lib_name": "libSceFios2",
+      "category": "filesystem"
+    },
+    {
+      "nid": "FdjoqFQOlt0",
+      "resolved_name": "sceFiosFHGetSize",
+      "import_lib_name": "libSceFios2",
+      "category": "filesystem"
+    },
+    {
+      "nid": "b44anV2D7K0",
+      "resolved_name": "sceFiosFHOpenSync",
+      "import_lib_name": "libSceFios2",
+      "category": "filesystem"
+    },
+    {
+      "nid": "rR8wq7YFRZs",
+      "resolved_name": "sceFiosFHPread",
+      "import_lib_name": "libSceFios2",
+      "category": "filesystem"
+    },
+    {
+      "nid": "PbxGVfOvUQY",
+      "resolved_name": "sceFiosFHPwrite",
+      "import_lib_name": "libSceFios2",
+      "category": "filesystem"
+    },
+    {
+      "nid": "Bn2ZF4ZjeuQ",
+      "resolved_name": "sceFiosFHReadSync",
+      "import_lib_name": "libSceFios2",
+      "category": "filesystem"
+    },
+    {
+      "nid": "xReSebwKApA",
+      "resolved_name": "sceFiosFHSeek",
+      "import_lib_name": "libSceFios2",
+      "category": "filesystem"
+    },
+    {
+      "nid": "EzzSJz6yuMc",
+      "resolved_name": "sceFiosFHSyncSync",
+      "import_lib_name": "libSceFios2",
+      "category": "filesystem"
+    },
+    {
+      "nid": "MrRFrdgpsx8",
+      "resolved_name": "sceFiosFHTell",
+      "import_lib_name": "libSceFios2",
+      "category": "filesystem"
+    },
+    {
+      "nid": "Kl-TbrDU9YM",
+      "resolved_name": "sceFiosFHWriteSync",
+      "import_lib_name": "libSceFios2",
+      "category": "filesystem"
+    },
+    {
+      "nid": "bDupEgbQ6Fk",
+      "resolved_name": "sceFiosFileDeleteSync",
+      "import_lib_name": "libSceFios2",
+      "category": "filesystem"
+    },
+    {
+      "nid": "wAKZ-det+yo",
+      "resolved_name": "sceFiosInitialize",
+      "import_lib_name": "libSceFios2",
+      "category": "filesystem"
+    },
+    {
+      "nid": "FA7dUleeGik",
+      "resolved_name": "sceFiosOpCancel",
+      "import_lib_name": "libSceFios2",
+      "category": "filesystem"
+    },
+    {
+      "nid": "5cyEcilO-J0",
+      "resolved_name": "sceFiosOpDelete",
+      "import_lib_name": "libSceFios2",
+      "category": "filesystem"
+    },
+    {
+      "nid": "+FRvKknUj1I",
+      "resolved_name": "sceFiosOpGetActualCount",
+      "import_lib_name": "libSceFios2",
+      "category": "filesystem"
+    },
+    {
+      "nid": "SnoQQWnGK9I",
+      "resolved_name": "sceFiosOpWait",
+      "import_lib_name": "libSceFios2",
+      "category": "filesystem"
+    },
+    {
+      "nid": "jayvY07C5dk",
+      "resolved_name": "sceFiosStatSync",
+      "import_lib_name": "libSceFios2",
+      "category": "filesystem"
+    },
+    {
+      "nid": "3HAgZPl1v+4",
+      "resolved_name": "sceFiosTerminate",
+      "import_lib_name": "libSceFios2",
+      "category": "filesystem"
+    },
+    {
+      "nid": "dmDybN--Fn8",
+      "resolved_name": "sceAjmBatchJobControlBufferRa",
+      "import_lib_name": "libSceAjm",
+      "category": "audio"
+    },
+    {
+      "nid": "7jdAXK+2fMo",
+      "resolved_name": "sceAjmBatchJobRunSplitBufferRa",
+      "import_lib_name": "libSceAjm",
+      "category": "audio"
+    },
+    {
+      "nid": "fFFkk0xfGWs",
+      "resolved_name": "sceAjmBatchStartBuffer",
+      "import_lib_name": "libSceAjm",
+      "category": "audio"
+    },
+    {
+      "nid": "-qLsfDAywIY",
+      "resolved_name": "sceAjmBatchWait",
+      "import_lib_name": "libSceAjm",
+      "category": "audio"
+    },
+    {
+      "nid": "MHur6qCsUus",
+      "resolved_name": "sceAjmFinalize",
+      "import_lib_name": "libSceAjm",
+      "category": "audio"
+    },
+    {
+      "nid": "dl+4eHSzUu4",
+      "resolved_name": "sceAjmInitialize",
+      "import_lib_name": "libSceAjm",
+      "category": "audio"
+    },
+    {
+      "nid": "AxoDrINp4J8",
+      "resolved_name": "sceAjmInstanceCreate",
+      "import_lib_name": "libSceAjm",
+      "category": "audio"
+    },
+    {
+      "nid": "RbLbuKv8zho",
+      "resolved_name": "sceAjmInstanceDestroy",
+      "import_lib_name": "libSceAjm",
+      "category": "audio"
+    },
+    {
+      "nid": "Q3dyFuwGn64",
+      "resolved_name": "sceAjmModuleRegister",
+      "import_lib_name": "libSceAjm",
+      "category": "audio"
+    },
+    {
+      "nid": "Wi7DtlLV+KI",
+      "resolved_name": "sceAjmModuleUnregister",
+      "import_lib_name": "libSceAjm",
+      "category": "audio"
+    },
+    {
+      "nid": "mmt8Sa6tL6c",
+      "resolved_name": "_sceUltMutexCreate",
+      "import_lib_name": "libSceUlt",
+      "category": "misc"
+    },
+    {
+      "nid": "1+8t9aHLiz8",
+      "resolved_name": "_sceUltMutexOptParamInitialize",
+      "import_lib_name": "libSceUlt",
+      "category": "misc"
+    },
+    {
+      "nid": "YiHujOG9vXY",
+      "resolved_name": "_sceUltWaitingQueueResourcePoolCreate",
+      "import_lib_name": "libSceUlt",
+      "category": "misc"
+    },
+    {
+      "nid": "d-kSG2fLrvI",
+      "resolved_name": "sceUltFinalize",
+      "import_lib_name": "libSceUlt",
+      "category": "misc"
+    },
+    {
+      "nid": "hZIg1EWGsHM",
+      "resolved_name": "sceUltInitialize",
+      "import_lib_name": "libSceUlt",
+      "category": "misc"
+    },
+    {
+      "nid": "jW+HnafeS3Y",
+      "resolved_name": "sceUltMutexDestroy",
+      "import_lib_name": "libSceUlt",
+      "category": "misc"
+    },
+    {
+      "nid": "8hEGkR1pfr8",
+      "resolved_name": "sceUltMutexLock",
+      "import_lib_name": "libSceUlt",
+      "category": "misc"
+    },
+    {
+      "nid": "h0XebKiMBtk",
+      "resolved_name": "sceUltMutexUnlock",
+      "import_lib_name": "libSceUlt",
+      "category": "misc"
+    },
+    {
+      "nid": "or55417wcDk",
+      "resolved_name": "sceUltWaitingQueueResourcePoolDestroy",
+      "import_lib_name": "libSceUlt",
+      "category": "misc"
+    },
+    {
+      "nid": "WIWV1Qd7PFU",
+      "resolved_name": "sceUltWaitingQueueResourcePoolGetWorkAreaSize",
+      "import_lib_name": "libSceUlt",
+      "category": "misc"
+    },
+    {
+      "nid": "RwXD8grHZHM",
+      "resolved_name": "sceSslFreeSslCertName",
+      "import_lib_name": "libSceSsl",
+      "category": "network_np"
+    },
+    {
+      "nid": "7whYpYfHP74",
+      "resolved_name": "sceSslGetIssuerName",
+      "import_lib_name": "libSceSsl",
+      "category": "network_np"
+    },
+    {
+      "nid": "-PoIzr3PEk0",
+      "resolved_name": "sceSslGetMemoryPoolStats",
+      "import_lib_name": "libSceSsl",
+      "category": "network_np"
+    },
+    {
+      "nid": "R1ePzopYPYM",
+      "resolved_name": "sceSslGetNameEntryCount",
+      "import_lib_name": "libSceSsl",
+      "category": "network_np"
+    },
+    {
+      "nid": "7RBSTKGrmDA",
+      "resolved_name": "sceSslGetNameEntryInfo",
+      "import_lib_name": "libSceSsl",
+      "category": "network_np"
+    },
+    {
+      "nid": "xHpt6+2pGYk",
+      "resolved_name": "sceSslGetNotAfter",
+      "import_lib_name": "libSceSsl",
+      "category": "network_np"
+    },
+    {
+      "nid": "Eo0S65Jy28Q",
+      "resolved_name": "sceSslGetNotBefore",
+      "import_lib_name": "libSceSsl",
+      "category": "network_np"
+    },
+    {
+      "nid": "dQReuBX9sD8",
+      "resolved_name": "sceSslGetSubjectName",
+      "import_lib_name": "libSceSsl",
+      "category": "network_np"
+    },
+    {
+      "nid": "hdpVEUDFW3s",
+      "resolved_name": "sceSslInit",
+      "import_lib_name": "libSceSsl",
+      "category": "network_np"
+    },
+    {
+      "nid": "0K1yQ6Lv-Yc",
+      "resolved_name": "sceSslTerm",
+      "import_lib_name": "libSceSsl",
+      "category": "network_np"
+    },
+    {
+      "nid": "hvG6GfBMXg8",
+      "resolved_name": "sceHttpAbortRequest",
+      "import_lib_name": "libSceHttp",
+      "category": "network_np"
+    },
+    {
+      "nid": "EY28T2bkN7k",
+      "resolved_name": "sceHttpAddRequestHeader",
+      "import_lib_name": "libSceHttp",
+      "category": "network_np"
+    },
+    {
+      "nid": "qgxDBjorUxs",
+      "resolved_name": "sceHttpCreateConnectionWithURL",
+      "import_lib_name": "libSceHttp",
+      "category": "network_np"
+    },
+    {
+      "nid": "6381dWF+xsQ",
+      "resolved_name": "sceHttpCreateEpoll",
+      "import_lib_name": "libSceHttp",
+      "category": "network_np"
+    },
+    {
+      "nid": "tsGVru3hCe8",
+      "resolved_name": "sceHttpCreateRequest",
+      "import_lib_name": "libSceHttp",
+      "category": "network_np"
+    },
+    {
+      "nid": "Aeu5wVKkF9w",
+      "resolved_name": "sceHttpCreateRequestWithURL",
+      "import_lib_name": "libSceHttp",
+      "category": "network_np"
+    },
+    {
+      "nid": "0gYjPTR-6cY",
+      "resolved_name": "sceHttpCreateTemplate",
+      "import_lib_name": "libSceHttp",
+      "category": "network_np"
+    },
+    {
+      "nid": "qISjDHrxONc",
+      "resolved_name": "sceHttpWaitRequest",
+      "import_lib_name": "libSceHttp",
+      "category": "network_np"
+    },
+    {
+      "nid": "mSQCxzWTwVI",
+      "resolved_name": "sceHttpsDisableOption",
+      "import_lib_name": "libSceHttp",
+      "category": "network_np"
+    },
+    {
+      "nid": "P6A3ytpsiYc",
+      "resolved_name": "sceHttpDeleteConnection",
+      "import_lib_name": "libSceHttp",
+      "category": "network_np"
+    },
+    {
+      "nid": "qe7oZ+v4PWA",
+      "resolved_name": "sceHttpDeleteRequest",
+      "import_lib_name": "libSceHttp",
+      "category": "network_np"
+    },
+    {
+      "nid": "4I8vEpuEhZ8",
+      "resolved_name": "sceHttpDeleteTemplate",
+      "import_lib_name": "libSceHttp",
+      "category": "network_np"
+    },
+    {
+      "nid": "wYhXVfS2Et4",
+      "resolved_name": "sceHttpDestroyEpoll",
+      "import_lib_name": "libSceHttp",
+      "category": "network_np"
+    },
+    {
+      "nid": "htyBOoWeS58",
+      "resolved_name": "sceHttpsSetSslCallback",
+      "import_lib_name": "libSceHttp",
+      "category": "network_np"
+    },
+    {
+      "nid": "aCYPMSUIaP8",
+      "resolved_name": "sceHttpGetAllResponseHeaders",
+      "import_lib_name": "libSceHttp",
+      "category": "network_np"
+    },
+    {
+      "nid": "16sMmVuOvgU",
+      "resolved_name": "sceHttpGetMemoryPoolStats",
+      "import_lib_name": "libSceHttp",
+      "category": "network_np"
+    },
+    {
+      "nid": "yuO2H2Uvnos",
+      "resolved_name": "sceHttpGetResponseContentLength",
+      "import_lib_name": "libSceHttp",
+      "category": "network_np"
+    },
+    {
+      "nid": "0a2TBNfE3BU",
+      "resolved_name": "sceHttpGetStatusCode",
+      "import_lib_name": "libSceHttp",
+      "category": "network_np"
+    },
+    {
+      "nid": "A9cVMUtEp4Y",
+      "resolved_name": "sceHttpInit",
+      "import_lib_name": "libSceHttp",
+      "category": "network_np"
+    },
+    {
+      "nid": "Qq8SfuJJJqE",
+      "resolved_name": "sceHttpParseStatusLine",
+      "import_lib_name": "libSceHttp",
+      "category": "network_np"
+    },
+    {
+      "nid": "P5pdoykPYTk",
+      "resolved_name": "sceHttpReadData",
+      "import_lib_name": "libSceHttp",
+      "category": "network_np"
+    },
+    {
+      "nid": "1e2BNwI-XzE",
+      "resolved_name": "sceHttpSendRequest",
+      "import_lib_name": "libSceHttp",
+      "category": "network_np"
+    },
+    {
+      "nid": "qFg2SuyTJJY",
+      "resolved_name": "sceHttpSetAuthEnabled",
+      "import_lib_name": "libSceHttp",
+      "category": "network_np"
+    },
+    {
+      "nid": "T-mGo9f3Pu4",
+      "resolved_name": "sceHttpSetAutoRedirect",
+      "import_lib_name": "libSceHttp",
+      "category": "network_np"
+    },
+    {
+      "nid": "-xm7kZQNpHI",
+      "resolved_name": "sceHttpSetEpoll",
+      "import_lib_name": "libSceHttp",
+      "category": "network_np"
+    },
+    {
+      "nid": "s2-NPIvz+iA",
+      "resolved_name": "sceHttpSetNonblock",
+      "import_lib_name": "libSceHttp",
+      "category": "network_np"
+    },
+    {
+      "nid": "Ik-KpLTlf7Q",
+      "resolved_name": "sceHttpTerm",
+      "import_lib_name": "libSceHttp",
+      "category": "network_np"
+    },
+    {
+      "nid": "59tL1AQBb8U",
+      "resolved_name": "sceHttpUnsetEpoll",
+      "import_lib_name": "libSceHttp",
+      "category": "network_np"
+    },
+    {
+      "nid": "cE7wIsqXdZ8",
+      "resolved_name": "sceNpAuthAbortRequest",
+      "import_lib_name": "libSceNpAuth",
+      "category": "network_np"
+    },
+    {
+      "nid": "N+mr7GjTvr8",
+      "resolved_name": "sceNpAuthCreateAsyncRequest",
+      "import_lib_name": "libSceNpAuth",
+      "category": "network_np"
+    },
+    {
+      "nid": "H8wG9Bk-nPc",
+      "resolved_name": "sceNpAuthDeleteRequest",
+      "import_lib_name": "libSceNpAuth",
+      "category": "network_np"
+    },
+    {
+      "nid": "KxGkOrQJTqY",
+      "resolved_name": "sceNpAuthGetAuthorizationCode",
+      "import_lib_name": "libSceNpAuth",
+      "category": "network_np"
+    },
+    {
+      "nid": "gjSyfzSsDcE",
+      "resolved_name": "sceNpAuthPollAsync",
+      "import_lib_name": "libSceNpAuth",
+      "category": "network_np"
+    },
+    {
+      "nid": "r6MyYJkryz8",
+      "resolved_name": "sceNpCheckPlus",
+      "import_lib_name": "libSceNpManager",
+      "category": "network_np"
+    },
+    {
+      "nid": "OzKvTvg3ZYU",
+      "resolved_name": "sceNpAbortRequest",
+      "import_lib_name": "libSceNpManager",
+      "category": "network_np"
+    },
+    {
+      "nid": "2rsFmlGWleQ",
+      "resolved_name": "sceNpCheckNpAvailability",
+      "import_lib_name": "libSceNpManager",
+      "category": "network_np"
+    },
+    {
+      "nid": "8VBTeRf1ZwI",
+      "resolved_name": "sceNpGetAccountDateOfBirth",
+      "import_lib_name": "libSceNpManager",
+      "category": "network_np"
+    },
+    {
+      "nid": "eiqMCt9UshI",
+      "resolved_name": "sceNpCreateAsyncRequest",
+      "import_lib_name": "libSceNpManager",
+      "category": "network_np"
+    },
+    {
+      "nid": "S7QTn72PrDw",
+      "resolved_name": "sceNpDeleteRequest",
+      "import_lib_name": "libSceNpManager",
+      "category": "network_np"
+    },
+    {
+      "nid": "Ghz9iWDUtC4",
+      "resolved_name": "sceNpGetAccountCountry",
+      "import_lib_name": "libSceNpManager",
+      "category": "network_np"
+    },
+    {
+      "nid": "a8R9-75u4iM",
+      "resolved_name": "sceNpGetAccountId",
+      "import_lib_name": "libSceNpManager",
+      "category": "network_np"
+    },
+    {
+      "nid": "KZ1Mj9yEGYc",
+      "resolved_name": "sceNpGetAccountLanguage",
+      "import_lib_name": "libSceNpManager",
+      "category": "network_np"
+    },
+    {
+      "nid": "p-o74CnoNzY",
+      "resolved_name": "sceNpGetNpId",
+      "import_lib_name": "libSceNpManager",
+      "category": "network_np"
+    },
+    {
+      "nid": "XDncXQIJUSk",
+      "resolved_name": "sceNpGetOnlineId",
+      "import_lib_name": "libSceNpManager",
+      "category": "network_np"
+    },
+    {
+      "nid": "ilwLM4zOmu4",
+      "resolved_name": "sceNpGetParentalControlInfo",
+      "import_lib_name": "libSceNpManager",
+      "category": "network_np"
+    },
+    {
+      "nid": "eQH7nWPcAgc",
+      "resolved_name": "sceNpGetState",
+      "import_lib_name": "libSceNpManager",
+      "category": "network_np"
+    },
+    {
+      "nid": "Gaxrp3EWY-M",
+      "resolved_name": "sceNpNotifyPlusFeature",
+      "import_lib_name": "libSceNpManager",
+      "category": "network_np"
+    },
+    {
+      "nid": "uqcPJLWL08M",
+      "resolved_name": "sceNpPollAsync",
+      "import_lib_name": "libSceNpManager",
+      "category": "network_np"
+    },
+    {
+      "nid": "A2CQ3kgSopQ",
+      "resolved_name": "sceNpSetContentRestriction",
+      "import_lib_name": "libSceNpManager",
+      "category": "network_np"
+    },
+    {
+      "nid": "dj+O5aD2a0Q",
+      "resolved_name": "sceNpCmpOnlineId",
+      "import_lib_name": "libSceNpCommon",
+      "category": "network_np"
+    },
+    {
+      "nid": "8533Q+LU7EQ",
+      "resolved_name": "sceNpLookupCreateTitleCtx",
+      "import_lib_name": "libSceNpUtility",
+      "category": "network_np"
+    },
+    {
+      "nid": "wLaxchvEEnk",
+      "resolved_name": "sceNpLookupDeleteRequest",
+      "import_lib_name": "libSceNpUtility",
+      "category": "network_np"
+    },
+    {
+      "nid": "eYz4v5Uek9U",
+      "resolved_name": "sceNpLookupAbortRequest",
+      "import_lib_name": "libSceNpUtility",
+      "category": "network_np"
+    },
+    {
+      "nid": "JA4+sS39GMs",
+      "resolved_name": "sceNpLookupCreateAsyncRequest",
+      "import_lib_name": "libSceNpUtility",
+      "category": "network_np"
+    },
+    {
+      "nid": "T6tnM1Uti4g",
+      "resolved_name": "sceNpLookupNpId",
+      "import_lib_name": "libSceNpUtility",
+      "category": "network_np"
+    },
+    {
+      "nid": "V4EVrruHuy8",
+      "resolved_name": "sceNpLookupPollAsync",
+      "import_lib_name": "libSceNpUtility",
+      "category": "network_np"
+    },
+    {
+      "nid": "1dMndqL-QgE",
+      "resolved_name": "sceNpWordFilterCensorComment",
+      "import_lib_name": "libSceNpUtility",
+      "category": "network_np"
+    },
+    {
+      "nid": "IEB+vgVoQbw",
+      "resolved_name": "sceNpWordFilterCreateAsyncRequest",
+      "import_lib_name": "libSceNpUtility",
+      "category": "network_np"
+    },
+    {
+      "nid": "r9BgI0PfJZg",
+      "resolved_name": "sceNpWordFilterCreateTitleCtx",
+      "import_lib_name": "libSceNpUtility",
+      "category": "network_np"
+    },
+    {
+      "nid": "PYFS1H70bDs",
+      "resolved_name": "sceNpWordFilterDeleteRequest",
+      "import_lib_name": "libSceNpUtility",
+      "category": "network_np"
+    },
+    {
+      "nid": "t0P5z5yuFPA",
+      "resolved_name": "sceNpWordFilterDeleteTitleCtx",
+      "import_lib_name": "libSceNpUtility",
+      "category": "network_np"
+    },
+    {
+      "nid": "ur5SShyG0dk",
+      "resolved_name": "sceNpWordFilterPollAsync",
+      "import_lib_name": "libSceNpUtility",
+      "category": "network_np"
+    },
+    {
+      "nid": "JzhYTP2fG18",
+      "resolved_name": "sceNpWebApiAbortRequest",
+      "import_lib_name": "libSceNpWebApi",
+      "category": "network_np"
+    },
+    {
+      "nid": "x1Y7yiYSk7c",
+      "resolved_name": "sceNpWebApiCreateContext",
+      "import_lib_name": "libSceNpWebApi",
+      "category": "network_np"
+    },
+    {
+      "nid": "rdgs5Z1MyFw",
+      "resolved_name": "sceNpWebApiCreateRequest",
+      "import_lib_name": "libSceNpWebApi",
+      "category": "network_np"
+    },
+    {
+      "nid": "XUjdsSTTZ3U",
+      "resolved_name": "sceNpWebApiDeleteContext",
+      "import_lib_name": "libSceNpWebApi",
+      "category": "network_np"
+    },
+    {
+      "nid": "noQgleu+KLE",
+      "resolved_name": "sceNpWebApiDeleteRequest",
+      "import_lib_name": "libSceNpWebApi",
+      "category": "network_np"
+    },
+    {
+      "nid": "G3AnLNdRBjE",
+      "resolved_name": "sceNpWebApiInitialize",
+      "import_lib_name": "libSceNpWebApi",
+      "category": "network_np"
+    },
+    {
+      "nid": "CQtPRSF6Ds8",
+      "resolved_name": "sceNpWebApiReadData",
+      "import_lib_name": "libSceNpWebApi",
+      "category": "network_np"
+    },
+    {
+      "nid": "KjNeZ-29ysQ",
+      "resolved_name": "sceNpWebApiSendRequest2",
+      "import_lib_name": "libSceNpWebApi",
+      "category": "network_np"
+    },
+    {
+      "nid": "asz3TtIqGF8",
+      "resolved_name": "sceNpWebApiTerminate",
+      "import_lib_name": "libSceNpWebApi",
+      "category": "network_np"
+    },
+    {
+      "nid": "r42bWcQbtZY",
+      "resolved_name": "sceNpCommerceDialogGetResult",
+      "import_lib_name": "libSceNpCommerce",
+      "category": "network_np"
+    },
+    {
+      "nid": "0aR2aWmQal4",
+      "resolved_name": "sceNpCommerceDialogInitialize",
+      "import_lib_name": "libSceNpCommerce",
+      "category": "network_np"
+    },
+    {
+      "nid": "DfSCDRA3EjY",
+      "resolved_name": "sceNpCommerceDialogOpen",
+      "import_lib_name": "libSceNpCommerce",
+      "category": "network_np"
+    },
+    {
+      "nid": "m-I92Ab50W8",
+      "resolved_name": "sceNpCommerceDialogTerminate",
+      "import_lib_name": "libSceNpCommerce",
+      "category": "network_np"
+    },
+    {
+      "nid": "LR5cwFMMCVE",
+      "resolved_name": "sceNpCommerceDialogUpdateStatus",
+      "import_lib_name": "libSceNpCommerce",
+      "category": "network_np"
+    },
+    {
+      "nid": "dsqCVsNM0Zg",
+      "resolved_name": "sceNpCommerceHidePsStoreIcon",
+      "import_lib_name": "libSceNpCommerce",
+      "category": "network_np"
+    },
+    {
+      "nid": "DHmwsa6S8Tc",
+      "resolved_name": "sceNpCommerceShowPsStoreIcon",
+      "import_lib_name": "libSceNpCommerce",
+      "category": "network_np"
+    },
+    {
+      "nid": "WWtCL5lzi7Y",
+      "resolved_name": "sceInvitationDialogClose",
+      "import_lib_name": "libSceInvitationDialog",
+      "category": "ui_dialog"
+    },
+    {
+      "nid": "8XKR6wa64iQ",
+      "resolved_name": "sceInvitationDialogGetResult",
+      "import_lib_name": "libSceInvitationDialog",
+      "category": "ui_dialog"
+    },
+    {
+      "nid": "XvA5KS56wcs",
+      "resolved_name": "sceInvitationDialogInitialize",
+      "import_lib_name": "libSceInvitationDialog",
+      "category": "ui_dialog"
+    },
+    {
+      "nid": "0zU0G+wiVLA",
+      "resolved_name": "sceInvitationDialogOpen",
+      "import_lib_name": "libSceInvitationDialog",
+      "category": "ui_dialog"
+    },
+    {
+      "nid": "B6HVJtDYxEE",
+      "resolved_name": "sceInvitationDialogTerminate",
+      "import_lib_name": "libSceInvitationDialog",
+      "category": "ui_dialog"
+    },
+    {
+      "nid": "9+g9iOq+7kg",
+      "resolved_name": "sceInvitationDialogUpdateStatus",
+      "import_lib_name": "libSceInvitationDialog",
+      "category": "ui_dialog"
+    },
+    {
+      "nid": "JeNX5F-NzQU",
+      "resolved_name": "sceFiberFinalize",
+      "import_lib_name": "libSceFiber",
+      "category": "misc"
+    },
+    {
+      "nid": "uq2Y5BFz0PE",
+      "resolved_name": "sceFiberGetInfo",
+      "import_lib_name": "libSceFiber",
+      "category": "misc"
+    },
+    {
+      "nid": "p+zLIOg27zU",
+      "resolved_name": "sceFiberGetSelf",
+      "import_lib_name": "libSceFiber",
+      "category": "misc"
+    },
+    {
+      "nid": "B0ZX2hx9DMw",
+      "resolved_name": "sceFiberReturnToThread",
+      "import_lib_name": "libSceFiber",
+      "category": "misc"
+    },
+    {
+      "nid": "a0LLrZWac0M",
+      "resolved_name": "sceFiberRun",
+      "import_lib_name": "libSceFiber",
+      "category": "misc"
+    },
+    {
+      "nid": "PFT2S-tJ7Uk",
+      "resolved_name": "sceFiberSwitch",
+      "import_lib_name": "libSceFiber",
+      "category": "misc"
+    },
+    {
+      "nid": "LozEOU8+anM",
+      "resolved_name": "sceAudioInInput",
+      "import_lib_name": "libSceAudioIn",
+      "category": "audio"
+    },
+    {
+      "nid": "Jh6WbHhnI68",
+      "resolved_name": "sceAudioInClose",
+      "import_lib_name": "libSceAudioIn",
+      "category": "audio"
+    },
+    {
+      "nid": "BohEAQ7DlUE",
+      "resolved_name": "sceAudioInGetSilentState",
+      "import_lib_name": "libSceAudioIn",
+      "category": "audio"
+    },
+    {
+      "nid": "5NE8Sjc7VC8",
+      "resolved_name": "sceAudioInOpen",
+      "import_lib_name": "libSceAudioIn",
+      "category": "audio"
+    },
+    {
+      "nid": "GrQ9s4IrNaQ",
+      "resolved_name": "sceAudioOutGetPortState",
+      "import_lib_name": "libSceAudioOut",
+      "category": "audio"
+    },
+    {
+      "nid": "s1--uE9mBFw",
+      "resolved_name": "sceAudioOutClose",
+      "import_lib_name": "libSceAudioOut",
+      "category": "audio"
+    },
+    {
+      "nid": "ekNvsT22rsY",
+      "resolved_name": "sceAudioOutOpen",
+      "import_lib_name": "libSceAudioOut",
+      "category": "audio"
+    },
+    {
+      "nid": "JfEPXVxhFqA",
+      "resolved_name": "sceAudioOutInit",
+      "import_lib_name": "libSceAudioOut",
+      "category": "audio"
+    },
+    {
+      "nid": "QOQtbeDqsT4",
+      "resolved_name": "sceAudioOutOutput",
+      "import_lib_name": "libSceAudioOut",
+      "category": "audio"
+    },
+    {
+      "nid": "w3PdaSTSwGE",
+      "resolved_name": "sceAudioOutOutputs",
+      "import_lib_name": "libSceAudioOut",
+      "category": "audio"
+    },
+    {
+      "nid": "b+uAV89IlxE",
+      "resolved_name": "sceAudioOutSetVolume",
+      "import_lib_name": "libSceAudioOut",
+      "category": "audio"
+    },
+    {
+      "nid": "QwOO7vegnV8",
+      "resolved_name": "sceSaveDataGetSaveDataMemory2",
+      "import_lib_name": "libSceSaveData",
+      "category": "save"
+    },
+    {
+      "nid": "TywrFKCoLGY",
+      "resolved_name": "sceSaveDataInitialize3",
+      "import_lib_name": "libSceSaveData",
+      "category": "save"
+    },
+    {
+      "nid": "cduy9v4YmT4",
+      "resolved_name": "sceSaveDataSetSaveDataMemory2",
+      "import_lib_name": "libSceSaveData",
+      "category": "save"
+    },
+    {
+      "nid": "oQySEUfgXRA",
+      "resolved_name": "sceSaveDataSetupSaveDataMemory2",
+      "import_lib_name": "libSceSaveData",
+      "category": "save"
+    },
+    {
+      "nid": "wiT9jeC7xPw",
+      "resolved_name": "sceSaveDataSyncSaveDataMemory",
+      "import_lib_name": "libSceSaveData",
+      "category": "save"
+    },
+    {
+      "nid": "yKDy8S5yLA0",
+      "resolved_name": "sceSaveDataTerminate",
+      "import_lib_name": "libSceSaveData",
+      "category": "save"
+    },
+    {
+      "nid": "1n37q1Bvc5Y",
+      "resolved_name": "sceSystemServiceGetDisplaySafeAreaInfo",
+      "import_lib_name": "libSceSystemService",
+      "category": "system"
+    },
+    {
+      "nid": "rPo6tV8D9bM",
+      "resolved_name": "sceSystemServiceGetStatus",
+      "import_lib_name": "libSceSystemService",
+      "category": "system"
+    },
+    {
+      "nid": "JoBqSQt1yyA",
+      "resolved_name": "sceSystemServiceLoadExec",
+      "import_lib_name": "libSceSystemService",
+      "category": "system"
+    },
+    {
+      "nid": "656LMQSrg6U",
+      "resolved_name": "sceSystemServiceReceiveEvent",
+      "import_lib_name": "libSceSystemService",
+      "category": "system"
+    },
+    {
+      "nid": "fH46Lag88XY",
+      "resolved_name": "sceSaveDataDialogClose",
+      "import_lib_name": "libSceSaveDataDialog",
+      "category": "save"
+    },
+    {
+      "nid": "yEiJ-qqr6Cg",
+      "resolved_name": "sceSaveDataDialogGetResult",
+      "import_lib_name": "libSceSaveDataDialog",
+      "category": "save"
+    },
+    {
+      "nid": "s9e3+YpRnzw",
+      "resolved_name": "sceSaveDataDialogInitialize",
+      "import_lib_name": "libSceSaveDataDialog",
+      "category": "save"
+    },
+    {
+      "nid": "4tPhsP6FpDI",
+      "resolved_name": "sceSaveDataDialogOpen",
+      "import_lib_name": "libSceSaveDataDialog",
+      "category": "save"
+    },
+    {
+      "nid": "YuH2FA7azqQ",
+      "resolved_name": "sceSaveDataDialogTerminate",
+      "import_lib_name": "libSceSaveDataDialog",
+      "category": "save"
+    },
+    {
+      "nid": "KK3Bdg1RWK0",
+      "resolved_name": "sceSaveDataDialogUpdateStatus",
+      "import_lib_name": "libSceSaveDataDialog",
+      "category": "save"
+    },
+    {
+      "nid": "HTrcDKlFKuM",
+      "resolved_name": "sceMsgDialogClose",
+      "import_lib_name": "libSceMsgDialog",
+      "category": "ui_dialog"
+    },
+    {
+      "nid": "Lr8ovHH9l6A",
+      "resolved_name": "sceMsgDialogGetResult",
+      "import_lib_name": "libSceMsgDialog",
+      "category": "ui_dialog"
+    },
+    {
+      "nid": "lDqxaY1UbEo",
+      "resolved_name": "sceMsgDialogInitialize",
+      "import_lib_name": "libSceMsgDialog",
+      "category": "ui_dialog"
+    },
+    {
+      "nid": "b06Hh0DPEaE",
+      "resolved_name": "sceMsgDialogOpen",
+      "import_lib_name": "libSceMsgDialog",
+      "category": "ui_dialog"
+    },
+    {
+      "nid": "ePw-kqZmelo",
+      "resolved_name": "sceMsgDialogTerminate",
+      "import_lib_name": "libSceMsgDialog",
+      "category": "ui_dialog"
+    },
+    {
+      "nid": "6fIC3XKt2k0",
+      "resolved_name": "sceMsgDialogUpdateStatus",
+      "import_lib_name": "libSceMsgDialog",
+      "category": "ui_dialog"
+    },
+    {
+      "nid": "ekXHb1kDBl0",
+      "resolved_name": "sceErrorDialogClose",
+      "import_lib_name": "libSceErrorDialog",
+      "category": "ui_dialog"
+    },
+    {
+      "nid": "I88KChlynSs",
+      "resolved_name": "sceErrorDialogInitialize",
+      "import_lib_name": "libSceErrorDialog",
+      "category": "ui_dialog"
+    },
+    {
+      "nid": "M2ZF-ClLhgY",
+      "resolved_name": "sceErrorDialogOpen",
+      "import_lib_name": "libSceErrorDialog",
+      "category": "ui_dialog"
+    },
+    {
+      "nid": "9XAxK2PMwk8",
+      "resolved_name": "sceErrorDialogTerminate",
+      "import_lib_name": "libSceErrorDialog",
+      "category": "ui_dialog"
+    },
+    {
+      "nid": "WWiGuh9XfgQ",
+      "resolved_name": "sceErrorDialogUpdateStatus",
+      "import_lib_name": "libSceErrorDialog",
+      "category": "ui_dialog"
+    },
+    {
+      "nid": "Uco1I0dlDi8",
+      "resolved_name": "scePlayGoClose",
+      "import_lib_name": "libScePlayGo",
+      "category": "content"
+    },
+    {
+      "nid": "rvBSfTimejE",
+      "resolved_name": "scePlayGoGetInstallSpeed",
+      "import_lib_name": "libScePlayGo",
+      "category": "content"
+    },
+    {
+      "nid": "uWIYLFkkwqk",
+      "resolved_name": "scePlayGoGetLocus",
+      "import_lib_name": "libScePlayGo",
+      "category": "content"
+    },
+    {
+      "nid": "-RJWNMK3fC8",
+      "resolved_name": "scePlayGoGetProgress",
+      "import_lib_name": "libScePlayGo",
+      "category": "content"
+    },
+    {
+      "nid": "ts6GlZOKRrE",
+      "resolved_name": "scePlayGoInitialize",
+      "import_lib_name": "libScePlayGo",
+      "category": "content"
+    },
+    {
+      "nid": "M1Gma1ocrGE",
+      "resolved_name": "scePlayGoOpen",
+      "import_lib_name": "libScePlayGo",
+      "category": "content"
+    },
+    {
+      "nid": "4AAcTU9R3XM",
+      "resolved_name": "scePlayGoSetInstallSpeed",
+      "import_lib_name": "libScePlayGo",
+      "category": "content"
+    },
+    {
+      "nid": "LosLlHOpNqQ",
+      "resolved_name": "scePlayGoSetLanguageMask",
+      "import_lib_name": "libScePlayGo",
+      "category": "content"
+    },
+    {
+      "nid": "gUPGiOQ1tmQ",
+      "resolved_name": "scePlayGoSetToDoList",
+      "import_lib_name": "libScePlayGo",
+      "category": "content"
+    },
+    {
+      "nid": "MPe0EeBGM-E",
+      "resolved_name": "scePlayGoTerminate",
+      "import_lib_name": "libScePlayGo",
+      "category": "content"
+    },
+    {
+      "nid": "3e4k2mzLkmc",
+      "resolved_name": "sceNpPartyCheckCallback",
+      "import_lib_name": "libSceNpParty",
+      "category": "network_np"
+    },
+    {
+      "nid": "F1P+-wpxQow",
+      "resolved_name": "sceNpPartyGetMemberInfo",
+      "import_lib_name": "libSceNpParty",
+      "category": "network_np"
+    },
+    {
+      "nid": "T2UOKf00ZN0",
+      "resolved_name": "sceNpPartyGetMembers",
+      "import_lib_name": "libSceNpParty",
+      "category": "network_np"
+    },
+    {
+      "nid": "aEzKdJzATZ0",
+      "resolved_name": "sceNpPartyGetState",
+      "import_lib_name": "libSceNpParty",
+      "category": "network_np"
+    },
+    {
+      "nid": "lhYCTQmBkds",
+      "resolved_name": "sceNpPartyInitialize",
+      "import_lib_name": "libSceNpParty",
+      "category": "network_np"
+    },
+    {
+      "nid": "kA88gbv71ao",
+      "resolved_name": "sceNpPartyRegisterHandler",
+      "import_lib_name": "libSceNpParty",
+      "category": "network_np"
+    },
+    {
+      "nid": "U6VdUe-PNAY",
+      "resolved_name": "sceNpPartySendBinaryMessage",
+      "import_lib_name": "libSceNpParty",
+      "category": "network_np"
+    },
+    {
+      "nid": "oLYkibiHqRA",
+      "resolved_name": "sceNpPartyTerminate",
+      "import_lib_name": "libSceNpParty",
+      "category": "network_np"
+    },
+    {
+      "nid": "wkwjz0Xdo2A",
+      "resolved_name": "sceNpProfileDialogClose",
+      "import_lib_name": "libSceNpProfileDialog",
+      "category": "network_np"
+    },
+    {
+      "nid": "8rhLl1-0W-o",
+      "resolved_name": "sceNpProfileDialogGetResult",
+      "import_lib_name": "libSceNpProfileDialog",
+      "category": "network_np"
+    },
+    {
+      "nid": "Lg+NCE6pTwQ",
+      "resolved_name": "sceNpProfileDialogInitialize",
+      "import_lib_name": "libSceNpProfileDialog",
+      "category": "network_np"
+    },
+    {
+      "nid": "uj9Cz7Tk0cc",
+      "resolved_name": "sceNpProfileDialogOpen",
+      "import_lib_name": "libSceNpProfileDialog",
+      "category": "network_np"
+    },
+    {
+      "nid": "0Sp9vJcB1-w",
+      "resolved_name": "sceNpProfileDialogTerminate",
+      "import_lib_name": "libSceNpProfileDialog",
+      "category": "network_np"
+    },
+    {
+      "nid": "haVZE9FgKqE",
+      "resolved_name": "sceNpProfileDialogUpdateStatus",
+      "import_lib_name": "libSceNpProfileDialog",
+      "category": "network_np"
+    },
+    {
+      "nid": "PSK+Eik919Q",
+      "resolved_name": "sceWebBrowserDialogClose",
+      "import_lib_name": "libSceWebBrowserDialog",
+      "category": "ui_dialog"
+    },
+    {
+      "nid": "CFTG6a8TjOU",
+      "resolved_name": "sceWebBrowserDialogGetStatus",
+      "import_lib_name": "libSceWebBrowserDialog",
+      "category": "ui_dialog"
+    },
+    {
+      "nid": "jqb7HntFQFc",
+      "resolved_name": "sceWebBrowserDialogInitialize",
+      "import_lib_name": "libSceWebBrowserDialog",
+      "category": "ui_dialog"
+    },
+    {
+      "nid": "FraP7debcdg",
+      "resolved_name": "sceWebBrowserDialogOpen",
+      "import_lib_name": "libSceWebBrowserDialog",
+      "category": "ui_dialog"
+    },
+    {
+      "nid": "ocHtyBwHfys",
+      "resolved_name": "sceWebBrowserDialogTerminate",
+      "import_lib_name": "libSceWebBrowserDialog",
+      "category": "ui_dialog"
+    },
+    {
+      "nid": "h1dR-t5ISgg",
+      "resolved_name": "sceWebBrowserDialogUpdateStatus",
+      "import_lib_name": "libSceWebBrowserDialog",
+      "category": "ui_dialog"
+    },
+    {
+      "nid": "VANhIWcqYak",
+      "resolved_name": "sceAppContentAddcontMount",
+      "import_lib_name": "libSceAppContent",
+      "category": "content"
+    },
+    {
+      "nid": "3rHWaV-1KC4",
+      "resolved_name": "sceAppContentAddcontUnmount",
+      "import_lib_name": "libSceAppContent",
+      "category": "content"
+    },
+    {
+      "nid": "99b82IKXpH4",
+      "resolved_name": "sceAppContentAppParamGetInt",
+      "import_lib_name": "libSceAppContent",
+      "category": "content"
+    },
+    {
+      "nid": "Gl6w5i0JokY",
+      "resolved_name": "sceAppContentDownloadDataGetAvailableSpaceKb",
+      "import_lib_name": "libSceAppContent",
+      "category": "content"
+    },
+    {
+      "nid": "xnd8BJzAxmk",
+      "resolved_name": "sceAppContentGetAddcontInfoList",
+      "import_lib_name": "libSceAppContent",
+      "category": "content"
+    },
+    {
+      "nid": "R9lA82OraNs",
+      "resolved_name": "sceAppContentInitialize",
+      "import_lib_name": "libSceAppContent",
+      "category": "content"
+    },
+    {
+      "nid": "k1SwgkMSOM8",
+      "resolved_name": "sceRemoteplayInitialize",
+      "import_lib_name": "libSceRemoteplay",
+      "category": "misc"
+    },
+    {
+      "nid": "BOwybKVa3Do",
+      "resolved_name": "sceRemoteplayTerminate",
+      "import_lib_name": "libSceRemoteplay",
+      "category": "misc"
+    },
+    {
+      "nid": "5yYjEdd4t8Y",
+      "resolved_name": "sceNpSignalingCreateContext",
+      "import_lib_name": "libSceNpSignaling",
+      "category": "network_np"
+    },
+    {
+      "nid": "hx+LIg-1koI",
+      "resolved_name": "sceNpSignalingDeleteContext",
+      "import_lib_name": "libSceNpSignaling",
+      "category": "network_np"
+    },
+    {
+      "nid": "U8AQMlOFBc8",
+      "resolved_name": "sceNpSignalingGetLocalNetInfo",
+      "import_lib_name": "libSceNpSignaling",
+      "category": "network_np"
+    },
+    {
+      "nid": "3KOuC4RmZZU",
+      "resolved_name": "sceNpSignalingInitialize",
+      "import_lib_name": "libSceNpSignaling",
+      "category": "network_np"
+    },
+    {
+      "nid": "NPhw0UXaNrk",
+      "resolved_name": "sceNpSignalingTerminate",
+      "import_lib_name": "libSceNpSignaling",
+      "category": "network_np"
+    },
+    {
+      "nid": "uoUpLGNkygk",
+      "resolved_name": "sceCommonDialogInitialize",
+      "import_lib_name": "libSceCommonDialog",
+      "category": "ui_dialog"
+    },
+    {
+      "nid": "PI7jIZj4pcE",
+      "resolved_name": "sceRandomGetRandomNumber",
+      "import_lib_name": "libSceRandom",
+      "category": "misc"
+    },
+    {
+      "nid": "1uJgoVq3bQU",
+      "resolved_name": "_Getptolower",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "c41UEHVtiEA",
+      "resolved_name": "_Stod",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "q+9E0X3aWpU",
+      "resolved_name": "_Stoull",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "DbEnA+MnVIw",
+      "resolved_name": "_Towctrans",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "tQIo+GIPklo",
+      "resolved_name": "_ZSt14_Xlength_errorPKc",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "tsvEmnenz48",
+      "resolved_name": "__cxa_atexit",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "1mecP7RgI2A",
+      "resolved_name": "gmtime",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "efhK-YSUYYQ",
+      "resolved_name": "localtime",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "Q3VBxCXhUHs",
+      "resolved_name": "memcpy",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "+P6FRGH4LfA",
+      "resolved_name": "memmove",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "n7AepwR0s34",
+      "resolved_name": "mktime",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "ejekcaNQNq0",
+      "resolved_name": "sceKernelGettimeofday",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "-2IRUCO--PM",
+      "resolved_name": "sceKernelReadTsc",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "1jfXLRVzisc",
+      "resolved_name": "sceKernelUsleep",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "T72hz6ffq08",
+      "resolved_name": "scePthreadYield",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "tcVi5SivF7Q",
+      "resolved_name": "sprintf",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "Ls4tzzhimqQ",
+      "resolved_name": "strcat",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "Ovb2dSJOAuE",
+      "resolved_name": "strcmp",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "kiZSXIWd9vg",
+      "resolved_name": "strcpy",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "j4ViWNHEgww",
+      "resolved_name": "strlen",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "kHg45qPC6f0",
+      "resolved_name": "strncat",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "6sJWiWSRuqk",
+      "resolved_name": "strncpy",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "kDZvoVssCgQ",
+      "resolved_name": "strpbrk",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "viiwFMaNamA",
+      "resolved_name": "strstr",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "wLlFkwG9UcQ",
+      "resolved_name": "time",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "Q2V+iqvjgC0",
+      "resolved_name": "vsnprintf",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "ZtjspkJQ+vw",
+      "resolved_name": "_FSin",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "sUP1hBaouOw",
+      "resolved_name": "_Getpctype",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "eT2UsmTewbU",
+      "resolved_name": "_ZSt11_Xbad_allocv",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "QI-x0SL8jhw",
+      "resolved_name": "acosf",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "EH-x713A99c",
+      "resolved_name": "atan2f",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "8zsu04XNsZ4",
+      "resolved_name": "expf",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "88Vv-AzHVj8",
+      "resolved_name": "fmodf",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "fffwELXNVFA",
+      "resolved_name": "fprintf",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "DfivPArhucg",
+      "resolved_name": "memcmp",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "1D0H2KNjshE",
+      "resolved_name": "powf",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "eoht7mQOCmo",
+      "resolved_name": "scePthreadGetspecific",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "geDaqgH9lTg",
+      "resolved_name": "scePthreadKeyCreate",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "PrdHuuDekhY",
+      "resolved_name": "scePthreadKeyDelete",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "+BzXYkqYeLE",
+      "resolved_name": "scePthreadSetspecific",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "eLdDw6l0-bU",
+      "resolved_name": "snprintf",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "1Pk0qZQGeWo",
+      "resolved_name": "sscanf",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "ob5xAW4ln-0",
+      "resolved_name": "strchr",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "mXlxhmLNMPg",
+      "resolved_name": "strtol",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "SAd0Z3wKwLA",
+      "resolved_name": "tanhf",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "-QgqOT5u2Vk",
+      "resolved_name": "_Assert",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "7pNKcscKrf8",
+      "resolved_name": "_Stoll",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "ozMAr28BwSY",
+      "resolved_name": "_ZSt14_Xout_of_rangePKc",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "9BcDykPmo1I",
+      "resolved_name": "__error",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "uodLYyUip20",
+      "resolved_name": "fclose",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "AHxyhN96dy4",
+      "resolved_name": "ferror",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "xeYO4u7uyJ0",
+      "resolved_name": "fopen",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "lbB+UlZqVG0",
+      "resolved_name": "fread",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "tIhsqj0qsFE",
+      "resolved_name": "free",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "rQFVBXp-Cxg",
+      "resolved_name": "fseek",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "Qazy8LmXTvw",
+      "resolved_name": "ftell",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "MpxhMh8QFro",
+      "resolved_name": "fwrite",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "gQX+4GDQjpM",
+      "resolved_name": "malloc",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "8u8lPzUEq+U",
+      "resolved_name": "memchr",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "rTXw65xmLIA",
+      "resolved_name": "sceKernelAllocateDirectMemory",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "B+vc2AO2Zrc",
+      "resolved_name": "sceKernelAllocateMainDirectMemory",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "aNz11fnnzi4",
+      "resolved_name": "sceKernelAvailableFlexibleMemorySize",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "2SKEx6bSq-4",
+      "resolved_name": "sceKernelBatchMap",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "UK2Tl2DWUns",
+      "resolved_name": "sceKernelClose",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "kBwCPsYX-m4",
+      "resolved_name": "sceKernelFstat",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "fTx66l5iWIA",
+      "resolved_name": "sceKernelFsync",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "VW3TVZiM4-E",
+      "resolved_name": "sceKernelFtruncate",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "pO96TwzOm5E",
+      "resolved_name": "sceKernelGetDirectMemorySize",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "kUpgrXIrz7Q",
+      "resolved_name": "sceKernelGetModuleInfo",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "IuxnUuXk6Bg",
+      "resolved_name": "sceKernelGetModuleList",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "j2AIqSqJP0w",
+      "resolved_name": "sceKernelGetdents",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "oib76F-12fk",
+      "resolved_name": "sceKernelLseek",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "L-Q3LEjIbgA",
+      "resolved_name": "sceKernelMapDirectMemory",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "IWIBBdTHit4",
+      "resolved_name": "sceKernelMapFlexibleMemory",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "1-LFLmRFxxM",
+      "resolved_name": "sceKernelMkdir",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "cQke9UuBQOk",
+      "resolved_name": "sceKernelMunmap",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "1G3lF1Gg1k8",
+      "resolved_name": "sceKernelOpen",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "Cg4srZ6TKbU",
+      "resolved_name": "sceKernelRead",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "MBuItvba6z8",
+      "resolved_name": "sceKernelReleaseDirectMemory",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "52NcYU9+lEo",
+      "resolved_name": "sceKernelRename",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "7oxv3PPCumo",
+      "resolved_name": "sceKernelReserveVirtualRange",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "naInUjYt3so",
+      "resolved_name": "sceKernelRmdir",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "eV9wAD2riIA",
+      "resolved_name": "sceKernelStat",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "AUXVxWeJU-A",
+      "resolved_name": "sceKernelUnlink",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "0Cq8ipKr9n0",
+      "resolved_name": "sceKernelUtimes",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "rVjRvHJ0X6c",
+      "resolved_name": "sceKernelVirtualQuery",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "4wSze92BhLI",
+      "resolved_name": "sceKernelWrite",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "aesyjrHVWy4",
+      "resolved_name": "strncmp",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "9yDWMxEFdJU",
+      "resolved_name": "strrchr",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "g7zzzLDYGw0",
+      "resolved_name": "strdup",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "GZWjF-YIFFk",
+      "resolved_name": "asinf",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "weDug8QD-lE",
+      "resolved_name": "atanf",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "0WMHDb5Dt94",
+      "resolved_name": "modf",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "cpCOXWMgha0",
+      "resolved_name": "rand",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "WkkeywLJcgU",
+      "resolved_name": "wcslen",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "xEszJVGpybs",
+      "resolved_name": "sprintf_s",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "u0XOsuOmOzc",
+      "resolved_name": "vswprintf",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "ZE6RNL+eLbk",
+      "resolved_name": "tanf",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "5Xa2ACNECdo",
+      "resolved_name": "strcpy_s",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "jjjRS7l1MPM",
+      "resolved_name": "_FLog",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "wuAQt-j+p4o",
+      "resolved_name": "exp2f",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "Ezzq78ZgHPs",
+      "resolved_name": "wcschr",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "0nV21JjYCH8",
+      "resolved_name": "wcsncpy",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "WDpobjImAb4",
+      "resolved_name": "wcsstr",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "iPBqs+YUUFw",
+      "resolved_name": "_Atomic_fetch_add_4",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "rcQCUr0EaRU",
+      "resolved_name": "_Getptoupper",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "kALvdgEv5ME",
+      "resolved_name": "_Locksyslock",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "9nf8joUTSaQ",
+      "resolved_name": "_Unlocksyslock",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "hEQ2Yi4PJXA",
+      "resolved_name": "_ZNSt6locale16_GetgloballocaleEv",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "QW2jL1J5rwY",
+      "resolved_name": "_ZNSt6locale5facet9_RegisterEv",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "hqi8yMOCmG0",
+      "resolved_name": "_ZNSt8_LocinfoC1EPKc",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "p6LrHjIQMdk",
+      "resolved_name": "_ZNSt8_LocinfoD1Ev",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "N2f485TmJms",
+      "resolved_name": "_ZNSt8ios_base7failureD1Ev",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "P8F2oavZXtY",
+      "resolved_name": "_ZNSt8ios_baseD2Ev",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "nJz16JE1txM",
+      "resolved_name": "swprintf",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "3+UPM-9E6xY",
+      "resolved_name": "modff",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "Cj+Fw5q1tUo",
+      "resolved_name": "_Xtime_get_ticks",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "9LCjpWyQ5Zc",
+      "resolved_name": "pow",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "vNe1w4diLCs",
+      "resolved_name": "__tls_get_addr",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "HNnWdT43ues",
+      "resolved_name": "swscanf",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "pNtJdE3x49E",
+      "resolved_name": "wcscmp",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "9rMML086SEE",
+      "resolved_name": "_ZNSt6locale5_InitEv",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "NU-T4QowTNA",
+      "resolved_name": "_ZSt18_Xinvalid_argumentPKc",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "Y7aJ1uydPMo",
+      "resolved_name": "realloc",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "BpFoboUJoZU",
+      "resolved_name": "sceKernelCreateEventFlag",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "IOnSvHzqu6A",
+      "resolved_name": "sceKernelSetEventFlag",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "JTvBflhYazQ",
+      "resolved_name": "sceKernelWaitEventFlag",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "34nH7v2xvNQ",
+      "resolved_name": "wcstoll",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "oVkZ8W8-Q8A",
+      "resolved_name": "strtok",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "jbz9I9vkqkk",
+      "resolved_name": "vsprintf",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "RIa6GnWp+iU",
+      "resolved_name": "strerror",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "q0F6yS-rCms",
+      "resolved_name": "strcspn",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "0hlfW1O4Aa4",
+      "resolved_name": "localeconv",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "PdnFCFqKGqA",
+      "resolved_name": "_FCosh",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "O4L+0oCN9zA",
+      "resolved_name": "_FSinh",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "aaDMGGkXFxo",
+      "resolved_name": "frexpf",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "kn0yiYeExgA",
+      "resolved_name": "ldexpf",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "VPbJwTCgME0",
+      "resolved_name": "srand",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "gjbmYpP-XJQ",
+      "resolved_name": "strcoll",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "QZP6I9ZZxpE",
+      "resolved_name": "clock",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "-VVn74ZyhEs",
+      "resolved_name": "difftime",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "MZO7FXyAPU8",
+      "resolved_name": "remove",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "PtsB1Q9wsFA",
+      "resolved_name": "setlocale",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "Av3zjWi64Kw",
+      "resolved_name": "strftime",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "St9nbxSoezk",
+      "resolved_name": "clearerr",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "MUjC4lbHrK4",
+      "resolved_name": "fflush",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "KdP-nULpuGw",
+      "resolved_name": "fgets",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "npLpPTaSuHg",
+      "resolved_name": "fscanf",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "8Q60JLJ6Rv4",
+      "resolved_name": "getc",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "QMFyLoqNxIg",
+      "resolved_name": "setvbuf",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "-LFO7jhD5CE",
+      "resolved_name": "ungetc",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "aZK8lNei-Qw",
+      "resolved_name": "fputc",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "QrZZdJ8XsX0",
+      "resolved_name": "fputs",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "lKEN2IebgJ0",
+      "resolved_name": "longjmp",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "gNQ1V2vfXDE",
+      "resolved_name": "setjmp",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "mnufPlYbnN0",
+      "resolved_name": "_FDtest",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "cCXjU72Z0Ow",
+      "resolved_name": "_Sin",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "iU0z6SdUNbI",
+      "resolved_name": "fmin",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "d3dMyWORw8A",
+      "resolved_name": "wcstol",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "JBcgYuW8lPU",
+      "resolved_name": "acos",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "EMutwaQ34Jo",
+      "resolved_name": "perror",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "hcuQgD53UxM",
+      "resolved_name": "printf",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "gfP0im5Z3g0",
+      "resolved_name": "ldiv",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "6UgtwV+0zb4",
+      "resolved_name": "scePthreadCreate",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "1tKyG7RlMJo",
+      "resolved_name": "scePthreadGetprio",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "onNY9Byn-W8",
+      "resolved_name": "scePthreadJoin",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "2Of0f+3mhhE",
+      "resolved_name": "scePthreadMutexDestroy",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "cmo1RIYva9o",
+      "resolved_name": "scePthreadMutexInit",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "9UK1vLZQft4",
+      "resolved_name": "scePthreadMutexLock",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "tn3VlD0hG60",
+      "resolved_name": "scePthreadMutexUnlock",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "YQ0navp+YIc",
+      "resolved_name": "puts",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "WFcfL2lzido",
+      "resolved_name": "sceKernelQueryMemoryProtection",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "62KCwEMmzcM",
+      "resolved_name": "scePthreadAttrDestroy",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "nsYoNRywwNg",
+      "resolved_name": "scePthreadAttrInit",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "UTXzJbWhhTE",
+      "resolved_name": "scePthreadAttrSetstacksize",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "4qGrR6eoP9Y",
+      "resolved_name": "scePthreadDetach",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "rcrVFJsQWRY",
+      "resolved_name": "scePthreadGetaffinity",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "P41kTWUS3EI",
+      "resolved_name": "scePthreadGetschedparam",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "IafI2PxcPnQ",
+      "resolved_name": "scePthreadMutexTimedlock",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "upoVrzMHFeE",
+      "resolved_name": "scePthreadMutexTrylock",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "smWEktiyyG0",
+      "resolved_name": "scePthreadMutexattrDestroy",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "F8bUHwAG284",
+      "resolved_name": "scePthreadMutexattrInit",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "iMp8QpE+XO4",
+      "resolved_name": "scePthreadMutexattrSettype",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "oIRFTjoILbg",
+      "resolved_name": "scePthreadSetschedparam",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "g+PZd2hiacg",
+      "resolved_name": "scePthreadCondDestroy",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "2Tb92quprl0",
+      "resolved_name": "scePthreadCondInit",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "1FGvU0i9saQ",
+      "resolved_name": "scePthreadMutexattrSetprotocol",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "sOOMlZoy1pg",
+      "resolved_name": "wcsrtombs",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "JGgj7Uvrl+A",
+      "resolved_name": "scePthreadCondBroadcast",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "WKAXJ4XBPQ4",
+      "resolved_name": "scePthreadCondWait",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "8mql9OcQnd4",
+      "resolved_name": "sceKernelDeleteEventFlag",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "zXCi78bYrEI",
+      "resolved_name": "_Log",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "NVadfnzQhHQ",
+      "resolved_name": "exp",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "FXPWHNk8Of0",
+      "resolved_name": "scePthreadAttrGetschedparam",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "3qxgM4ezETA",
+      "resolved_name": "scePthreadAttrSetaffinity",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "-Wreprtu0Qs",
+      "resolved_name": "scePthreadAttrSetdetachstate",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "eXbUSpEaTsA",
+      "resolved_name": "scePthreadAttrSetinheritsched",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "DzES9hQF4f4",
+      "resolved_name": "scePthreadAttrSetschedparam",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "4+h9EzwKF4I",
+      "resolved_name": "scePthreadAttrSetschedpolicy",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "AEJdIVZTEmo",
+      "resolved_name": "qsort",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "b-xTWRgI1qw",
+      "resolved_name": "_Dtest",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "x1X76arYMxU",
+      "resolved_name": "scePthreadAttrGet",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "pXvbDfchu6k",
+      "resolved_name": "strncasecmp",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "7Ly52zaL44Q",
+      "resolved_name": "asin",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "OXmauLdQ8kY",
+      "resolved_name": "atan",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "HUbZmOnT-Dg",
+      "resolved_name": "atan2",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "T7uyNqP7vQA",
+      "resolved_name": "tan",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "pKwslsMUmSk",
+      "resolved_name": "fmod",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "kA-TdiOCsaY",
+      "resolved_name": "frexp",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "Ye20uNnlglA",
+      "resolved_name": "abs",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "Ujf3KzMvRmI",
+      "resolved_name": "memalign",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "fgIsQ10xYVA",
+      "resolved_name": "sceKernelChmod",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "QBi7HCK03hw",
+      "resolved_name": "sceKernelClockGettime",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "188x57JYp0g",
+      "resolved_name": "sceKernelCreateSema",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "R1Jvn8bSCW8",
+      "resolved_name": "sceKernelDeleteSema",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "vSMAm3cxYTY",
+      "resolved_name": "sceKernelMprotect",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "12wOHk8ywb0",
+      "resolved_name": "sceKernelPollSema",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "4czppHBiriw",
+      "resolved_name": "sceKernelSignalSema",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "Zxa0VhQVTsk",
+      "resolved_name": "sceKernelWaitSema",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "fEoW6BJsPt4",
+      "resolved_name": "sceLibcMspaceMallocUsableSize",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "-quPa4SEJUw",
+      "resolved_name": "scePthreadAttrGetstack",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "BmMjYxmew1w",
+      "resolved_name": "scePthreadCondTimedwait",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "3kg7rT0NQIs",
+      "resolved_name": "scePthreadExit",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "1j3S3n-tTW4",
+      "resolved_name": "sceKernelGetTscFrequency",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "yDBwVAolDgg",
+      "resolved_name": "sceKernelIsStack",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "-fA+7ZlGDQs",
+      "resolved_name": "scePthreadAttrGetstacksize",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "kDh-NfxgMtE",
+      "resolved_name": "scePthreadCondSignal",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "GBUY7ywdULE",
+      "resolved_name": "scePthreadRename",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "BB+kb08Tl9A",
+      "resolved_name": "scePthreadRwlockDestroy",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "6ULAa0fq4jA",
+      "resolved_name": "scePthreadRwlockInit",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "Ox9i0c7L5w0",
+      "resolved_name": "scePthreadRwlockRdlock",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "bIHoZCTomsI",
+      "resolved_name": "scePthreadRwlockTrywrlock",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "+L98PIbGttk",
+      "resolved_name": "scePthreadRwlockUnlock",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "mqdNorrB+gI",
+      "resolved_name": "scePthreadRwlockWrlock",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "NL836gOLANs",
+      "resolved_name": "fopen_s",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "L1SBTkC+Cvw",
+      "resolved_name": "abort",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "24m4Z4bUaoY",
+      "resolved_name": "sscanf_s",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "YNzNkJzYqEg",
+      "resolved_name": "strncpy_s",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "VUzjXknPPBs",
+      "resolved_name": "mbstowcs",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "FM5NPnLqBc8",
+      "resolved_name": "wcscpy",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "v7S7LhP2OJc",
+      "resolved_name": "wcstombs",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "AV6ipCNa4Rw",
+      "resolved_name": "strcasecmp",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "dnaeGXbjP6E",
+      "resolved_name": "exp2",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "2X5agFjKxMc",
+      "resolved_name": "calloc",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "5bBacGLyLOs",
+      "resolved_name": "gmtime_s",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "fiiNDnNBKVY",
+      "resolved_name": "localtime_s",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "7uhBFWRAS60",
+      "resolved_name": "sceKernelClearEventFlag",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "4J2sUJmuHZQ",
+      "resolved_name": "sceKernelGetProcessTime",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "9lvj5DjHZiA",
+      "resolved_name": "sceKernelPollEventFlag",
+      "import_lib_name": "libkernel",
+      "category": "kernel"
+    },
+    {
+      "nid": "GMpvxPFW924",
+      "resolved_name": "vprintf",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "fL3O02ypZFE",
+      "resolved_name": "wmemcpy",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "Noj9PsJrsa8",
+      "resolved_name": "wmemmove",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "Al8MZJh-4hM",
+      "resolved_name": "wmemset",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "pDBDcY6uLSA",
+      "resolved_name": "vfprintf",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "LxcEU+ICu8U",
+      "resolved_name": "feof",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "Fm-dmyywH9Q",
+      "resolved_name": "fileno",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "qdlHjTa9hQ4",
+      "resolved_name": "fdopen",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "K+gcnFFJKVc",
+      "resolved_name": "strcat_s",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "nid": "+qitMEbkSWk",
+      "resolved_name": "vsprintf_s",
+      "import_lib_name": "libc",
+      "category": "libc"
+    }
+  ],
+  "missing_entries": [
+    {
+      "slot_index": 14,
+      "slot_va": "0x64266c8",
+      "nid": "XKRegsFpEpk",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "slot_index": 191,
+      "slot_va": "0x6426c50",
+      "nid": "Jmi+9w9u0E4",
+      "import_lib_name": "libScePosix",
+      "category": "libc"
+    },
+    {
+      "slot_index": 309,
+      "slot_va": "0x6427000",
+      "nid": "boJpV9blHHo",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 310,
+      "slot_va": "0x6427008",
+      "nid": "hOYWBd9njbo",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 311,
+      "slot_va": "0x6427010",
+      "nid": "9OqVcuPYkRc",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 312,
+      "slot_va": "0x6427018",
+      "nid": "hDMPfd0b2rQ",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 313,
+      "slot_va": "0x6427020",
+      "nid": "pjVbgaScJWc",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 314,
+      "slot_va": "0x6427028",
+      "nid": "13ZB+evhVig",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 315,
+      "slot_va": "0x6427030",
+      "nid": "dBe3-Uhv8UQ",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 316,
+      "slot_va": "0x6427038",
+      "nid": "s0nFd+EnB8k",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 317,
+      "slot_va": "0x6427040",
+      "nid": "RGA+5Ya-Qv8",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 318,
+      "slot_va": "0x6427048",
+      "nid": "MBYc6kmK11g",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 319,
+      "slot_va": "0x6427050",
+      "nid": "vOA3a52SjWo",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 320,
+      "slot_va": "0x6427058",
+      "nid": "SLxNhwWCSJE",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 321,
+      "slot_va": "0x6427060",
+      "nid": "oG2cES6rDn0",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 322,
+      "slot_va": "0x6427068",
+      "nid": "pWFx2bo5OuQ",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 323,
+      "slot_va": "0x6427070",
+      "nid": "FObJjOlF5qo",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 324,
+      "slot_va": "0x6427078",
+      "nid": "xKF1H20+f3c",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 325,
+      "slot_va": "0x6427080",
+      "nid": "t2a2r42erzA",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 326,
+      "slot_va": "0x6427088",
+      "nid": "PC5Gpw2wImU",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 327,
+      "slot_va": "0x6427090",
+      "nid": "T8gUq8nzVrg",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 328,
+      "slot_va": "0x6427098",
+      "nid": "1bnO4QxpHUk",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 329,
+      "slot_va": "0x64270a0",
+      "nid": "vHGVN2bUMfM",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 330,
+      "slot_va": "0x64270a8",
+      "nid": "m2KOCk55e1w",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 331,
+      "slot_va": "0x64270b0",
+      "nid": "tgDoqJtpl7w",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 332,
+      "slot_va": "0x64270b8",
+      "nid": "S3trkSjQj1I",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 333,
+      "slot_va": "0x64270c0",
+      "nid": "TB7J71se2I0",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 334,
+      "slot_va": "0x64270c8",
+      "nid": "oh4Vr4iOD2A",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 335,
+      "slot_va": "0x64270d0",
+      "nid": "U3RyNP5dEpg",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 336,
+      "slot_va": "0x64270d8",
+      "nid": "91zlAET-Bn8",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 337,
+      "slot_va": "0x64270e0",
+      "nid": "hYG4WSk82-g",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 338,
+      "slot_va": "0x64270e8",
+      "nid": "BFfBxCfF9BI",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 339,
+      "slot_va": "0x64270f0",
+      "nid": "cIYAby4aWvw",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 340,
+      "slot_va": "0x64270f8",
+      "nid": "ceQ-P-FXwXY",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 341,
+      "slot_va": "0x6427100",
+      "nid": "KnBglB-KXTA",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 342,
+      "slot_va": "0x6427108",
+      "nid": "Hx8cvWyMdqI",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 343,
+      "slot_va": "0x6427110",
+      "nid": "ROOoy-+hydE",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 344,
+      "slot_va": "0x6427118",
+      "nid": "FSp7Nq+RS-o",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 345,
+      "slot_va": "0x6427120",
+      "nid": "RGUWI6ToaQM",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 346,
+      "slot_va": "0x6427128",
+      "nid": "-bl1HBIBtJc",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 347,
+      "slot_va": "0x6427130",
+      "nid": "iNS2cwpm9lk",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 348,
+      "slot_va": "0x6427138",
+      "nid": "PH8EqfJlRE0",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 349,
+      "slot_va": "0x6427140",
+      "nid": "S0Suhy0BYmw",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 350,
+      "slot_va": "0x6427148",
+      "nid": "DPqu-khrj0s",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 351,
+      "slot_va": "0x6427150",
+      "nid": "FifScKLv688",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 352,
+      "slot_va": "0x6427158",
+      "nid": "OD56nOZAtdU",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 353,
+      "slot_va": "0x6427160",
+      "nid": "jpA+IcvGLJQ",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 354,
+      "slot_va": "0x6427168",
+      "nid": "KX7EOXJ2sU0",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 355,
+      "slot_va": "0x6427170",
+      "nid": "S3Et4iyZ0K0",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 356,
+      "slot_va": "0x6427178",
+      "nid": "z-3YG9nlhWE",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 357,
+      "slot_va": "0x6427180",
+      "nid": "a11ljS6eEFQ",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 358,
+      "slot_va": "0x6427188",
+      "nid": "sqKhTikzfNA",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 359,
+      "slot_va": "0x6427190",
+      "nid": "B74tP0XybhQ",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 360,
+      "slot_va": "0x6427198",
+      "nid": "e5m+HjC-yF8",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 361,
+      "slot_va": "0x64271a0",
+      "nid": "HqZQ5ecjFpI",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 362,
+      "slot_va": "0x64271a8",
+      "nid": "j2EjFs0iVgs",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 363,
+      "slot_va": "0x64271b0",
+      "nid": "+eolPg53UUc",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 364,
+      "slot_va": "0x64271b8",
+      "nid": "8XrLwSAJdxo",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 365,
+      "slot_va": "0x64271c0",
+      "nid": "FBx9+zlrXkk",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 366,
+      "slot_va": "0x64271c8",
+      "nid": "uEHVn4vqG+A",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 367,
+      "slot_va": "0x64271d0",
+      "nid": "AIQR4t8O-lY",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 368,
+      "slot_va": "0x64271d8",
+      "nid": "BIqPNz1T+t4",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 369,
+      "slot_va": "0x64271e0",
+      "nid": "uc-MH98BJo8",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 370,
+      "slot_va": "0x64271e8",
+      "nid": "m+3cpksNpBg",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 371,
+      "slot_va": "0x64271f0",
+      "nid": "leVzt3Jr5o4",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 372,
+      "slot_va": "0x64271f8",
+      "nid": "Kh8dZZS0u0k",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 373,
+      "slot_va": "0x6427200",
+      "nid": "tDpnyx0AidQ",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 374,
+      "slot_va": "0x6427208",
+      "nid": "kn0-k32rPJE",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 375,
+      "slot_va": "0x6427210",
+      "nid": "lqeZJNlw8C4",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 376,
+      "slot_va": "0x6427218",
+      "nid": "76MnEBMIXew",
+      "import_lib_name": "libSceNpToolkit",
+      "category": "network_np"
+    },
+    {
+      "slot_index": 377,
+      "slot_va": "0x6427220",
+      "nid": "u4bCGkqhOB4",
+      "import_lib_name": "libSceShareUtility",
+      "category": "misc"
+    },
+    {
+      "slot_index": 378,
+      "slot_va": "0x6427228",
+      "nid": "karnJhakdKg",
+      "import_lib_name": "libSceShareUtility",
+      "category": "misc"
+    },
+    {
+      "slot_index": 379,
+      "slot_va": "0x6427230",
+      "nid": "xfB04bSjrZY",
+      "import_lib_name": "libSceShareUtility",
+      "category": "misc"
+    },
+    {
+      "slot_index": 431,
+      "slot_va": "0x64273d0",
+      "nid": "hVYD7Ou2pCQ",
+      "import_lib_name": "libSceFiber",
+      "category": "misc"
+    },
+    {
+      "slot_index": 622,
+      "slot_va": "0x64279c8",
+      "nid": "GUuiOcxL-r0",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "slot_index": 627,
+      "slot_va": "0x64279f0",
+      "nid": "2HnmKiLmV6s",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "slot_index": 631,
+      "slot_va": "0x6427a10",
+      "nid": "DuW5ZqZv-70",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "slot_index": 638,
+      "slot_va": "0x6427a48",
+      "nid": "V23qt24VPVs",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "slot_index": 639,
+      "slot_va": "0x6427a50",
+      "nid": "vU9svJtEnWc",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "slot_index": 648,
+      "slot_va": "0x6427a98",
+      "nid": "BSVJqITGCyI",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "slot_index": 649,
+      "slot_va": "0x6427aa0",
+      "nid": "UWyL6KoR96U",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "slot_index": 686,
+      "slot_va": "0x6427bc8",
+      "nid": "CyXs2l-1kNA",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "slot_index": 765,
+      "slot_va": "0x6427e40",
+      "nid": "PDX01ziUz+4",
+      "import_lib_name": "libc",
+      "category": "libc"
+    },
+    {
+      "slot_index": 771,
+      "slot_va": "0x6427e70",
+      "nid": "LTov9gMEqCU",
+      "import_lib_name": "libc",
+      "category": "libc"
+    }
+  ]
+}

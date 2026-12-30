@@ -1,0 +1,166 @@
+{
+  "game": "Watch Dogs 2",
+  "title_id": "CUSA04295",
+  "content_id": "EP0001-CUSA04295_00-WD2FULLGAME00000",
+  "version": "01.18",
+  "dump_source_dir": "D:\\games\\WD2\\[CUSA04295] [Game] [v01.18] WATCH_DOGSR 2",
+  "files": {
+    "eboot_elf": {
+      "path": "eboot.elf",
+      "size": 118230466,
+      "sha256": "0AF97B449D52F1DCBCC419E766A4C962BC86F06D27471AB52913573250966414",
+      "type": "SCE ELF64 LE x86-64 FreeBSD ET_SCE_DYNEXEC (0xfe10) decrypted"
+    },
+    "eboot_bin": {
+      "path": "eboot.bin",
+      "size": 118230466,
+      "note": "identical header to eboot.elf"
+    },
+    "eboot_binbak": {
+      "path": "eboot.binbak",
+      "size": 118446258,
+      "note": "encrypted/packed SCE container, magic O\\x15=\\x1d ..."
+    },
+    "pkg": {
+      "path": "[CUSA04295] [Game] [v01.18] WATCH_DOGSR 2.pkg",
+      "size": 23690215424
+    }
+  },
+  "elf": {
+    "entry": "0x2850",
+    "image_base_va": "0x0",
+    "text_rx": {
+      "va": "0x0",
+      "filesz": "0x5F8FCD4",
+      "memsz": "0x5F8FCD4",
+      "align": "0x4000"
+    },
+    "sce_dynlibdata_seg": {
+      "va": "0x5F90000",
+      "filesz": "0x497F08",
+      "memsz": "0x498000"
+    },
+    "data_rw": {
+      "va": "0x6428000",
+      "filesz": "0x7E168",
+      "memsz": "0x3C36B0",
+      "bss": "0x3C3548"
+    },
+    "tls": {
+      "va": "0x6428060",
+      "filesz": "0x4",
+      "memsz": "0x60"
+    },
+    "eh_frame": {
+      "va": "0x5DAC180",
+      "filesz": "0x1E3B54"
+    },
+    "proc_param": {
+      "va": "0x6428000",
+      "filesz": "0x48"
+    },
+    "dynamic": {
+      "fileoff": "0x70BE940",
+      "va_note": "SCE tags are relative/segment-based; not standard DT_STRTAB VA"
+    }
+  },
+  "sce_dynamic_counts": {
+    "needed_modules": 57,
+    "import_libs": 59,
+    "import_lib_attrs": 59,
+    "export_libs": 0,
+    "dynsym_count": 813,
+    "jmprel_count_guess_24b": 790,
+    "rela_count": 525379,
+    "sce_symtab_va": "0x3B48",
+    "sce_strtab_va": "0x18",
+    "sce_strsz": 15148,
+    "note": "SCE dynamic tags/strtab/symtab/jmprel/rela are SCE-layout (values not directly usable as standard ELF VAs without SCE-specific parsing). NID->name resolution required."
+  },
+  "import_modules_seen_in_dynlibdata": [
+    "libSceUserService",
+    "libSceNet",
+    "libSceNetCtl",
+    "libSceGnmDriver",
+    "libSceJpegDec",
+    "libSceJpegEnc",
+    "libScePngDec",
+    "libScePngEnc",
+    "libScePad",
+    "libSceVideoOut",
+    "libkernel",
+    "libSceSysmodule",
+    "libSceFios2",
+    "libSceAjm",
+    "libSceUlt",
+    "libSceSsl",
+    "libSceHttp",
+    "libSceNpAuth",
+    "libSceNpToolkit",
+    "libSceShareUtility",
+    "libSceNpManager",
+    "libSceNpMatching2",
+    "libSceRtc",
+    "libSceNpCommon",
+    "libSceNpScoreRanking",
+    "libSceNpTrophy",
+    "libSceNpUtility",
+    "libSceNpWebApi",
+    "libSceNpTus",
+    "libSceNpCommerce",
+    "libSceInvitationDialog",
+    "libSceGameCustomDataDialog",
+    "libSceNpSns",
+    "libSceNpSnsFacebookDialog",
+    "libSceFiber",
+    "libSceAudioIn",
+    "libSceAudioOut",
+    "libSceSaveData",
+    "libSceIme",
+    "libSceImeDialog",
+    "libSceSystemService",
+    "libSceSaveDataDialog",
+    "libSceMsgDialog",
+    "libSceNpFriendListDialog",
+    "libSceErrorDialog",
+    "libScePlayGo",
+    "libSceNpParty",
+    "libSceNpProfileDialog",
+    "libSceWebBrowserDialog",
+    "libSceAppContent",
+    "libSceRemoteplay",
+    "libSceNpSignaling",
+    "libSceGameLiveStreaming",
+    "libSceCommonDialog",
+    "libSceRandom",
+    "libSceJson2",
+    "libSceSigninDialog",
+    "libc",
+    "libScePosix",
+    "libSceAppContentUtil"
+  ],
+  "data_orbis": {
+    "big_files": [
+      "worlds/san_francisco/san_francisco.dat (~7.8GB)",
+      "videos.dat (~3.2GB)",
+      "worlds/san_francisco/san_francisco_sound.dat (~3.0GB)",
+      "worlds/san_francisco/san_francisco_hires.dat (~2.6GB)",
+      "installpackage.dat (~1.86GB)",
+      "worlds/san_francisco/san_francisco_sound_english.dat (~1.46GB)",
+      "worlds/san_francisco/san_francisco_sound_russian.dat (~1.40GB)",
+      "patch.dat (~1.34GB)",
+      "worlds/san_francisco/san_francisco_preload.dat (~0.83GB)",
+      "common.dat (~0.55GB)",
+      "patch2.dat (~0.28GB)",
+      "shadersobj.dat (~239MB)"
+    ],
+    "format_note": "Disrupt engine .fat/.dat pair archives; needs index/parser before Switch repack/streaming."
+  },
+  "evidence_strings": [
+    "D:\\p4\\wd2-temp\\game-sub\\Code\\... (Disrupt/WD2 source paths embedded in binary)",
+    "Disrupt Engine - Critical Error / WatchDogs_Orbis.elf",
+    "shadersobj.dat",
+    "libSceGnmDriver / GNf shader references",
+    "sceFios*/Fios2 present as module dependency"
+  ]
+}

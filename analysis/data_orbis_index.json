@@ -1,0 +1,218 @@
+[
+  {
+    "path": "common.dat",
+    "size": 545366914
+  },
+  {
+    "path": "common.fat",
+    "size": 120912
+  },
+  {
+    "path": "installpackage.dat",
+    "size": 1860053743
+  },
+  {
+    "path": "installpackage.fat",
+    "size": 179752
+  },
+  {
+    "path": "installpackage_english.dat",
+    "size": 48139152
+  },
+  {
+    "path": "installpackage_english.fat",
+    "size": 53892
+  },
+  {
+    "path": "installpackage_russian.dat",
+    "size": 46558052
+  },
+  {
+    "path": "installpackage_russian.fat",
+    "size": 53892
+  },
+  {
+    "path": "patch.dat",
+    "size": 1338162234
+  },
+  {
+    "path": "patch.fat",
+    "size": 313192
+  },
+  {
+    "path": "patch2.dat",
+    "size": 278711989
+  },
+  {
+    "path": "patch2.fat",
+    "size": 115712
+  },
+  {
+    "path": "patch2_english.dat",
+    "size": 1146516
+  },
+  {
+    "path": "patch2_english.fat",
+    "size": 912
+  },
+  {
+    "path": "patch2_russian.dat",
+    "size": 1947337
+  },
+  {
+    "path": "patch2_russian.fat",
+    "size": 2032
+  },
+  {
+    "path": "patch_english.dat",
+    "size": 141431205
+  },
+  {
+    "path": "patch_english.fat",
+    "size": 171872
+  },
+  {
+    "path": "patch_russian.dat",
+    "size": 137607256
+  },
+  {
+    "path": "patch_russian.fat",
+    "size": 171832
+  },
+  {
+    "path": "playgo-chunks.xml",
+    "size": 7632
+  },
+  {
+    "path": "shadersobj.dat",
+    "size": 239023995
+  },
+  {
+    "path": "shadersobj.fat",
+    "size": 615112
+  },
+  {
+    "path": "skuconfig.dat",
+    "size": 1445
+  },
+  {
+    "path": "sound.dat",
+    "size": 58330112
+  },
+  {
+    "path": "sound.fat",
+    "size": 1032
+  },
+  {
+    "path": "sound_english.dat",
+    "size": 0
+  },
+  {
+    "path": "sound_english.fat",
+    "size": 32
+  },
+  {
+    "path": "sound_russian.dat",
+    "size": 0
+  },
+  {
+    "path": "sound_russian.fat",
+    "size": 32
+  },
+  {
+    "path": "startup.dat",
+    "size": 42641430
+  },
+  {
+    "path": "startup.fat",
+    "size": 32992
+  },
+  {
+    "path": "videos.dat",
+    "size": 3171975029
+  },
+  {
+    "path": "videos.fat",
+    "size": 2632
+  },
+  {
+    "path": "worlds/san_francisco/san_francisco.dat",
+    "size": 7822942107
+  },
+  {
+    "path": "worlds/san_francisco/san_francisco.fat",
+    "size": 3720812
+  },
+  {
+    "path": "worlds/san_francisco/san_francisco_cache.dat",
+    "size": 180571867
+  },
+  {
+    "path": "worlds/san_francisco/san_francisco_cache.fat",
+    "size": 385032
+  },
+  {
+    "path": "worlds/san_francisco/san_francisco_cache_patch.dat",
+    "size": 0
+  },
+  {
+    "path": "worlds/san_francisco/san_francisco_cache_patch.fat",
+    "size": 32
+  },
+  {
+    "path": "worlds/san_francisco/san_francisco_english.dat",
+    "size": 36416483
+  },
+  {
+    "path": "worlds/san_francisco/san_francisco_english.fat",
+    "size": 437492
+  },
+  {
+    "path": "worlds/san_francisco/san_francisco_hires.dat",
+    "size": 2612731718
+  },
+  {
+    "path": "worlds/san_francisco/san_francisco_hires.fat",
+    "size": 360192
+  },
+  {
+    "path": "worlds/san_francisco/san_francisco_preload.dat",
+    "size": 827836854
+  },
+  {
+    "path": "worlds/san_francisco/san_francisco_preload.fat",
+    "size": 1697112
+  },
+  {
+    "path": "worlds/san_francisco/san_francisco_russian.dat",
+    "size": 35727430
+  },
+  {
+    "path": "worlds/san_francisco/san_francisco_russian.fat",
+    "size": 437492
+  },
+  {
+    "path": "worlds/san_francisco/san_francisco_sound.dat",
+    "size": 2966996512
+  },
+  {
+    "path": "worlds/san_francisco/san_francisco_sound.fat",
+    "size": 109892
+  },
+  {
+    "path": "worlds/san_francisco/san_francisco_sound_english.dat",
+    "size": 1458317784
+  },
+  {
+    "path": "worlds/san_francisco/san_francisco_sound_english.fat",
+    "size": 1530232
+  },
+  {
+    "path": "worlds/san_francisco/san_francisco_sound_russian.dat",
+    "size": 1400518992
+  },
+  {
+    "path": "worlds/san_francisco/san_francisco_sound_russian.fat",
+    "size": 1530232
+  }
+]

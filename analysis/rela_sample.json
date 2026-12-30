@@ -1,0 +1,361 @@
+{
+  "count": 525379,
+  "types": {
+    "6": 22,
+    "8": 518658,
+    "1": 6699
+  },
+  "sym_nonzero": 6721,
+  "sample": [
+    {
+      "offset": "0x641b468",
+      "sym": 709,
+      "type": 6,
+      "addend": 0,
+      "name": "f7uOxY9mM1U#5#L"
+    },
+    {
+      "offset": "0x5f90010",
+      "sym": 0,
+      "type": 8,
+      "addend": 7232,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90018",
+      "sym": 0,
+      "type": 8,
+      "addend": 7680,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90020",
+      "sym": 0,
+      "type": 8,
+      "addend": 160,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90028",
+      "sym": 0,
+      "type": 8,
+      "addend": 6128,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90030",
+      "sym": 0,
+      "type": 8,
+      "addend": 5952,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90038",
+      "sym": 0,
+      "type": 8,
+      "addend": 7552,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90040",
+      "sym": 0,
+      "type": 8,
+      "addend": 7568,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90048",
+      "sym": 0,
+      "type": 8,
+      "addend": 7584,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90050",
+      "sym": 0,
+      "type": 8,
+      "addend": 7520,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90058",
+      "sym": 0,
+      "type": 8,
+      "addend": 5920,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90060",
+      "sym": 0,
+      "type": 8,
+      "addend": 6064,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90068",
+      "sym": 0,
+      "type": 8,
+      "addend": 7520,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90070",
+      "sym": 0,
+      "type": 8,
+      "addend": 4752,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90078",
+      "sym": 0,
+      "type": 8,
+      "addend": 3504,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90080",
+      "sym": 0,
+      "type": 8,
+      "addend": 3536,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90088",
+      "sym": 0,
+      "type": 8,
+      "addend": 7440,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90090",
+      "sym": 0,
+      "type": 8,
+      "addend": 7632,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90098",
+      "sym": 0,
+      "type": 8,
+      "addend": 7632,
+      "name": ""
+    },
+    {
+      "offset": "0x5f900a0",
+      "sym": 0,
+      "type": 8,
+      "addend": 3664,
+      "name": ""
+    },
+    {
+      "offset": "0x5f900a8",
+      "sym": 0,
+      "type": 8,
+      "addend": 6624,
+      "name": ""
+    },
+    {
+      "offset": "0x5f900b0",
+      "sym": 0,
+      "type": 8,
+      "addend": 6544,
+      "name": ""
+    },
+    {
+      "offset": "0x5f900b8",
+      "sym": 0,
+      "type": 8,
+      "addend": 6560,
+      "name": ""
+    },
+    {
+      "offset": "0x5f900d0",
+      "sym": 0,
+      "type": 8,
+      "addend": 7632,
+      "name": ""
+    },
+    {
+      "offset": "0x5f900d8",
+      "sym": 0,
+      "type": 8,
+      "addend": 8144,
+      "name": ""
+    },
+    {
+      "offset": "0x5f900e0",
+      "sym": 0,
+      "type": 8,
+      "addend": 8160,
+      "name": ""
+    },
+    {
+      "offset": "0x5f900f8",
+      "sym": 0,
+      "type": 8,
+      "addend": 7632,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90100",
+      "sym": 0,
+      "type": 8,
+      "addend": 8144,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90108",
+      "sym": 0,
+      "type": 8,
+      "addend": 8160,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90120",
+      "sym": 0,
+      "type": 8,
+      "addend": 8192,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90128",
+      "sym": 0,
+      "type": 8,
+      "addend": 8256,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90130",
+      "sym": 0,
+      "type": 8,
+      "addend": 8384,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90148",
+      "sym": 0,
+      "type": 8,
+      "addend": 7648,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90150",
+      "sym": 0,
+      "type": 8,
+      "addend": 8816,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90168",
+      "sym": 0,
+      "type": 8,
+      "addend": 7632,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90170",
+      "sym": 0,
+      "type": 8,
+      "addend": 8848,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90178",
+      "sym": 0,
+      "type": 8,
+      "addend": 8896,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90190",
+      "sym": 0,
+      "type": 8,
+      "addend": 9488,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90198",
+      "sym": 0,
+      "type": 8,
+      "addend": 9584,
+      "name": ""
+    },
+    {
+      "offset": "0x5f901a0",
+      "sym": 0,
+      "type": 8,
+      "addend": 9744,
+      "name": ""
+    },
+    {
+      "offset": "0x64a0c98",
+      "sym": 0,
+      "type": 8,
+      "addend": 7760,
+      "name": ""
+    },
+    {
+      "offset": "0x64a0ca0",
+      "sym": 0,
+      "type": 8,
+      "addend": 7792,
+      "name": ""
+    },
+    {
+      "offset": "0x5f901b8",
+      "sym": 0,
+      "type": 8,
+      "addend": 105021640,
+      "name": ""
+    },
+    {
+      "offset": "0x5f901d8",
+      "sym": 0,
+      "type": 8,
+      "addend": 100205120,
+      "name": ""
+    },
+    {
+      "offset": "0x5f901e0",
+      "sym": 0,
+      "type": 8,
+      "addend": 100205232,
+      "name": ""
+    },
+    {
+      "offset": "0x5f901f0",
+      "sym": 471,
+      "type": 1,
+      "addend": 0,
+      "name": "P330P3dFF68#6#5"
+    },
+    {
+      "offset": "0x5f90208",
+      "sym": 0,
+      "type": 8,
+      "addend": 100205344,
+      "name": ""
+    },
+    {
+      "offset": "0x5f90238",
+      "sym": 0,
+      "type": 8,
+      "addend": 105021632,
+      "name": ""
+    },
+    {
+      "offset": "0x6428038",
+      "sym": 0,
+      "type": 8,
+      "addend": 100204968,
+      "name": ""
+    },
+    {
+      "offset": "0x6428040",
+      "sym": 0,
+      "type": 8,
+      "addend": 100205096,
+      "name": ""
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+File: eboot.elf
+Size: 118230466
+SHA256: 0AF97B449D52F1DCBCC419E766A4C962BC86F06D27471AB52913573250966414
+Entry: 0x2850
+PHDRs: 11
+Dynamic entries: 263
+
+Program headers:
+  [0] PT_LOAD              type=0x1        flags=0x5    off=0x4000     va=0x0          filesz=100203732  memsz=100203732 
+  [1] PT_SCE_RELRO         type=0x61000010 flags=0x4    off=0x5f94000  va=0x5f90000    filesz=4816648    memsz=4816896   
+  [2] PT_LOAD              type=0x1        flags=0x6    off=0x642c000  va=0x6428000    filesz=516456     memsz=3946160   
+  [3] PT_SCE_PROCPARAM     type=0x61000001 flags=0x4    off=0x642c000  va=0x6428000    filesz=72         memsz=72        
+  [4] PT_DYNAMIC           type=0x2        flags=0x6    off=0x70be940  va=0x0          filesz=4208       memsz=4208      
+  [5] PT_INTERP            type=0x3        flags=0x4    off=0x4000     va=0x0          filesz=21         memsz=21        
+  [6] PT_TLS               type=0x7        flags=0x4    off=0x642c060  va=0x6428060    filesz=4          memsz=96        
+  [7] PT_GNU_EH_FRAME      type=0x6474e550 flags=0x4    off=0x5db0180  va=0x5dac180    filesz=1981268    memsz=1981268   
+  [8] PT_SCE_DYNLIBDATA    type=0x61000000 flags=0x4    off=0x64aa180  va=0x0          filesz=12671024   memsz=0         
+  [9] PT_SCE_VERSION       type=0x6fffff00 flags=0x0    off=0x70bf9b0  va=0x0          filesz=68         memsz=0         
+  [10] PT_SCE_COMMENT       type=0x6fffff01 flags=0x0    off=0x70bf9f4  va=0x0          filesz=5070       memsz=0         
+
+SCE counts:
+  needed_modules: 57
+  import_libs: 59
+  export_libs: 0
+  dynsym_count_estimate: 813
+  jmprel_count_estimate: 790
+  rela_count_estimate: 525379
+
+Needed modules (decoded from SCE dynamic + dynlibdata strtab):
+  [ 1] libSceUserService (name_off=1137, raw=0x1010100000471)
+  [ 2] libSceNet (name_off=1155, raw=0x2010100000483)
+  [ 3] libSceNetCtl (name_off=1165, raw=0x301010000048d)
+  [ 4] libSceGnmDriver (name_off=1178, raw=0x401010000049a)
+  [ 5] libSceJpegDec (name_off=1194, raw=0x50101000004aa)
+  [ 6] libSceJpegEnc (name_off=1208, raw=0x60101000004b8)
+  [ 7] libScePngDec (name_off=1222, raw=0x70101000004c6)
+  [ 8] libScePngEnc (name_off=1235, raw=0x80101000004d3)
+  [ 9] libScePad (name_off=1248, raw=0x90101000004e0)
+  [10] libSceVideoOut (name_off=1258, raw=0xa0000000004ea)
+  [11] libkernel (name_off=1273, raw=0xb0101000004f9)
+  [12] libSceSysmodule (name_off=1283, raw=0xc010100000503)
+  [13] libSceFios2 (name_off=1299, raw=0xd010100000513)
+  [14] libSceAjm (name_off=1311, raw=0xe01010000051f)
+  [15] libSceUlt (name_off=1321, raw=0xf010100000529)
+  [16] libSceSsl (name_off=1331, raw=0x10010100000533)
+  [17] libSceHttp (name_off=1341, raw=0x1101010000053d)
+  [18] libSceNpAuth (name_off=1352, raw=0x12010100000548)
+  [19] libSceNpToolkit (name_off=1365, raw=0x13000000000555)
+  [20] libSceShareUtility (name_off=1381, raw=0x14010100000565)
+  [21] libSceNpManager (name_off=1400, raw=0x15010100000578)
+  [22] libSceNpMatching2 (name_off=1416, raw=0x16000000000588)
+  [23] libSceRtc (name_off=1434, raw=0x1701010000059a)
+  [24] libSceNpCommon (name_off=1444, raw=0x180101000005a4)
+  [25] libSceNpScore (name_off=1459, raw=0x190101000005b3)
+  [26] libSceNpTrophy (name_off=1473, raw=0x1a0101000005c1)
+  [27] libSceNpUtility (name_off=1488, raw=0x1b0101000005d0)
+  [28] libSceNpWebApi (name_off=1504, raw=0x1c0101000005e0)
+  [29] libSceNpTus (name_off=1519, raw=0x1d0101000005ef)
+  [30] libSceNpCommerce (name_off=1531, raw=0x1e0101000005fb)
+  [31] libSceInvitationDialog (name_off=1548, raw=0x1f01010000060c)
+  [32] libGameCustomDataDialog (name_off=1571, raw=0x20010100000623)
+  [33] libSceNpSnsFacebookDialog (name_off=1595, raw=0x2101010000063b)
+  [34] libSceFiber (name_off=1621, raw=0x22010100000655)
+  [35] libSceAudioIn (name_off=1633, raw=0x23010100000661)
+  [36] libSceAudioOut (name_off=1647, raw=0x2401010000066f)
+  [37] libSceSaveData (name_off=1662, raw=0x2501010000067e)
+  [38] libSceIme (name_off=1677, raw=0x2601010000068d)
+  [39] libSceImeDialog (name_off=1687, raw=0x27010100000697)
+  [40] libSceSystemService (name_off=1703, raw=0x280101000006a7)
+  [41] libSceSaveDataDialog (name_off=1723, raw=0x290101000006bb)
+  [42] libSceMsgDialog (name_off=1744, raw=0x2a0101000006d0)
+  [43] libSceNpFriendListDialog (name_off=1760, raw=0x2b0101000006e0)
+  [44] libSceErrorDialog (name_off=1785, raw=0x2c0101000006f9)
+  [45] libScePlayGo (name_off=1803, raw=0x2d01000000070b)
+  [46] libSceNpParty (name_off=1816, raw=0x2e010100000718)
+  [47] libSceNpProfileDialog (name_off=1830, raw=0x2f010100000726)
+  [48] libSceWebBrowserDialog (name_off=1852, raw=0x3001010000073c)
+  [49] libSceAppContentUtil (name_off=1875, raw=0x31010100000753)
+  [50] libSceRemoteplay (name_off=1896, raw=0x32000000000768)
+  [51] libSceNpSignaling (name_off=1913, raw=0x33010100000779)
+  [52] libSceGameLiveStreaming (name_off=1931, raw=0x3401010000078b)
+  [53] libSceCommonDialog (name_off=1955, raw=0x350101000007a3)
+  [54] libSceRandom (name_off=1974, raw=0x360101000007b6)
+  [55] libSceJson (name_off=1987, raw=0x370101000007c3)
+  [56] libSceSigninDialog (name_off=1998, raw=0x380101000007ce)
+  [57] libc (name_off=2017, raw=0x390101000007e1)
+
+Import libraries (decoded):
+  [31] libSceGameCustomDataDialog ver=1 (name_off=2022, raw=0x1f0001000007e6)
+  [13] libSceAjm ver=1 (name_off=1311, raw=0xd00010000051f)
+  [49] libSceAppContent ver=1 (name_off=2049, raw=0x31000100000801)
+  [35] libSceAudioIn ver=1 (name_off=1633, raw=0x23000100000661)
+  [36] libSceAudioOut ver=1 (name_off=1647, raw=0x2400010000066f)
+  [53] libSceCommonDialog ver=1 (name_off=1955, raw=0x350001000007a3)
+  [44] libSceErrorDialog ver=1 (name_off=1785, raw=0x2c0001000006f9)
+  [34] libSceFiber ver=1 (name_off=1621, raw=0x22000100000655)
+  [12] libSceFios2 ver=1 (name_off=1299, raw=0xc000100000513)
+  [52] libSceGameLiveStreaming ver=1 (name_off=1931, raw=0x3400010000078b)
+  [ 3] libSceGnmDriver ver=1 (name_off=1178, raw=0x300010000049a)
+  [16] libSceHttp ver=1 (name_off=1341, raw=0x1000010000053d)
+  [38] libSceIme ver=1 (name_off=1677, raw=0x2600010000068d)
+  [39] libSceImeDialog ver=1 (name_off=1687, raw=0x27000100000697)
+  [30] libSceInvitationDialog ver=1 (name_off=1548, raw=0x1e00010000060c)
+  [ 4] libSceJpegDec ver=1 (name_off=1194, raw=0x40001000004aa)
+  [ 5] libSceJpegEnc ver=1 (name_off=1208, raw=0x50001000004b8)
+  [55] libSceJson2 ver=1 (name_off=2066, raw=0x37000100000812)
+  [42] libSceMsgDialog ver=1 (name_off=1744, raw=0x2a0001000006d0)
+  [ 1] libSceNet ver=1 (name_off=1155, raw=0x1000100000483)
+  [ 2] libSceNetCtl ver=1 (name_off=1165, raw=0x200010000048d)
+  [17] libSceNpAuth ver=1 (name_off=1352, raw=0x11000100000548)
+  [29] libSceNpCommerce ver=1 (name_off=1531, raw=0x1d0001000005fb)
+  [23] libSceNpCommon ver=1 (name_off=1444, raw=0x170001000005a4)
+  [43] libSceNpFriendListDialog ver=1 (name_off=1760, raw=0x2b0001000006e0)
+  [20] libSceNpManager ver=1 (name_off=1400, raw=0x14000100000578)
+  [32] libSceNpSns ver=1 (name_off=2078, raw=0x2000010000081e)
+  [21] libSceNpMatching2 ver=1 (name_off=1416, raw=0x15000100000588)
+  [46] libSceNpParty ver=1 (name_off=1816, raw=0x2e000100000718)
+  [47] libSceNpProfileDialog ver=1 (name_off=1830, raw=0x2f000100000726)
+  [24] libSceNpScore ver=1 (name_off=1459, raw=0x180001000005b3)
+  [51] libSceNpSignaling ver=1 (name_off=1913, raw=0x33000100000779)
+  [33] libSceNpSnsFacebookDialog ver=1 (name_off=1595, raw=0x2100010000063b)
+  [18] libSceNpToolkit ver=1 (name_off=1365, raw=0x12000100000555)
+  [25] libSceNpTrophy ver=1 (name_off=1473, raw=0x190001000005c1)
+  [28] libSceNpTus ver=1 (name_off=1519, raw=0x1c0001000005ef)
+  [26] libSceNpUtility ver=1 (name_off=1488, raw=0x1a0001000005d0)
+  [27] libSceNpWebApi ver=1 (name_off=1504, raw=0x1b0001000005e0)
+  [ 8] libScePad ver=1 (name_off=1248, raw=0x80001000004e0)
+  [45] libScePlayGo ver=1 (name_off=1803, raw=0x2d00010000070b)
+  [ 6] libScePngDec ver=1 (name_off=1222, raw=0x60001000004c6)
+  [ 7] libScePngEnc ver=1 (name_off=1235, raw=0x70001000004d3)
+  [54] libSceRandom ver=1 (name_off=1974, raw=0x360001000007b6)
+  [50] libSceRemoteplay ver=1 (name_off=1896, raw=0x32000100000768)
+  [22] libSceRtc ver=1 (name_off=1434, raw=0x1600010000059a)
+  [37] libSceSaveData ver=1 (name_off=1662, raw=0x2500010000067e)
+  [41] libSceSaveDataDialog ver=1 (name_off=1723, raw=0x290001000006bb)
+  [19] libSceShareUtility ver=1 (name_off=1381, raw=0x13000100000565)
+  [56] libSceSigninDialog ver=1 (name_off=1998, raw=0x380001000007ce)
+  [15] libSceSsl ver=1 (name_off=1331, raw=0xf000100000533)
+  [11] libSceSysmodule ver=1 (name_off=1283, raw=0xb000100000503)
+  [40] libSceSystemService ver=1 (name_off=1703, raw=0x280001000006a7)
+  [14] libSceUlt ver=1 (name_off=1321, raw=0xe000100000529)
+  [ 0] libSceUserService ver=1 (name_off=1137, raw=0x100000471)
+  [ 9] libSceVideoOut ver=1 (name_off=1258, raw=0x90001000004ea)
+  [48] libSceWebBrowserDialog ver=1 (name_off=1852, raw=0x3000010000073c)
+  [58] libc ver=1 (name_off=2017, raw=0x3a0001000007e1)
+  [10] libScePosix ver=1 (name_off=2090, raw=0xa00010000082a)
+  [57] libkernel ver=1 (name_off=1273, raw=0x390001000004f9)

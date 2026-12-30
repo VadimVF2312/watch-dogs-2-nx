@@ -1,0 +1,3460 @@
+{
+  "file": "eboot.elf",
+  "size": 118230466,
+  "sha256": "0AF97B449D52F1DCBCC419E766A4C962BC86F06D27471AB52913573250966414",
+  "header": {
+    "type": "0xfe10",
+    "machine": "0x3e",
+    "entry": "0x2850",
+    "phoff": "0x40",
+    "shoff": "0x0",
+    "flags": "0x0",
+    "ehsize": 64,
+    "phentsize": 56,
+    "phnum": 11,
+    "shentsize": 0,
+    "shnum": 0,
+    "os_abi": 9,
+    "note": "SCE ELF64 x86-64 (PS4). No section headers in this dump."
+  },
+  "program_headers": [
+    {
+      "index": 0,
+      "type": "0x1",
+      "type_name": "PT_LOAD",
+      "flags": "0x5",
+      "offset": "0x4000",
+      "vaddr": "0x0",
+      "paddr": "0x0",
+      "filesz": 100203732,
+      "memsz": 100203732,
+      "align": "0x4000"
+    },
+    {
+      "index": 1,
+      "type": "0x61000010",
+      "type_name": "PT_SCE_RELRO",
+      "flags": "0x4",
+      "offset": "0x5f94000",
+      "vaddr": "0x5f90000",
+      "paddr": "0x5f90000",
+      "filesz": 4816648,
+      "memsz": 4816896,
+      "align": "0x4000"
+    },
+    {
+      "index": 2,
+      "type": "0x1",
+      "type_name": "PT_LOAD",
+      "flags": "0x6",
+      "offset": "0x642c000",
+      "vaddr": "0x6428000",
+      "paddr": "0x6428000",
+      "filesz": 516456,
+      "memsz": 3946160,
+      "align": "0x4000"
+    },
+    {
+      "index": 3,
+      "type": "0x61000001",
+      "type_name": "PT_SCE_PROCPARAM",
+      "flags": "0x4",
+      "offset": "0x642c000",
+      "vaddr": "0x6428000",
+      "paddr": "0x6428000",
+      "filesz": 72,
+      "memsz": 72,
+      "align": "0x8"
+    },
+    {
+      "index": 4,
+      "type": "0x2",
+      "type_name": "PT_DYNAMIC",
+      "flags": "0x6",
+      "offset": "0x70be940",
+      "vaddr": "0x0",
+      "paddr": "0x0",
+      "filesz": 4208,
+      "memsz": 4208,
+      "align": "0x8"
+    },
+    {
+      "index": 5,
+      "type": "0x3",
+      "type_name": "PT_INTERP",
+      "flags": "0x4",
+      "offset": "0x4000",
+      "vaddr": "0x0",
+      "paddr": "0x0",
+      "filesz": 21,
+      "memsz": 21,
+      "align": "0x1"
+    },
+    {
+      "index": 6,
+      "type": "0x7",
+      "type_name": "PT_TLS",
+      "flags": "0x4",
+      "offset": "0x642c060",
+      "vaddr": "0x6428060",
+      "paddr": "0x6428060",
+      "filesz": 4,
+      "memsz": 96,
+      "align": "0x8"
+    },
+    {
+      "index": 7,
+      "type": "0x6474e550",
+      "type_name": "PT_GNU_EH_FRAME",
+      "flags": "0x4",
+      "offset": "0x5db0180",
+      "vaddr": "0x5dac180",
+      "paddr": "0x5dac180",
+      "filesz": 1981268,
+      "memsz": 1981268,
+      "align": "0x4"
+    },
+    {
+      "index": 8,
+      "type": "0x61000000",
+      "type_name": "PT_SCE_DYNLIBDATA",
+      "flags": "0x4",
+      "offset": "0x64aa180",
+      "vaddr": "0x0",
+      "paddr": "0x0",
+      "filesz": 12671024,
+      "memsz": 0,
+      "align": "0x10"
+    },
+    {
+      "index": 9,
+      "type": "0x6fffff00",
+      "type_name": "PT_SCE_VERSION",
+      "flags": "0x0",
+      "offset": "0x70bf9b0",
+      "vaddr": "0x0",
+      "paddr": "0x0",
+      "filesz": 68,
+      "memsz": 0,
+      "align": "0x10"
+    },
+    {
+      "index": 10,
+      "type": "0x6fffff01",
+      "type_name": "PT_SCE_COMMENT",
+      "flags": "0x0",
+      "offset": "0x70bf9f4",
+      "vaddr": "0x0",
+      "paddr": "0x0",
+      "filesz": 5070,
+      "memsz": 0,
+      "align": "0x10"
+    }
+  ],
+  "dynamic": {
+    "count": 263,
+    "entries": [
+      {
+        "tag": "0x61000025",
+        "name": "DT_SCE_HASH",
+        "value": "0xc137d8",
+        "value_dec": 12662744
+      },
+      {
+        "tag": "0x61000035",
+        "name": "DT_SCE_STRTAB",
+        "value": "0x18",
+        "value_dec": 24
+      },
+      {
+        "tag": "0x61000037",
+        "name": "DT_SCE_STRSZ",
+        "value": "0x3b2c",
+        "value_dec": 15148
+      },
+      {
+        "tag": "0x61000039",
+        "name": "DT_SCE_SYMTAB",
+        "value": "0x3b48",
+        "value_dec": 15176
+      },
+      {
+        "tag": "0x6100003d",
+        "name": "DT_SCE_HASHSZ",
+        "value": "0xfe8",
+        "value_dec": 4072
+      },
+      {
+        "tag": "0x6100003f",
+        "name": "DT_SCE_SYMTABSZ",
+        "value": "0x4c38",
+        "value_dec": 19512
+      },
+      {
+        "tag": "0xc",
+        "name": "UNKNOWN",
+        "value": "0x20",
+        "value_dec": 32
+      },
+      {
+        "tag": "0xd",
+        "name": "UNKNOWN",
+        "value": "0x50c25c0",
+        "value_dec": 84682176
+      },
+      {
+        "tag": "0x61000027",
+        "name": "DT_SCE_PLTGOT",
+        "value": "0x6426640",
+        "value_dec": 105014848
+      },
+      {
+        "tag": "0x61000029",
+        "name": "DT_SCE_JMPREL",
+        "value": "0x8780",
+        "value_dec": 34688
+      },
+      {
+        "tag": "0x6100002d",
+        "name": "DT_SCE_PLTRELSZ",
+        "value": "0x4a10",
+        "value_dec": 18960
+      },
+      {
+        "tag": "0x6100002b",
+        "name": "DT_SCE_PLTREL",
+        "value": "0x7",
+        "value_dec": 7
+      },
+      {
+        "tag": "0x6100002f",
+        "name": "DT_SCE_RELA",
+        "value": "0xd190",
+        "value_dec": 53648
+      },
+      {
+        "tag": "0x61000031",
+        "name": "DT_SCE_RELASZ",
+        "value": "0xc06648",
+        "value_dec": 12609096
+      },
+      {
+        "tag": "0x61000033",
+        "name": "DT_SCE_RELAENT",
+        "value": "0x18",
+        "value_dec": 24
+      },
+      {
+        "tag": "0x19",
+        "name": "UNKNOWN",
+        "value": "0x64a6168",
+        "value_dec": 105537896
+      },
+      {
+        "tag": "0x1b",
+        "name": "UNKNOWN",
+        "value": "0x0",
+        "value_dec": 0
+      },
+      {
+        "tag": "0x1a",
+        "name": "UNKNOWN",
+        "value": "0x64a6168",
+        "value_dec": 105537896
+      },
+      {
+        "tag": "0x1c",
+        "name": "UNKNOWN",
+        "value": "0x0",
+        "value_dec": 0
+      },
+      {
+        "tag": "0x20",
+        "name": "UNKNOWN",
+        "value": "0x64a6168",
+        "value_dec": 105537896
+      },
+      {
+        "tag": "0x21",
+        "name": "UNKNOWN",
+        "value": "0x0",
+        "value_dec": 0
+      },
+      {
+        "tag": "0x6100003b",
+        "name": "DT_SCE_SYMENT",
+        "value": "0x18",
+        "value_dec": 24
+      },
+      {
+        "tag": "0x15",
+        "name": "UNKNOWN",
+        "value": "0x0",
+        "value_dec": 0
+      },
+      {
+        "tag": "0x16",
+        "name": "UNKNOWN",
+        "value": "0x0",
+        "value_dec": 0
+      },
+      {
+        "tag": "0x1e",
+        "name": "UNKNOWN",
+        "value": "0x4",
+        "value_dec": 4
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x1",
+        "value_dec": 1
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x17",
+        "value_dec": 23
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x25",
+        "value_dec": 37
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x36",
+        "value_dec": 54
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x4a",
+        "value_dec": 74
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x5c",
+        "value_dec": 92
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x6e",
+        "value_dec": 110
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x7f",
+        "value_dec": 127
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x90",
+        "value_dec": 144
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x9e",
+        "value_dec": 158
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0xb1",
+        "value_dec": 177
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0xbf",
+        "value_dec": 191
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0xd3",
+        "value_dec": 211
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0xe3",
+        "value_dec": 227
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0xf1",
+        "value_dec": 241
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0xff",
+        "value_dec": 255
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x10d",
+        "value_dec": 269
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x11c",
+        "value_dec": 284
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x12d",
+        "value_dec": 301
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x141",
+        "value_dec": 321
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x158",
+        "value_dec": 344
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x16c",
+        "value_dec": 364
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x182",
+        "value_dec": 386
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x190",
+        "value_dec": 400
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x1a3",
+        "value_dec": 419
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x1bc",
+        "value_dec": 444
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x1cf",
+        "value_dec": 463
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x1e3",
+        "value_dec": 483
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x1f6",
+        "value_dec": 502
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x206",
+        "value_dec": 518
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x21b",
+        "value_dec": 539
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x236",
+        "value_dec": 566
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x255",
+        "value_dec": 597
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x265",
+        "value_dec": 613
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x283",
+        "value_dec": 643
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x293",
+        "value_dec": 659
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x2a5",
+        "value_dec": 677
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x2b8",
+        "value_dec": 696
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x2cb",
+        "value_dec": 715
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x2d9",
+        "value_dec": 729
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x2ed",
+        "value_dec": 749
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x305",
+        "value_dec": 773
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x31e",
+        "value_dec": 798
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x332",
+        "value_dec": 818
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x34f",
+        "value_dec": 847
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x365",
+        "value_dec": 869
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x376",
+        "value_dec": 886
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x388",
+        "value_dec": 904
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x3a2",
+        "value_dec": 930
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x3bd",
+        "value_dec": 957
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x3d2",
+        "value_dec": 978
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x3e7",
+        "value_dec": 999
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x3fd",
+        "value_dec": 1021
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x419",
+        "value_dec": 1049
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x430",
+        "value_dec": 1072
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x441",
+        "value_dec": 1089
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x451",
+        "value_dec": 1105
+      },
+      {
+        "tag": "0x1",
+        "name": "UNKNOWN",
+        "value": "0x468",
+        "value_dec": 1128
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x1010100000471",
+        "value_dec": 282578783306865
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x2010100000483",
+        "value_dec": 564053760017539
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x301010000048d",
+        "value_dec": 845528736728205
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x401010000049a",
+        "value_dec": 1127003713438874
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x50101000004aa",
+        "value_dec": 1408478690149546
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x60101000004b8",
+        "value_dec": 1689953666860216
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x70101000004c6",
+        "value_dec": 1971428643570886
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x80101000004d3",
+        "value_dec": 2252903620281555
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x90101000004e0",
+        "value_dec": 2534378596992224
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0xa0000000004ea",
+        "value_dec": 2814749767107818
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0xb0101000004f9",
+        "value_dec": 3097328550413561
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0xc010100000503",
+        "value_dec": 3378803527124227
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0xd010100000513",
+        "value_dec": 3660278503834899
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0xe01010000051f",
+        "value_dec": 3941753480545567
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0xf010100000529",
+        "value_dec": 4223228457256233
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x10010100000533",
+        "value_dec": 4504703433966899
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x1101010000053d",
+        "value_dec": 4786178410677565
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x12010100000548",
+        "value_dec": 5067653387388232
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x13000000000555",
+        "value_dec": 5348024557503829
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x14010100000565",
+        "value_dec": 5630603340809573
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x15010100000578",
+        "value_dec": 5912078317520248
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x16000000000588",
+        "value_dec": 6192449487635848
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x1701010000059a",
+        "value_dec": 6475028270941594
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x180101000005a4",
+        "value_dec": 6756503247652260
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x190101000005b3",
+        "value_dec": 7037978224362931
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x1a0101000005c1",
+        "value_dec": 7319453201073601
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x1b0101000005d0",
+        "value_dec": 7600928177784272
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x1c0101000005e0",
+        "value_dec": 7882403154494944
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x1d0101000005ef",
+        "value_dec": 8163878131205615
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x1e0101000005fb",
+        "value_dec": 8445353107916283
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x1f01010000060c",
+        "value_dec": 8726828084626956
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x20010100000623",
+        "value_dec": 9008303061337635
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x2101010000063b",
+        "value_dec": 9289778038048315
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x22010100000655",
+        "value_dec": 9571253014758997
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x23010100000661",
+        "value_dec": 9852727991469665
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x2401010000066f",
+        "value_dec": 10134202968180335
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x2501010000067e",
+        "value_dec": 10415677944891006
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x2601010000068d",
+        "value_dec": 10697152921601677
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x27010100000697",
+        "value_dec": 10978627898312343
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x280101000006a7",
+        "value_dec": 11260102875023015
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x290101000006bb",
+        "value_dec": 11541577851733691
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x2a0101000006d0",
+        "value_dec": 11823052828444368
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x2b0101000006e0",
+        "value_dec": 12104527805155040
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x2c0101000006f9",
+        "value_dec": 12386002781865721
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x2d01000000070b",
+        "value_dec": 12667473463609099
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x2e010100000718",
+        "value_dec": 12948952735287064
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x2f010100000726",
+        "value_dec": 13230427711997734
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x3001010000073c",
+        "value_dec": 13511902688708412
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x31010100000753",
+        "value_dec": 13793377665419091
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x32000000000768",
+        "value_dec": 14073748835534696
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x33010100000779",
+        "value_dec": 14356327618840441
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x3401010000078b",
+        "value_dec": 14637802595551115
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x350101000007a3",
+        "value_dec": 14919277572261795
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x360101000007b6",
+        "value_dec": 15200752548972470
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x370101000007c3",
+        "value_dec": 15482227525683139
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x380101000007ce",
+        "value_dec": 15763702502393806
+      },
+      {
+        "tag": "0x6100000f",
+        "name": "DT_SCE_NEEDED_MODULE",
+        "value": "0x390101000007e1",
+        "value_dec": 16045177479104481
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x1f0001000007e6",
+        "value_dec": 8725728572999654
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x1f000000000009",
+        "value_dec": 8725724278030345
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0xd00010000051f",
+        "value_dec": 3659178992207135
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0xd000000000009",
+        "value_dec": 3659174697238537
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x31000100000801",
+        "value_dec": 13792278153791489
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x31000000000009",
+        "value_dec": 13792273858822153
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x23000100000661",
+        "value_dec": 9851628479841889
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x23000000000009",
+        "value_dec": 9851624184872969
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x2400010000066f",
+        "value_dec": 10133103456552559
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x24000000000009",
+        "value_dec": 10133099161583625
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x350001000007a3",
+        "value_dec": 14918178060634019
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x35000000000009",
+        "value_dec": 14918173765664777
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x2c0001000006f9",
+        "value_dec": 12384903270237945
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x2c000000000009",
+        "value_dec": 12384898975268873
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x22000100000655",
+        "value_dec": 9570153503131221
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x22000000000009",
+        "value_dec": 9570149208162313
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0xc000100000513",
+        "value_dec": 3377704015496467
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0xc000000000009",
+        "value_dec": 3377699720527881
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x3400010000078b",
+        "value_dec": 14636703083923339
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x34000000000009",
+        "value_dec": 14636698788954121
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x300010000049a",
+        "value_dec": 844429225100442
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x3000000000009",
+        "value_dec": 844424930131977
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x1000010000053d",
+        "value_dec": 4503603922339133
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x10000000000009",
+        "value_dec": 4503599627370505
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x2600010000068d",
+        "value_dec": 10696053409973901
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x26000000000009",
+        "value_dec": 10696049115004937
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x27000100000697",
+        "value_dec": 10977528386684567
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x27000000000009",
+        "value_dec": 10977524091715593
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x1e00010000060c",
+        "value_dec": 8444253596288524
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x1e000000000009",
+        "value_dec": 8444249301319689
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x40001000004aa",
+        "value_dec": 1125904201811114
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x4000000000009",
+        "value_dec": 1125899906842633
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x50001000004b8",
+        "value_dec": 1407379178521784
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x5000000000009",
+        "value_dec": 1407374883553289
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x37000100000812",
+        "value_dec": 15481128014055442
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x37000000000009",
+        "value_dec": 15481123719086089
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x2a0001000006d0",
+        "value_dec": 11821953316816592
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x2a000000000009",
+        "value_dec": 11821949021847561
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x1000100000483",
+        "value_dec": 281479271679107
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x1000000000009",
+        "value_dec": 281474976710665
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x200010000048d",
+        "value_dec": 562954248389773
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x2000000000009",
+        "value_dec": 562949953421321
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x11000100000548",
+        "value_dec": 4785078899049800
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x11000000000009",
+        "value_dec": 4785074604081161
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x1d0001000005fb",
+        "value_dec": 8162778619577851
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x1d000000000009",
+        "value_dec": 8162774324609033
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x170001000005a4",
+        "value_dec": 6473928759313828
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x17000000000009",
+        "value_dec": 6473924464345097
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x2b0001000006e0",
+        "value_dec": 12103428293527264
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x2b000000000009",
+        "value_dec": 12103423998558217
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x14000100000578",
+        "value_dec": 5629503829181816
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x14000000000009",
+        "value_dec": 5629499534213129
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x2000010000081e",
+        "value_dec": 9007203549710366
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x20000000000009",
+        "value_dec": 9007199254741001
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x15000100000588",
+        "value_dec": 5910978805892488
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x15000000000009",
+        "value_dec": 5910974510923785
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x2e000100000718",
+        "value_dec": 12947853223659288
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x2e000000000009",
+        "value_dec": 12947848928690185
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x2f000100000726",
+        "value_dec": 13229328200369958
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x2f000000000009",
+        "value_dec": 13229323905400841
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x180001000005b3",
+        "value_dec": 6755403736024499
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x18000000000009",
+        "value_dec": 6755399441055753
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x33000100000779",
+        "value_dec": 14355228107212665
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x33000000000009",
+        "value_dec": 14355223812243465
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x2100010000063b",
+        "value_dec": 9288678526420539
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x21000000000009",
+        "value_dec": 9288674231451657
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x12000100000555",
+        "value_dec": 5066553875760469
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x12000000000009",
+        "value_dec": 5066549580791817
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x190001000005c1",
+        "value_dec": 7036878712735169
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x19000000000009",
+        "value_dec": 7036874417766409
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x1c0001000005ef",
+        "value_dec": 7881303642867183
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x1c000000000009",
+        "value_dec": 7881299347898377
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x1a0001000005d0",
+        "value_dec": 7318353689445840
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x1a000000000009",
+        "value_dec": 7318349394477065
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x1b0001000005e0",
+        "value_dec": 7599828666156512
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x1b000000000009",
+        "value_dec": 7599824371187721
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x80001000004e0",
+        "value_dec": 2251804108653792
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x8000000000009",
+        "value_dec": 2251799813685257
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x2d00010000070b",
+        "value_dec": 12666378246948619
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x2d000000000009",
+        "value_dec": 12666373951979529
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x60001000004c6",
+        "value_dec": 1688854155232454
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x6000000000009",
+        "value_dec": 1688849860263945
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x70001000004d3",
+        "value_dec": 1970329131943123
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x7000000000009",
+        "value_dec": 1970324836974601
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x360001000007b6",
+        "value_dec": 15199653037344694
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x36000000000009",
+        "value_dec": 15199648742375433
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x32000100000768",
+        "value_dec": 14073753130501992
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x32000000000009",
+        "value_dec": 14073748835532809
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x1600010000059a",
+        "value_dec": 6192453782603162
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x16000000000009",
+        "value_dec": 6192449487634441
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x2500010000067e",
+        "value_dec": 10414578433263230
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x25000000000009",
+        "value_dec": 10414574138294281
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x290001000006bb",
+        "value_dec": 11540478340105915
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x29000000000009",
+        "value_dec": 11540474045136905
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x13000100000565",
+        "value_dec": 5348028852471141
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x13000000000009",
+        "value_dec": 5348024557502473
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x380001000007ce",
+        "value_dec": 15762602990766030
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x38000000000009",
+        "value_dec": 15762598695796745
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0xf000100000533",
+        "value_dec": 4222128945628467
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0xf000000000009",
+        "value_dec": 4222124650659849
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0xb000100000503",
+        "value_dec": 3096229038785795
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0xb000000000009",
+        "value_dec": 3096224743817225
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x280001000006a7",
+        "value_dec": 11259003363395239
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x28000000000009",
+        "value_dec": 11258999068426249
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0xe000100000529",
+        "value_dec": 3940653968917801
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0xe000000000009",
+        "value_dec": 3940649673949193
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x100000471",
+        "value_dec": 4294968433
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x9",
+        "value_dec": 9
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x90001000004ea",
+        "value_dec": 2533279085364458
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x9000000000009",
+        "value_dec": 2533274790395913
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x3000010000073c",
+        "value_dec": 13510803177080636
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x30000000000009",
+        "value_dec": 13510798882111497
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x3a0001000007e1",
+        "value_dec": 16325552944187361
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x3a000000000009",
+        "value_dec": 16325548649218057
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0xa00010000082a",
+        "value_dec": 2814754062075946
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0xa000000000009",
+        "value_dec": 2814749767106569
+      },
+      {
+        "tag": "0x61000015",
+        "name": "DT_SCE_IMPORT_LIB",
+        "value": "0x390001000004f9",
+        "value_dec": 16044077967475961
+      },
+      {
+        "tag": "0x61000019",
+        "name": "DT_SCE_IMPORT_LIB_ATTR",
+        "value": "0x39000000000009",
+        "value_dec": 16044073672507401
+      },
+      {
+        "tag": "0x61000007",
+        "name": "DT_SCE_FINGERPRINT",
+        "value": "0x0",
+        "value_dec": 0
+      },
+      {
+        "tag": "0x61000009",
+        "name": "DT_SCE_FILENAME",
+        "value": "0x836",
+        "value_dec": 2102
+      },
+      {
+        "tag": "0x6100000d",
+        "name": "DT_SCE_MODULE_INFO",
+        "value": "0x1010000086c",
+        "value_dec": 1103806597228
+      },
+      {
+        "tag": "0x61000011",
+        "name": "DT_SCE_MODULE_ATTR",
+        "value": "0x0",
+        "value_dec": 0
+      },
+      {
+        "tag": "0x0",
+        "name": "UNKNOWN",
+        "value": "0x0",
+        "value_dec": 0
+      }
+    ]
+  },
+  "sce": {
+    "dynlibdata_file_offset": "0x64aa180",
+    "strtab_offset_in_dynlibdata": "0x18",
+    "strsz": 15148,
+    "counts": {
+      "needed_modules": 57,
+      "import_libs": 59,
+      "export_libs": 0,
+      "dynsym_count_estimate": 813,
+      "jmprel_count_estimate": 790,
+      "rela_count_estimate": 525379
+    },
+    "needed_modules": [
+      {
+        "raw": "0x1010100000471",
+        "module_id": 1,
+        "name_offset": 1137,
+        "name": "libSceUserService"
+      },
+      {
+        "raw": "0x2010100000483",
+        "module_id": 2,
+        "name_offset": 1155,
+        "name": "libSceNet"
+      },
+      {
+        "raw": "0x301010000048d",
+        "module_id": 3,
+        "name_offset": 1165,
+        "name": "libSceNetCtl"
+      },
+      {
+        "raw": "0x401010000049a",
+        "module_id": 4,
+        "name_offset": 1178,
+        "name": "libSceGnmDriver"
+      },
+      {
+        "raw": "0x50101000004aa",
+        "module_id": 5,
+        "name_offset": 1194,
+        "name": "libSceJpegDec"
+      },
+      {
+        "raw": "0x60101000004b8",
+        "module_id": 6,
+        "name_offset": 1208,
+        "name": "libSceJpegEnc"
+      },
+      {
+        "raw": "0x70101000004c6",
+        "module_id": 7,
+        "name_offset": 1222,
+        "name": "libScePngDec"
+      },
+      {
+        "raw": "0x80101000004d3",
+        "module_id": 8,
+        "name_offset": 1235,
+        "name": "libScePngEnc"
+      },
+      {
+        "raw": "0x90101000004e0",
+        "module_id": 9,
+        "name_offset": 1248,
+        "name": "libScePad"
+      },
+      {
+        "raw": "0xa0000000004ea",
+        "module_id": 10,
+        "name_offset": 1258,
+        "name": "libSceVideoOut"
+      },
+      {
+        "raw": "0xb0101000004f9",
+        "module_id": 11,
+        "name_offset": 1273,
+        "name": "libkernel"
+      },
+      {
+        "raw": "0xc010100000503",
+        "module_id": 12,
+        "name_offset": 1283,
+        "name": "libSceSysmodule"
+      },
+      {
+        "raw": "0xd010100000513",
+        "module_id": 13,
+        "name_offset": 1299,
+        "name": "libSceFios2"
+      },
+      {
+        "raw": "0xe01010000051f",
+        "module_id": 14,
+        "name_offset": 1311,
+        "name": "libSceAjm"
+      },
+      {
+        "raw": "0xf010100000529",
+        "module_id": 15,
+        "name_offset": 1321,
+        "name": "libSceUlt"
+      },
+      {
+        "raw": "0x10010100000533",
+        "module_id": 16,
+        "name_offset": 1331,
+        "name": "libSceSsl"
+      },
+      {
+        "raw": "0x1101010000053d",
+        "module_id": 17,
+        "name_offset": 1341,
+        "name": "libSceHttp"
+      },
+      {
+        "raw": "0x12010100000548",
+        "module_id": 18,
+        "name_offset": 1352,
+        "name": "libSceNpAuth"
+      },
+      {
+        "raw": "0x13000000000555",
+        "module_id": 19,
+        "name_offset": 1365,
+        "name": "libSceNpToolkit"
+      },
+      {
+        "raw": "0x14010100000565",
+        "module_id": 20,
+        "name_offset": 1381,
+        "name": "libSceShareUtility"
+      },
+      {
+        "raw": "0x15010100000578",
+        "module_id": 21,
+        "name_offset": 1400,
+        "name": "libSceNpManager"
+      },
+      {
+        "raw": "0x16000000000588",
+        "module_id": 22,
+        "name_offset": 1416,
+        "name": "libSceNpMatching2"
+      },
+      {
+        "raw": "0x1701010000059a",
+        "module_id": 23,
+        "name_offset": 1434,
+        "name": "libSceRtc"
+      },
+      {
+        "raw": "0x180101000005a4",
+        "module_id": 24,
+        "name_offset": 1444,
+        "name": "libSceNpCommon"
+      },
+      {
+        "raw": "0x190101000005b3",
+        "module_id": 25,
+        "name_offset": 1459,
+        "name": "libSceNpScore"
+      },
+      {
+        "raw": "0x1a0101000005c1",
+        "module_id": 26,
+        "name_offset": 1473,
+        "name": "libSceNpTrophy"
+      },
+      {
+        "raw": "0x1b0101000005d0",
+        "module_id": 27,
+        "name_offset": 1488,
+        "name": "libSceNpUtility"
+      },
+      {
+        "raw": "0x1c0101000005e0",
+        "module_id": 28,
+        "name_offset": 1504,
+        "name": "libSceNpWebApi"
+      },
+      {
+        "raw": "0x1d0101000005ef",
+        "module_id": 29,
+        "name_offset": 1519,
+        "name": "libSceNpTus"
+      },
+      {
+        "raw": "0x1e0101000005fb",
+        "module_id": 30,
+        "name_offset": 1531,
+        "name": "libSceNpCommerce"
+      },
+      {
+        "raw": "0x1f01010000060c",
+        "module_id": 31,
+        "name_offset": 1548,
+        "name": "libSceInvitationDialog"
+      },
+      {
+        "raw": "0x20010100000623",
+        "module_id": 32,
+        "name_offset": 1571,
+        "name": "libGameCustomDataDialog"
+      },
+      {
+        "raw": "0x2101010000063b",
+        "module_id": 33,
+        "name_offset": 1595,
+        "name": "libSceNpSnsFacebookDialog"
+      },
+      {
+        "raw": "0x22010100000655",
+        "module_id": 34,
+        "name_offset": 1621,
+        "name": "libSceFiber"
+      },
+      {
+        "raw": "0x23010100000661",
+        "module_id": 35,
+        "name_offset": 1633,
+        "name": "libSceAudioIn"
+      },
+      {
+        "raw": "0x2401010000066f",
+        "module_id": 36,
+        "name_offset": 1647,
+        "name": "libSceAudioOut"
+      },
+      {
+        "raw": "0x2501010000067e",
+        "module_id": 37,
+        "name_offset": 1662,
+        "name": "libSceSaveData"
+      },
+      {
+        "raw": "0x2601010000068d",
+        "module_id": 38,
+        "name_offset": 1677,
+        "name": "libSceIme"
+      },
+      {
+        "raw": "0x27010100000697",
+        "module_id": 39,
+        "name_offset": 1687,
+        "name": "libSceImeDialog"
+      },
+      {
+        "raw": "0x280101000006a7",
+        "module_id": 40,
+        "name_offset": 1703,
+        "name": "libSceSystemService"
+      },
+      {
+        "raw": "0x290101000006bb",
+        "module_id": 41,
+        "name_offset": 1723,
+        "name": "libSceSaveDataDialog"
+      },
+      {
+        "raw": "0x2a0101000006d0",
+        "module_id": 42,
+        "name_offset": 1744,
+        "name": "libSceMsgDialog"
+      },
+      {
+        "raw": "0x2b0101000006e0",
+        "module_id": 43,
+        "name_offset": 1760,
+        "name": "libSceNpFriendListDialog"
+      },
+      {
+        "raw": "0x2c0101000006f9",
+        "module_id": 44,
+        "name_offset": 1785,
+        "name": "libSceErrorDialog"
+      },
+      {
+        "raw": "0x2d01000000070b",
+        "module_id": 45,
+        "name_offset": 1803,
+        "name": "libScePlayGo"
+      },
+      {
+        "raw": "0x2e010100000718",
+        "module_id": 46,
+        "name_offset": 1816,
+        "name": "libSceNpParty"
+      },
+      {
+        "raw": "0x2f010100000726",
+        "module_id": 47,
+        "name_offset": 1830,
+        "name": "libSceNpProfileDialog"
+      },
+      {
+        "raw": "0x3001010000073c",
+        "module_id": 48,
+        "name_offset": 1852,
+        "name": "libSceWebBrowserDialog"
+      },
+      {
+        "raw": "0x31010100000753",
+        "module_id": 49,
+        "name_offset": 1875,
+        "name": "libSceAppContentUtil"
+      },
+      {
+        "raw": "0x32000000000768",
+        "module_id": 50,
+        "name_offset": 1896,
+        "name": "libSceRemoteplay"
+      },
+      {
+        "raw": "0x33010100000779",
+        "module_id": 51,
+        "name_offset": 1913,
+        "name": "libSceNpSignaling"
+      },
+      {
+        "raw": "0x3401010000078b",
+        "module_id": 52,
+        "name_offset": 1931,
+        "name": "libSceGameLiveStreaming"
+      },
+      {
+        "raw": "0x350101000007a3",
+        "module_id": 53,
+        "name_offset": 1955,
+        "name": "libSceCommonDialog"
+      },
+      {
+        "raw": "0x360101000007b6",
+        "module_id": 54,
+        "name_offset": 1974,
+        "name": "libSceRandom"
+      },
+      {
+        "raw": "0x370101000007c3",
+        "module_id": 55,
+        "name_offset": 1987,
+        "name": "libSceJson"
+      },
+      {
+        "raw": "0x380101000007ce",
+        "module_id": 56,
+        "name_offset": 1998,
+        "name": "libSceSigninDialog"
+      },
+      {
+        "raw": "0x390101000007e1",
+        "module_id": 57,
+        "name_offset": 2017,
+        "name": "libc"
+      }
+    ],
+    "import_libs": [
+      {
+        "raw": "0x1f0001000007e6",
+        "module_id": 31,
+        "version": 1,
+        "name_offset": 2022,
+        "name": "libSceGameCustomDataDialog"
+      },
+      {
+        "raw": "0xd00010000051f",
+        "module_id": 13,
+        "version": 1,
+        "name_offset": 1311,
+        "name": "libSceAjm"
+      },
+      {
+        "raw": "0x31000100000801",
+        "module_id": 49,
+        "version": 1,
+        "name_offset": 2049,
+        "name": "libSceAppContent"
+      },
+      {
+        "raw": "0x23000100000661",
+        "module_id": 35,
+        "version": 1,
+        "name_offset": 1633,
+        "name": "libSceAudioIn"
+      },
+      {
+        "raw": "0x2400010000066f",
+        "module_id": 36,
+        "version": 1,
+        "name_offset": 1647,
+        "name": "libSceAudioOut"
+      },
+      {
+        "raw": "0x350001000007a3",
+        "module_id": 53,
+        "version": 1,
+        "name_offset": 1955,
+        "name": "libSceCommonDialog"
+      },
+      {
+        "raw": "0x2c0001000006f9",
+        "module_id": 44,
+        "version": 1,
+        "name_offset": 1785,
+        "name": "libSceErrorDialog"
+      },
+      {
+        "raw": "0x22000100000655",
+        "module_id": 34,
+        "version": 1,
+        "name_offset": 1621,
+        "name": "libSceFiber"
+      },
+      {
+        "raw": "0xc000100000513",
+        "module_id": 12,
+        "version": 1,
+        "name_offset": 1299,
+        "name": "libSceFios2"
+      },
+      {
+        "raw": "0x3400010000078b",
+        "module_id": 52,
+        "version": 1,
+        "name_offset": 1931,
+        "name": "libSceGameLiveStreaming"
+      },
+      {
+        "raw": "0x300010000049a",
+        "module_id": 3,
+        "version": 1,
+        "name_offset": 1178,
+        "name": "libSceGnmDriver"
+      },
+      {
+        "raw": "0x1000010000053d",
+        "module_id": 16,
+        "version": 1,
+        "name_offset": 1341,
+        "name": "libSceHttp"
+      },
+      {
+        "raw": "0x2600010000068d",
+        "module_id": 38,
+        "version": 1,
+        "name_offset": 1677,
+        "name": "libSceIme"
+      },
+      {
+        "raw": "0x27000100000697",
+        "module_id": 39,
+        "version": 1,
+        "name_offset": 1687,
+        "name": "libSceImeDialog"
+      },
+      {
+        "raw": "0x1e00010000060c",
+        "module_id": 30,
+        "version": 1,
+        "name_offset": 1548,
+        "name": "libSceInvitationDialog"
+      },
+      {
+        "raw": "0x40001000004aa",
+        "module_id": 4,
+        "version": 1,
+        "name_offset": 1194,
+        "name": "libSceJpegDec"
+      },
+      {
+        "raw": "0x50001000004b8",
+        "module_id": 5,
+        "version": 1,
+        "name_offset": 1208,
+        "name": "libSceJpegEnc"
+      },
+      {
+        "raw": "0x37000100000812",
+        "module_id": 55,
+        "version": 1,
+        "name_offset": 2066,
+        "name": "libSceJson2"
+      },
+      {
+        "raw": "0x2a0001000006d0",
+        "module_id": 42,
+        "version": 1,
+        "name_offset": 1744,
+        "name": "libSceMsgDialog"
+      },
+      {
+        "raw": "0x1000100000483",
+        "module_id": 1,
+        "version": 1,
+        "name_offset": 1155,
+        "name": "libSceNet"
+      },
+      {
+        "raw": "0x200010000048d",
+        "module_id": 2,
+        "version": 1,
+        "name_offset": 1165,
+        "name": "libSceNetCtl"
+      },
+      {
+        "raw": "0x11000100000548",
+        "module_id": 17,
+        "version": 1,
+        "name_offset": 1352,
+        "name": "libSceNpAuth"
+      },
+      {
+        "raw": "0x1d0001000005fb",
+        "module_id": 29,
+        "version": 1,
+        "name_offset": 1531,
+        "name": "libSceNpCommerce"
+      },
+      {
+        "raw": "0x170001000005a4",
+        "module_id": 23,
+        "version": 1,
+        "name_offset": 1444,
+        "name": "libSceNpCommon"
+      },
+      {
+        "raw": "0x2b0001000006e0",
+        "module_id": 43,
+        "version": 1,
+        "name_offset": 1760,
+        "name": "libSceNpFriendListDialog"
+      },
+      {
+        "raw": "0x14000100000578",
+        "module_id": 20,
+        "version": 1,
+        "name_offset": 1400,
+        "name": "libSceNpManager"
+      },
+      {
+        "raw": "0x2000010000081e",
+        "module_id": 32,
+        "version": 1,
+        "name_offset": 2078,
+        "name": "libSceNpSns"
+      },
+      {
+        "raw": "0x15000100000588",
+        "module_id": 21,
+        "version": 1,
+        "name_offset": 1416,
+        "name": "libSceNpMatching2"
+      },
+      {
+        "raw": "0x2e000100000718",
+        "module_id": 46,
+        "version": 1,
+        "name_offset": 1816,
+        "name": "libSceNpParty"
+      },
+      {
+        "raw": "0x2f000100000726",
+        "module_id": 47,
+        "version": 1,
+        "name_offset": 1830,
+        "name": "libSceNpProfileDialog"
+      },
+      {
+        "raw": "0x180001000005b3",
+        "module_id": 24,
+        "version": 1,
+        "name_offset": 1459,
+        "name": "libSceNpScore"
+      },
+      {
+        "raw": "0x33000100000779",
+        "module_id": 51,
+        "version": 1,
+        "name_offset": 1913,
+        "name": "libSceNpSignaling"
+      },
+      {
+        "raw": "0x2100010000063b",
+        "module_id": 33,
+        "version": 1,
+        "name_offset": 1595,
+        "name": "libSceNpSnsFacebookDialog"
+      },
+      {
+        "raw": "0x12000100000555",
+        "module_id": 18,
+        "version": 1,
+        "name_offset": 1365,
+        "name": "libSceNpToolkit"
+      },
+      {
+        "raw": "0x190001000005c1",
+        "module_id": 25,
+        "version": 1,
+        "name_offset": 1473,
+        "name": "libSceNpTrophy"
+      },
+      {
+        "raw": "0x1c0001000005ef",
+        "module_id": 28,
+        "version": 1,
+        "name_offset": 1519,
+        "name": "libSceNpTus"
+      },
+      {
+        "raw": "0x1a0001000005d0",
+        "module_id": 26,
+        "version": 1,
+        "name_offset": 1488,
+        "name": "libSceNpUtility"
+      },
+      {
+        "raw": "0x1b0001000005e0",
+        "module_id": 27,
+        "version": 1,
+        "name_offset": 1504,
+        "name": "libSceNpWebApi"
+      },
+      {
+        "raw": "0x80001000004e0",
+        "module_id": 8,
+        "version": 1,
+        "name_offset": 1248,
+        "name": "libScePad"
+      },
+      {
+        "raw": "0x2d00010000070b",
+        "module_id": 45,
+        "version": 1,
+        "name_offset": 1803,
+        "name": "libScePlayGo"
+      },
+      {
+        "raw": "0x60001000004c6",
+        "module_id": 6,
+        "version": 1,
+        "name_offset": 1222,
+        "name": "libScePngDec"
+      },
+      {
+        "raw": "0x70001000004d3",
+        "module_id": 7,
+        "version": 1,
+        "name_offset": 1235,
+        "name": "libScePngEnc"
+      },
+      {
+        "raw": "0x360001000007b6",
+        "module_id": 54,
+        "version": 1,
+        "name_offset": 1974,
+        "name": "libSceRandom"
+      },
+      {
+        "raw": "0x32000100000768",
+        "module_id": 50,
+        "version": 1,
+        "name_offset": 1896,
+        "name": "libSceRemoteplay"
+      },
+      {
+        "raw": "0x1600010000059a",
+        "module_id": 22,
+        "version": 1,
+        "name_offset": 1434,
+        "name": "libSceRtc"
+      },
+      {
+        "raw": "0x2500010000067e",
+        "module_id": 37,
+        "version": 1,
+        "name_offset": 1662,
+        "name": "libSceSaveData"
+      },
+      {
+        "raw": "0x290001000006bb",
+        "module_id": 41,
+        "version": 1,
+        "name_offset": 1723,
+        "name": "libSceSaveDataDialog"
+      },
+      {
+        "raw": "0x13000100000565",
+        "module_id": 19,
+        "version": 1,
+        "name_offset": 1381,
+        "name": "libSceShareUtility"
+      },
+      {
+        "raw": "0x380001000007ce",
+        "module_id": 56,
+        "version": 1,
+        "name_offset": 1998,
+        "name": "libSceSigninDialog"
+      },
+      {
+        "raw": "0xf000100000533",
+        "module_id": 15,
+        "version": 1,
+        "name_offset": 1331,
+        "name": "libSceSsl"
+      },
+      {
+        "raw": "0xb000100000503",
+        "module_id": 11,
+        "version": 1,
+        "name_offset": 1283,
+        "name": "libSceSysmodule"
+      },
+      {
+        "raw": "0x280001000006a7",
+        "module_id": 40,
+        "version": 1,
+        "name_offset": 1703,
+        "name": "libSceSystemService"
+      },
+      {
+        "raw": "0xe000100000529",
+        "module_id": 14,
+        "version": 1,
+        "name_offset": 1321,
+        "name": "libSceUlt"
+      },
+      {
+        "raw": "0x100000471",
+        "module_id": 0,
+        "version": 1,
+        "name_offset": 1137,
+        "name": "libSceUserService"
+      },
+      {
+        "raw": "0x90001000004ea",
+        "module_id": 9,
+        "version": 1,
+        "name_offset": 1258,
+        "name": "libSceVideoOut"
+      },
+      {
+        "raw": "0x3000010000073c",
+        "module_id": 48,
+        "version": 1,
+        "name_offset": 1852,
+        "name": "libSceWebBrowserDialog"
+      },
+      {
+        "raw": "0x3a0001000007e1",
+        "module_id": 58,
+        "version": 1,
+        "name_offset": 2017,
+        "name": "libc"
+      },
+      {
+        "raw": "0xa00010000082a",
+        "module_id": 10,
+        "version": 1,
+        "name_offset": 2090,
+        "name": "libScePosix"
+      },
+      {
+        "raw": "0x390001000004f9",
+        "module_id": 57,
+        "version": 1,
+        "name_offset": 1273,
+        "name": "libkernel"
+      }
+    ],
+    "export_libs": []
+  },
+  "sce_dynlibdata": {
+    "module_file_names": [
+      "libSceUserService.prx",
+      "libSceNet.prx",
+      "libSceNetCtl.prx",
+      "libSceGnmDriver.prx",
+      "libSceJpegDec.prx",
+      "libSceJpegEnc.prx",
+      "libScePngDec.prx",
+      "libScePngEnc.prx",
+      "libScePad.prx",
+      "libSceVideoOut.prx",
+      "libkernel.prx",
+      "libSceSysmodule.prx",
+      "libSceFios2.prx",
+      "libSceAjm.prx",
+      "libSceUlt.prx",
+      "libSceSsl.prx",
+      "libSceHttp.prx",
+      "libSceNpAuth.prx",
+      "libSceNpToolkit.prx",
+      "libSceShareUtility.prx",
+      "libSceNpManager.prx",
+      "libSceNpMatching2.prx",
+      "libSceRtc.prx",
+      "libSceNpCommon.prx",
+      "libSceNpScoreRanking.prx",
+      "libSceNpTrophy.prx",
+      "libSceNpUtility.prx",
+      "libSceNpWebApi.prx",
+      "libSceNpTus.prx",
+      "libSceNpCommerce.prx",
+      "libSceInvitationDialog.prx",
+      "libSceGameCustomDataDialog.prx",
+      "libSceNpSns.prx",
+      "libSceNpSnsFacebookDialog.prx",
+      "libSceFiber.prx",
+      "libSceAudioIn.prx",
+      "libSceAudioOut.prx",
+      "libSceSaveData.prx",
+      "libSceIme.prx",
+      "libSceImeDialog.prx",
+      "libSceSystemService.prx",
+      "libSceSaveDataDialog.prx",
+      "libSceMsgDialog.prx",
+      "libSceNpFriendListDialog.prx",
+      "libSceErrorDialog.prx",
+      "libScePlayGo.prx",
+      "libSceNpParty.prx",
+      "libSceNpProfileDialog.prx",
+      "libSceWebBrowserDialog.prx",
+      "libSceAppContent.prx",
+      "libSceRemoteplay.prx",
+      "libSceNpSignaling.prx",
+      "libSceGameLiveStreaming.prx",
+      "libSceCommonDialog.prx",
+      "libSceRandom.prx",
+      "libSceJson2.prx",
+      "libSceSigninDialog.prx",
+      "libc.prx"
+    ],
+    "library_names": [
+      "libSceUserService",
+      "libSceNet",
+      "libSceNetCtl",
+      "libSceGnmDriver",
+      "libSceJpegDec",
+      "libSceJpegEnc",
+      "libScePngDec",
+      "libScePngEnc",
+      "libScePad",
+      "libSceVideoOut",
+      "libkernel",
+      "libSceSysmodule",
+      "libSceFios2",
+      "libSceAjm",
+      "libSceUlt",
+      "libSceSsl",
+      "libSceHttp",
+      "libSceNpAuth",
+      "libSceNpToolkit",
+      "libSceShareUtility",
+      "libSceNpManager",
+      "libSceNpMatching2",
+      "libSceRtc",
+      "libSceNpCommon",
+      "libSceNpScore",
+      "libSceNpTrophy",
+      "libSceNpUtility",
+      "libSceNpWebApi",
+      "libSceNpTus",
+      "libSceNpCommerce",
+      "libSceInvitationDialog",
+      "libGameCustomDataDialog",
+      "libSceNpSnsFacebookDialog",
+      "libSceFiber",
+      "libSceAudioIn",
+      "libSceAudioOut",
+      "libSceSaveData",
+      "libSceIme",
+      "libSceImeDialog",
+      "libSceSystemService",
+      "libSceSaveDataDialog",
+      "libSceMsgDialog",
+      "libSceNpFriendListDialog",
+      "libSceErrorDialog",
+      "libScePlayGo",
+      "libSceNpParty",
+      "libSceNpProfileDialog",
+      "libSceWebBrowserDialog",
+      "libSceAppContentUtil",
+      "libSceRemoteplay",
+      "libSceNpSignaling",
+      "libSceGameLiveStreaming",
+      "libSceCommonDialog",
+      "libSceRandom",
+      "libSceJson",
+      "libSceSigninDialog",
+      "libc",
+      "libSceGameCustomDataDialog",
+      "libSceAppContent",
+      "libSceJson2",
+      "libSceNpSns",
+      "libScePosix"
+    ],
+    "strings_count": 933,
+    "strings_preview": [
+      {
+        "offset": 25,
+        "value": "libSceUserService.prx"
+      },
+      {
+        "offset": 47,
+        "value": "libSceNet.prx"
+      },
+      {
+        "offset": 61,
+        "value": "libSceNetCtl.prx"
+      },
+      {
+        "offset": 78,
+        "value": "libSceGnmDriver.prx"
+      },
+      {
+        "offset": 98,
+        "value": "libSceJpegDec.prx"
+      },
+      {
+        "offset": 116,
+        "value": "libSceJpegEnc.prx"
+      },
+      {
+        "offset": 134,
+        "value": "libScePngDec.prx"
+      },
+      {
+        "offset": 151,
+        "value": "libScePngEnc.prx"
+      },
+      {
+        "offset": 168,
+        "value": "libScePad.prx"
+      },
+      {
+        "offset": 182,
+        "value": "libSceVideoOut.prx"
+      },
+      {
+        "offset": 201,
+        "value": "libkernel.prx"
+      },
+      {
+        "offset": 215,
+        "value": "libSceSysmodule.prx"
+      },
+      {
+        "offset": 235,
+        "value": "libSceFios2.prx"
+      },
+      {
+        "offset": 251,
+        "value": "libSceAjm.prx"
+      },
+      {
+        "offset": 265,
+        "value": "libSceUlt.prx"
+      },
+      {
+        "offset": 279,
+        "value": "libSceSsl.prx"
+      },
+      {
+        "offset": 293,
+        "value": "libSceHttp.prx"
+      },
+      {
+        "offset": 308,
+        "value": "libSceNpAuth.prx"
+      },
+      {
+        "offset": 325,
+        "value": "libSceNpToolkit.prx"
+      },
+      {
+        "offset": 345,
+        "value": "libSceShareUtility.prx"
+      },
+      {
+        "offset": 368,
+        "value": "libSceNpManager.prx"
+      },
+      {
+        "offset": 388,
+        "value": "libSceNpMatching2.prx"
+      },
+      {
+        "offset": 410,
+        "value": "libSceRtc.prx"
+      },
+      {
+        "offset": 424,
+        "value": "libSceNpCommon.prx"
+      },
+      {
+        "offset": 443,
+        "value": "libSceNpScoreRanking.prx"
+      },
+      {
+        "offset": 468,
+        "value": "libSceNpTrophy.prx"
+      },
+      {
+        "offset": 487,
+        "value": "libSceNpUtility.prx"
+      },
+      {
+        "offset": 507,
+        "value": "libSceNpWebApi.prx"
+      },
+      {
+        "offset": 526,
+        "value": "libSceNpTus.prx"
+      },
+      {
+        "offset": 542,
+        "value": "libSceNpCommerce.prx"
+      },
+      {
+        "offset": 563,
+        "value": "libSceInvitationDialog.prx"
+      },
+      {
+        "offset": 590,
+        "value": "libSceGameCustomDataDialog.prx"
+      },
+      {
+        "offset": 621,
+        "value": "libSceNpSns.prx"
+      },
+      {
+        "offset": 637,
+        "value": "libSceNpSnsFacebookDialog.prx"
+      },
+      {
+        "offset": 667,
+        "value": "libSceFiber.prx"
+      },
+      {
+        "offset": 683,
+        "value": "libSceAudioIn.prx"
+      },
+      {
+        "offset": 701,
+        "value": "libSceAudioOut.prx"
+      },
+      {
+        "offset": 720,
+        "value": "libSceSaveData.prx"
+      },
+      {
+        "offset": 739,
+        "value": "libSceIme.prx"
+      },
+      {
+        "offset": 753,
+        "value": "libSceImeDialog.prx"
+      },
+      {
+        "offset": 773,
+        "value": "libSceSystemService.prx"
+      },
+      {
+        "offset": 797,
+        "value": "libSceSaveDataDialog.prx"
+      },
+      {
+        "offset": 822,
+        "value": "libSceMsgDialog.prx"
+      },
+      {
+        "offset": 842,
+        "value": "libSceNpFriendListDialog.prx"
+      },
+      {
+        "offset": 871,
+        "value": "libSceErrorDialog.prx"
+      },
+      {
+        "offset": 893,
+        "value": "libScePlayGo.prx"
+      },
+      {
+        "offset": 910,
+        "value": "libSceNpParty.prx"
+      },
+      {
+        "offset": 928,
+        "value": "libSceNpProfileDialog.prx"
+      },
+      {
+        "offset": 954,
+        "value": "libSceWebBrowserDialog.prx"
+      },
+      {
+        "offset": 981,
+        "value": "libSceAppContent.prx"
+      },
+      {
+        "offset": 1002,
+        "value": "libSceRemoteplay.prx"
+      },
+      {
+        "offset": 1023,
+        "value": "libSceNpSignaling.prx"
+      },
+      {
+        "offset": 1045,
+        "value": "libSceGameLiveStreaming.prx"
+      },
+      {
+        "offset": 1073,
+        "value": "libSceCommonDialog.prx"
+      },
+      {
+        "offset": 1096,
+        "value": "libSceRandom.prx"
+      },
+      {
+        "offset": 1113,
+        "value": "libSceJson2.prx"
+      },
+      {
+        "offset": 1129,
+        "value": "libSceSigninDialog.prx"
+      },
+      {
+        "offset": 1152,
+        "value": "libc.prx"
+      },
+      {
+        "offset": 1161,
+        "value": "libSceUserService"
+      },
+      {
+        "offset": 1179,
+        "value": "libSceNet"
+      },
+      {
+        "offset": 1189,
+        "value": "libSceNetCtl"
+      },
+      {
+        "offset": 1202,
+        "value": "libSceGnmDriver"
+      },
+      {
+        "offset": 1218,
+        "value": "libSceJpegDec"
+      },
+      {
+        "offset": 1232,
+        "value": "libSceJpegEnc"
+      },
+      {
+        "offset": 1246,
+        "value": "libScePngDec"
+      },
+      {
+        "offset": 1259,
+        "value": "libScePngEnc"
+      },
+      {
+        "offset": 1272,
+        "value": "libScePad"
+      },
+      {
+        "offset": 1282,
+        "value": "libSceVideoOut"
+      },
+      {
+        "offset": 1297,
+        "value": "libkernel"
+      },
+      {
+        "offset": 1307,
+        "value": "libSceSysmodule"
+      },
+      {
+        "offset": 1323,
+        "value": "libSceFios2"
+      },
+      {
+        "offset": 1335,
+        "value": "libSceAjm"
+      },
+      {
+        "offset": 1345,
+        "value": "libSceUlt"
+      },
+      {
+        "offset": 1355,
+        "value": "libSceSsl"
+      },
+      {
+        "offset": 1365,
+        "value": "libSceHttp"
+      },
+      {
+        "offset": 1376,
+        "value": "libSceNpAuth"
+      },
+      {
+        "offset": 1389,
+        "value": "libSceNpToolkit"
+      },
+      {
+        "offset": 1405,
+        "value": "libSceShareUtility"
+      },
+      {
+        "offset": 1424,
+        "value": "libSceNpManager"
+      },
+      {
+        "offset": 1440,
+        "value": "libSceNpMatching2"
+      },
+      {
+        "offset": 1458,
+        "value": "libSceRtc"
+      },
+      {
+        "offset": 1468,
+        "value": "libSceNpCommon"
+      },
+      {
+        "offset": 1483,
+        "value": "libSceNpScore"
+      },
+      {
+        "offset": 1497,
+        "value": "libSceNpTrophy"
+      },
+      {
+        "offset": 1512,
+        "value": "libSceNpUtility"
+      },
+      {
+        "offset": 1528,
+        "value": "libSceNpWebApi"
+      },
+      {
+        "offset": 1543,
+        "value": "libSceNpTus"
+      },
+      {
+        "offset": 1555,
+        "value": "libSceNpCommerce"
+      },
+      {
+        "offset": 1572,
+        "value": "libSceInvitationDialog"
+      },
+      {
+        "offset": 1595,
+        "value": "libGameCustomDataDialog"
+      },
+      {
+        "offset": 1619,
+        "value": "libSceNpSnsFacebookDialog"
+      },
+      {
+        "offset": 1645,
+        "value": "libSceFiber"
+      },
+      {
+        "offset": 1657,
+        "value": "libSceAudioIn"
+      },
+      {
+        "offset": 1671,
+        "value": "libSceAudioOut"
+      },
+      {
+        "offset": 1686,
+        "value": "libSceSaveData"
+      },
+      {
+        "offset": 1701,
+        "value": "libSceIme"
+      },
+      {
+        "offset": 1711,
+        "value": "libSceImeDialog"
+      },
+      {
+        "offset": 1727,
+        "value": "libSceSystemService"
+      },
+      {
+        "offset": 1747,
+        "value": "libSceSaveDataDialog"
+      },
+      {
+        "offset": 1768,
+        "value": "libSceMsgDialog"
+      },
+      {
+        "offset": 1784,
+        "value": "libSceNpFriendListDialog"
+      },
+      {
+        "offset": 1809,
+        "value": "libSceErrorDialog"
+      },
+      {
+        "offset": 1827,
+        "value": "libScePlayGo"
+      },
+      {
+        "offset": 1840,
+        "value": "libSceNpParty"
+      },
+      {
+        "offset": 1854,
+        "value": "libSceNpProfileDialog"
+      },
+      {
+        "offset": 1876,
+        "value": "libSceWebBrowserDialog"
+      },
+      {
+        "offset": 1899,
+        "value": "libSceAppContentUtil"
+      },
+      {
+        "offset": 1920,
+        "value": "libSceRemoteplay"
+      },
+      {
+        "offset": 1937,
+        "value": "libSceNpSignaling"
+      },
+      {
+        "offset": 1955,
+        "value": "libSceGameLiveStreaming"
+      },
+      {
+        "offset": 1979,
+        "value": "libSceCommonDialog"
+      },
+      {
+        "offset": 1998,
+        "value": "libSceRandom"
+      },
+      {
+        "offset": 2011,
+        "value": "libSceJson"
+      },
+      {
+        "offset": 2022,
+        "value": "libSceSigninDialog"
+      },
+      {
+        "offset": 2041,
+        "value": "libc"
+      },
+      {
+        "offset": 2046,
+        "value": "libSceGameCustomDataDialog"
+      },
+      {
+        "offset": 2073,
+        "value": "libSceAppContent"
+      },
+      {
+        "offset": 2090,
+        "value": "libSceJson2"
+      },
+      {
+        "offset": 2102,
+        "value": "libSceNpSns"
+      },
+      {
+        "offset": 2114,
+        "value": "libScePosix"
+      },
+      {
+        "offset": 2126,
+        "value": "D:/p4/wd2-temp/game-sub/bin/orbis/WatchDogs_Orbis.elf"
+      },
+      {
+        "offset": 2180,
+        "value": "WatchDogs_Orbis"
+      },
+      {
+        "offset": 2196,
+        "value": "dmDybN--Fn8#N#O"
+      },
+      {
+        "offset": 2212,
+        "value": "7jdAXK+2fMo#N#O"
+      },
+      {
+        "offset": 2228,
+        "value": "fFFkk0xfGWs#N#O"
+      },
+      {
+        "offset": 2244,
+        "value": "-qLsfDAywIY#N#O"
+      },
+      {
+        "offset": 2260,
+        "value": "MHur6qCsUus#N#O"
+      },
+      {
+        "offset": 2276,
+        "value": "dl+4eHSzUu4#N#O"
+      },
+      {
+        "offset": 2292,
+        "value": "AxoDrINp4J8#N#O"
+      },
+      {
+        "offset": 2308,
+        "value": "RbLbuKv8zho#N#O"
+      },
+      {
+        "offset": 2324,
+        "value": "Q3dyFuwGn64#N#O"
+      },
+      {
+        "offset": 2340,
+        "value": "Wi7DtlLV+KI#N#O"
+      },
+      {
+        "offset": 2356,
+        "value": "VANhIWcqYak#x#x"
+      },
+      {
+        "offset": 2372,
+        "value": "3rHWaV-1KC4#x#x"
+      },
+      {
+        "offset": 2388,
+        "value": "99b82IKXpH4#x#x"
+      },
+      {
+        "offset": 2404,
+        "value": "Gl6w5i0JokY#x#x"
+      },
+      {
+        "offset": 2420,
+        "value": "xnd8BJzAxmk#x#x"
+      },
+      {
+        "offset": 2436,
+        "value": "R9lA82OraNs#x#x"
+      },
+      {
+        "offset": 2452,
+        "value": "LozEOU8+anM#j#j"
+      },
+      {
+        "offset": 2468,
+        "value": "Jh6WbHhnI68#j#j"
+      },
+      {
+        "offset": 2484,
+        "value": "BohEAQ7DlUE#j#j"
+      },
+      {
+        "offset": 2500,
+        "value": "5NE8Sjc7VC8#j#j"
+      },
+      {
+        "offset": 2516,
+        "value": "GrQ9s4IrNaQ#k#k"
+      },
+      {
+        "offset": 2532,
+        "value": "s1--uE9mBFw#k#k"
+      },
+      {
+        "offset": 2548,
+        "value": "ekNvsT22rsY#k#k"
+      },
+      {
+        "offset": 2564,
+        "value": "JfEPXVxhFqA#k#k"
+      },
+      {
+        "offset": 2580,
+        "value": "QOQtbeDqsT4#k#k"
+      },
+      {
+        "offset": 2596,
+        "value": "w3PdaSTSwGE#k#k"
+      },
+      {
+        "offset": 2612,
+        "value": "b+uAV89IlxE#k#k"
+      },
+      {
+        "offset": 2628,
+        "value": "uoUpLGNkygk#1#1"
+      },
+      {
+        "offset": 2644,
+        "value": "ekXHb1kDBl0#s#s"
+      },
+      {
+        "offset": 2660,
+        "value": "I88KChlynSs#s#s"
+      },
+      {
+        "offset": 2676,
+        "value": "M2ZF-ClLhgY#s#s"
+      },
+      {
+        "offset": 2692,
+        "value": "9XAxK2PMwk8#s#s"
+      },
+      {
+        "offset": 2708,
+        "value": "WWiGuh9XfgQ#s#s"
+      },
+      {
+        "offset": 2724,
+        "value": "hVYD7Ou2pCQ#i#i"
+      },
+      {
+        "offset": 2740,
+        "value": "JeNX5F-NzQU#i#i"
+      },
+      {
+        "offset": 2756,
+        "value": "uq2Y5BFz0PE#i#i"
+      },
+      {
+        "offset": 2772,
+        "value": "p+zLIOg27zU#i#i"
+      },
+      {
+        "offset": 2788,
+        "value": "B0ZX2hx9DMw#i#i"
+      },
+      {
+        "offset": 2804,
+        "value": "a0LLrZWac0M#i#i"
+      },
+      {
+        "offset": 2820,
+        "value": "PFT2S-tJ7Uk#i#i"
+      },
+      {
+        "offset": 2836,
+        "value": "0-p4O8FINmU#M#N"
+      },
+      {
+        "offset": 2852,
+        "value": "uCkgJOrYUL4#M#N"
+      },
+      {
+        "offset": 2868,
+        "value": "GGqucL9F+YI#M#N"
+      },
+      {
+        "offset": 2884,
+        "value": "odjOGg8harg#M#N"
+      },
+      {
+        "offset": 2900,
+        "value": "-ULUBK21QgE#M#N"
+      },
+      {
+        "offset": 2916,
+        "value": "5sYNBNK+W3g#M#N"
+      },
+      {
+        "offset": 2932,
+        "value": "AOujSGqU+ms#M#N"
+      },
+      {
+        "offset": 2948,
+        "value": "FdjoqFQOlt0#M#N"
+      },
+      {
+        "offset": 2964,
+        "value": "b44anV2D7K0#M#N"
+      },
+      {
+        "offset": 2980,
+        "value": "rR8wq7YFRZs#M#N"
+      },
+      {
+        "offset": 2996,
+        "value": "PbxGVfOvUQY#M#N"
+      },
+      {
+        "offset": 3012,
+        "value": "Bn2ZF4ZjeuQ#M#N"
+      },
+      {
+        "offset": 3028,
+        "value": "xReSebwKApA#M#N"
+      },
+      {
+        "offset": 3044,
+        "value": "EzzSJz6yuMc#M#N"
+      },
+      {
+        "offset": 3060,
+        "value": "MrRFrdgpsx8#M#N"
+      },
+      {
+        "offset": 3076,
+        "value": "Kl-TbrDU9YM#M#N"
+      },
+      {
+        "offset": 3092,
+        "value": "bDupEgbQ6Fk#M#N"
+      },
+      {
+        "offset": 3108,
+        "value": "wAKZ-det+yo#M#N"
+      },
+      {
+        "offset": 3124,
+        "value": "FA7dUleeGik#M#N"
+      },
+      {
+        "offset": 3140,
+        "value": "5cyEcilO-J0#M#N"
+      },
+      {
+        "offset": 3156,
+        "value": "+FRvKknUj1I#M#N"
+      },
+      {
+        "offset": 3172,
+        "value": "SnoQQWnGK9I#M#N"
+      },
+      {
+        "offset": 3188,
+        "value": "jayvY07C5dk#M#N"
+      },
+      {
+        "offset": 3204,
+        "value": "3HAgZPl1v+4#M#N"
+      },
+      {
+        "offset": 3220,
+        "value": "b0xyllnVY-I#D#E"
+      },
+      {
+        "offset": 3236,
+        "value": "b08AgtPlHPg#D#E"
+      },
+      {
+        "offset": 3252,
+        "value": "ihxrbsoSKWc#D#E"
+      },
+      {
+        "offset": 3268,
+        "value": "5udAm+6boVg#D#E"
+      },
+      {
+        "offset": 3284,
+        "value": "qpGITzPE+Zc#D#E"
+      },
+      {
+        "offset": 3300,
+        "value": "PVT+fuoS9gU#D#E"
+      },
+      {
+        "offset": 3316,
+        "value": "UtObDRQiGbs#D#E"
+      },
+      {
+        "offset": 3332,
+        "value": "bX5IbRvECXk#D#E"
+      },
+      {
+        "offset": 3348,
+        "value": "byXlqupd8cE#D#E"
+      },
+      {
+        "offset": 3364,
+        "value": "HHo1BAljZO8#D#E"
+      },
+      {
+        "offset": 3380,
+        "value": "TLV4mswiZ4A#D#E"
+      },
+      {
+        "offset": 3396,
+        "value": "R6z1xM3pW-w#D#E"
+      },
+      {
+        "offset": 3412,
+        "value": "d88anrgNoKY#D#E"
+      },
+      {
+        "offset": 3428,
+        "value": "Fa3x75OOLRA#D#E"
+      }
+    ]
+  },
+  "markers": {
+    "libSceGnmDriver": 3,
+    "libSceFios2": 3,
+    "sceFios": 0,
+    "GNM": 5,
+    "GNF": 14,
+    "WatchDogs": 15,
+    "Disrupt": 54,
+    "Dunia": 3,
+    "shadersobj.dat": 1,
+    "PSSL": 0,
+    "DirectMemory": 0,
+    "RenderDoc": 0,
+    "Fios2": 3,
+    "libScePad": 3,
+    "libSceNp": 51,
+    "libSceSaveData": 6,
+    "libSceVideoOut": 3,
+    "libSceAudioOut": 3,
+    "libSceAjm": 3
+  }
+}

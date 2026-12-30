@@ -1,0 +1,16 @@
+{
+  "count": 525379,
+  "types": {
+    "6": 22,
+    "8": 518658,
+    "1": 6699
+  },
+  "relative_count": 518658,
+  "symbolic_count": 6721,
+  "notes": [
+    "R_X86_64_RELATIVE (8): write load_bias + addend at offset.",
+    "R_X86_64_64 (1): write resolved import symbol address + addend.",
+    "R_X86_64_GLOB_DAT (6): write resolved import symbol address.",
+    "R_X86_64_JUMP_SLOT (7): JMPREL/PLT slots (see jmprel_import_slots.json)."
+  ]
+}
