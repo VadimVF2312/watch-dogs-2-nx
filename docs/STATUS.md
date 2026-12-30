@@ -72,6 +72,16 @@ copies and flips. `--render` attaches the host renderer below.
 **Current state:** with scripted input the game goes from the title through the menu and
 "New Game" into the first mission; see the next section.
 
+## First run of the game on a Switch (log of 2026-12-30)
+
+The user's `boot.log`: the game started, opened its archives, and flipped 1,800 frames at up to 30 fps with a pool of
+2,016 MB. Two problems:
+
+- all 115 shaders used were "not compiled yet": no matching `.dksh` in `sdmc:/switch/wd2/shaders`, so nothing
+  was drawn. The program now stops at the start and says so in the log if that folder has no `.dksh`;
+- it stopped at `0x2911020`, a virtual method that no trace had seen. The NRO is now built with `--all`:
+  247,654 of 247,657 functions, 281 MB. That leaves an estimated 1,850 MB for the pool. This NRO has not been run.
+
 ## First mission (PC, original code)
 
 ```bash

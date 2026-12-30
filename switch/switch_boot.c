@@ -17,6 +17,7 @@
  */
 #include <switch.h>
 #include <setjmp.h>
+#include <dirent.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -109,6 +110,7 @@ static void show_frame(int32_t buffer) {
     const u64 now = GetTickCount64();
     printf("[boot] frame %llu, %.1f per second\n", (unsigned long long)frames, 300000.0 / (double)(now - last + 1));
     wd2_dk_dump(stdout);
+    wd2_vmem_dump(stdout);
     last = now;
 }
 static bool start_renderer(const Wd2Settings* s) {
@@ -216,7 +218,23 @@ static void* game_main(void* arg) {
     finish("the game's entry point returned", (int)r);
 }
 
+/* Without compiled shaders the game runs, but the screen stays black. */
+static unsigned count_shaders(void) {
+    unsigned n = 0;
+    DIR* d = opendir(ROOT "shaders");
+    if (!d) return 0;
+    for (struct dirent* e; (e = readdir(d));) {
+        const size_t len = strlen(e->d_name);
+        n += len > 5 && !strcmp(e->d_name + len - 5, ".dksh");
+    }
+    closedir(d);
+    return n;
+}
+
 static const char* boot(void) {
+    const unsigned shaders = count_shaders();
+    printf("[boot] %u compiled shaders in " ROOT "shaders\n", shaders);
+    if (!shaders) return "no .dksh files in " ROOT "shaders: copy the folder \"shaders\" there";
     size_t room = 0;
     void* memory = wd2_lifted_memory(&room);
     if (!memory) return "no guest memory";

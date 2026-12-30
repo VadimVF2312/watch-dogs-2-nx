@@ -3,7 +3,9 @@
 **Status: research prototype. Not a playable port.**
 On a PC the original code now runs through the title, the menu and "New Game" into the first
 mission (HUD and hints are drawn; **the 3D world is still black**). Recompiled code gets there on the PC as well, and the
-Switch NRO contains the same functions. **No real Switch has been tested**, and the mission needs more memory than the console
+Switch NRO contains the same functions. On a Switch
+an earlier NRO ran the start-up for 1,800 frames at 30 fps with a black screen: no compiled shaders were found
+on the card, and a function was missing (now all are included). The mission needs more memory than the console
 gives (`docs/STATUS.md`). Input and saves work on the PC; there is no sound and no network.
 
 This workspace targets **Watch Dogs 2 (CUSA04295, v01.18, PS4)** for eventual
@@ -231,7 +233,7 @@ sdmc:/switch/wd2/data_orbis/worlds/san_francisco/
 To boot the game from recompiled code (`docs/LIFTER.md` prepares `out/lift`):
 
 ```bash
-py -3 tools/build_lifted_boot.py --work out/lift --functions analysis/boot_functions.txt --callees 12 --switch
+py -3 tools/build_lifted_boot.py --work out/lift --all --switch   # about 30 min the first time
 # -> out/lift/wd2_boot.nro ; the log is sdmc:/switch/wd2/boot.log ; Plus+Minus for 1 s stops it
 ```
 

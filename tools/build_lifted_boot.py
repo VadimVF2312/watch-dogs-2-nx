@@ -54,7 +54,8 @@ def lift_unit(chunk):
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--work", required=True)
-    ap.add_argument("--functions", nargs="+", required=True)
+    ap.add_argument("--functions", nargs="+", default=[])
+    ap.add_argument("--all", action="store_true", help="lift every function of the game (methods are called through tables that no list covers)")
     ap.add_argument("--devkitpro", default="C:/devkitPro")
     ap.add_argument("--switch", action="store_true")
     ap.add_argument("--callees", type=int, default=0, metavar="N",
@@ -67,7 +68,11 @@ def main() -> int:
     os.makedirs(out, exist_ok=True)
     t0 = time.time()
     say = lambda s: print(f"[{time.time() - t0:5.1f}s] {s}", flush=True)
+    if not a.functions and not a.all:
+        raise SystemExit("--functions or --all is needed")
     want = {int(x, 16) for p in a.functions for x in open(p).read().split()}
+    if a.all:
+        want |= set(wd2_lift.Image(w + "/image.bin", w + "/meta.txt").funcs)
     # Fixed address buckets keep file contents stable when functions are added.
     def split(want):
         order = sorted(want)

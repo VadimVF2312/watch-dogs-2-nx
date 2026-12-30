@@ -33,7 +33,7 @@
 - **Online/NP dependencies during boot**: may block offline boot unless stubbed carefully.
 
 - **Memory in gameplay**: on the PC the game maps 3,700 MB in the first mission. The Switch pool is at most 3,072 MB, so the mission is expected to run out of memory on a console. The title screen peaked at 1,429 MB.
-- **Code coverage on Switch**: the NRO holds only functions seen in PC traces plus the functions they call directly. Any other function stops the game.
+- **Code coverage on Switch**: solved with `--all` (three functions cannot be lifted: `0x3b1e5a0`, `0x4571430`, `0x4571440`); the price is a 281 MB program and about 165 MB less memory for the game.
 
 ## Medium risks
 
